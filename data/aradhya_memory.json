@@ -3,21 +3,6 @@
   "learned_habits": {},
   "recent_actions": [
     {
-      "action": "ONLINE_GEMINI_INTELLIGENCE",
-      "details": "status",
-      "timestamp": "2026-11-03 06:20:49"
-    },
-    {
-      "action": "SYSTEM_OPTIMIZATION",
-      "details": "turbo clean ram",
-      "timestamp": "2026-11-03 19:18:51"
-    },
-    {
-      "action": "ONLINE_GEMINI_INTELLIGENCE",
-      "details": "huh",
-      "timestamp": "2026-11-03 22:58:39"
-    },
-    {
       "action": "OFFLINE_COGNITIVE_REASONING",
       "details": "huh",
       "timestamp": "2026-11-04 20:21:30"
@@ -151,6 +136,21 @@
       "action": "WHATSAPP_OPEN",
       "details": "open whatsapp",
       "timestamp": "2026-11-28 22:51:41"
+    },
+    {
+      "action": "OFFLINE_COGNITIVE_REASONING",
+      "details": "check why internet is not working properly inside this laptop?",
+      "timestamp": "2026-11-28 23:18:32"
+    },
+    {
+      "action": "HACKER_DEFENSE_SHIELD",
+      "details": "hacker defense scan",
+      "timestamp": "2026-11-28 23:19:10"
+    },
+    {
+      "action": "BATTERY_TELEMETRY",
+      "details": "check battery and system status",
+      "timestamp": "2026-11-28 23:19:25"
     }
   ],
   "custom_aliases": {},
