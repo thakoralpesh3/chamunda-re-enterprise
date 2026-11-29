@@ -370,9 +370,12 @@ class AradhyaJarvisDaemon:
                 except Exception:
                     pass
 
-                # Speak response naturally
-                log(f"🔊 Speaking response ({voice_lang.upper()}): \"{spoken_text[:80]}...\"")
-                self.voice.speak(spoken_text, language=voice_lang, blocking=True)
+                # Speak response naturally (use instant offline vault clip if switching to OpenWebUI)
+                if action_type in ("OPENWEBUI_SWITCH", "OPENWEBUI_FALLBACK"):
+                    self.voice.speak("openwebui_switch", language="gu", blocking=True)
+                else:
+                    log(f"🔊 Speaking response ({voice_lang.upper()}): \"{spoken_text[:80]}...\"")
+                    self.voice.speak(spoken_text, language=voice_lang, blocking=True)
 
                 # Record turn in conversational history
                 self.conversation_history.append({"role": "user", "text": current_cmd, "time": time.time()})
