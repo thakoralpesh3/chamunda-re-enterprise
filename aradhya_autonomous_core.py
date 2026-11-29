@@ -2077,34 +2077,62 @@ class AradhyaAutonomousEngine:
             badge = worker_res.get("badge", "👑 Aradhya Autonomous Worker (Gemini/ChatGPT/Claude Parity)")
             routing_reason = "100% Independent Plan-Act-Verify Worker Loop"
 
-        # General Executive Readiness & Dual-Brain Intelligence
+        # General Executive Readiness, Jarvis Tool Bridge & Dual-Brain Intelligence
         else:
             bat = self.get_battery_status()
             disk = self.get_disk_storage()
             action_data["readiness"] = {"battery": bat, "disk": disk}
 
-            # If online and not explicitly forced offline, consult Gemini Brain
+            # If online and not explicitly forced offline, try Jarvis tools (for action/workspace work) then Gemini Brain
             gemini_handled = False
+            conn_issue_reason = "Offline or no internet connectivity" if not is_online else ""
+
             if is_online and preferred_model not in ["offline", "local", "offline-deterministic"]:
-                gemini_res = self.query_gemini_brain(message, preferred_model=preferred_model, chat_history=chat_history)
-                if gemini_res.get("success"):
-                    resp_en = gemini_res.get("response_en", "")
-                    resp_gu = gemini_res.get("response_gu", "")
-                    # Sanitize any accidental Windows mentions
-                    if "device manager" in resp_en.lower():
-                        resp_en = re.sub(r'in Device Manager', 'in the Linux Terminal (using `lsusb` and `v4l2-ctl`)', resp_en, flags=re.IGNORECASE)
-                        resp_en = re.sub(r'Device Manager', 'Linux Terminal (`lsusb`)', resp_en, flags=re.IGNORECASE)
-                    if not chat_history:
-                        if "alpesh" not in resp_en.lower():
-                            resp_en = f"Greetings Alpesh Sir! {resp_en}"
-                        if "અલ્પેશ" not in resp_gu:
-                            resp_gu = f"જય માતાજી અલ્પેશ સાહેબ! {resp_gu}"
-                    action_type = "ONLINE_GEMINI_INTELLIGENCE"
-                    model_used = gemini_res.get("model_used", "gemini-3.6-flash")
-                    badge = gemini_res.get("badge", "⚡ Gemini 3.6 Flash")
-                    routing_reason = gemini_res.get("routing_reason", "Google Gemini Cloud Intelligence")
-                    action_data["gemini_online"] = gemini_res
-                    gemini_handled = True
+                if work_info.get("needs_jarvis"):
+                    try:
+                        from aradhya_work_router import execute_with_jarvis_bridge
+                        j_res = execute_with_jarvis_bridge(message, work_info)
+                        if j_res and j_res.get("success") and j_res.get("reply"):
+                            reply_j = j_res["reply"]
+                            resp_en = reply_j
+                            resp_gu = reply_j
+                            action_type = "JARVIS_TOOL_EXECUTION"
+                            model_used = "gemini-3.5-flash (Jarvis Tools)"
+                            badge = f"🛠️ Jarvis Tools | {work_info['work_name']}"
+                            routing_reason = f"Jarvis Agent Tools in {work_info['workspace_dir']}"
+                            action_data["jarvis_bridge"] = j_res
+                            gemini_handled = True
+                        elif j_res and j_res.get("connectivity_error"):
+                            conn_issue_reason = j_res.get("error", "Jarvis connectivity error")
+                    except Exception as je:
+                        logger.warning("Jarvis bridge error: %s", je)
+
+                if not gemini_handled:
+                    gemini_res = self.query_gemini_brain(
+                        message,
+                        preferred_model=preferred_model,
+                        chat_history=chat_history,
+                        system_prompt=work_info.get("system_prompt")
+                    )
+                    if gemini_res.get("used_llm"):
+                        resp_en = gemini_res.get("response_en", "")
+                        resp_gu = gemini_res.get("response_gu", "")
+                        if "device manager" in resp_en.lower():
+                            resp_en = re.sub(r'in Device Manager', 'in the Linux Terminal (using `lsusb` and `v4l2-ctl`)', resp_en, flags=re.IGNORECASE)
+                            resp_en = re.sub(r'Device Manager', 'Linux Terminal (`lsusb`)', resp_en, flags=re.IGNORECASE)
+                        if not chat_history and work_info.get("work_id") == "chamunda_re":
+                            if "alpesh" not in resp_en.lower():
+                                resp_en = f"Greetings Alpesh Sir! {resp_en}"
+                            if "અલ્પેશ" not in resp_gu:
+                                resp_gu = f"જય માતાજી અલ્પેશ સાહેબ! {resp_gu}"
+                        action_type = "ONLINE_GEMINI_INTELLIGENCE"
+                        model_used = gemini_res.get("model_used", "gemini-3.5-flash")
+                        badge = f"{gemini_res.get('badge', '⚡ Gemini')} | {work_info['work_name']}"
+                        routing_reason = f"{gemini_res.get('routing_reason', 'Gemini Cloud')} [{work_info['work_id']}]"
+                        action_data["gemini_online"] = gemini_res
+                        gemini_handled = True
+                    else:
+                        conn_issue_reason = gemini_res.get("error") or gemini_res.get("routing_reason") or "Gemini API unreachable"
 
             if not gemini_handled:
                 is_simple_greeting = any(msg_lower == g for g in [
@@ -2130,13 +2158,29 @@ class AradhyaAutonomousEngine:
                         f"• Full Control Active: Shell commands, Filesystem read/write, App launcher, Screenshots, Volume/Brightness, Turbo Speed & all 20 sub-agents.\n"
                         f"• Standing by for your directive, Sir! Like Jarvis, Friday, Edith & Vision, I am ready to execute any task."
                     )
+                elif fallback_to_openwebui and preferred_model not in ["offline", "local", "offline-deterministic"] and not kwargs.get("from_openwebui", False):
+                    # Connectivity/API issue detected -> switch cleanly to OpenWebUI mode
+                    ow_res = fallback_to_openwebui(
+                        prompt=message,
+                        reason=conn_issue_reason or "Connectivity issue",
+                        work_info=work_info,
+                        open_browser=bool(kwargs.get("open_browser_on_offline", False)),
+                        from_openwebui=False,
+                    )
+                    resp_en = ow_res.get("response_en", "")
+                    resp_gu = ow_res.get("response_gu", "")
+                    action_type = "OPENWEBUI_FALLBACK"
+                    model_used = "openwebui-aradhya-offline"
+                    badge = f"🌐 OpenWebUI Mode | {work_info['work_name']}"
+                    routing_reason = f"Auto-switched to OpenWebUI ({conn_issue_reason})"
+                    action_data["openwebui"] = ow_res
                 else:
                     cog_res = self.query_offline_cognitive_matrix(message, detected_lang=detected_lang)
                     resp_en = cog_res.get("response_en", "")
                     resp_gu = cog_res.get("response_gu", "")
                     action_type = cog_res.get("action_type", "OFFLINE_COGNITIVE_REASONING")
                     model_used = "offline-autonomous-aradhya"
-                    badge = "👑 Aradhya Offline Cognitive Matrix (Pro Reasoning)"
+                    badge = f"👑 Aradhya Offline Matrix | {work_info['work_name']}"
                     routing_reason = cog_res.get("routing_reason", "100% Offline Cognitive Matrix")
                     action_data["offline_cognitive"] = cog_res
 

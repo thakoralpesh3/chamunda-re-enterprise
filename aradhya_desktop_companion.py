@@ -332,30 +332,23 @@ class AradhyaChatWindow(Gtk.Window):
         def _bg_worker():
             reply_text = ""
             try:
-                from hermes_relay_agent import is_laptop_action
                 from aradhya_autonomous_core import get_aradhya_engine
-                if is_laptop_action(cmd):
-                    core = get_aradhya_engine()
-                    res = core.process_command(cmd, speak_response=False)
-                    reply_text = res.get("response_gu") or res.get("response_en") or ""
+                core = get_aradhya_engine()
+                res = core.process_command(cmd, sender="desktop_companion", speak_response=False)
+                work_name = res.get("action_data", {}).get("work", {}).get("work_name")
+                has_guj = any("\u0a80" <= ch <= "\u0aff" for ch in cmd)
+                reply_text = (res.get("response_gu") if has_guj else res.get("response_en")) or res.get("response_gu") or res.get("response_en") or ""
+                if work_name and reply_text and work_name not in reply_text:
+                    reply_text = f"[{work_name}]\n{reply_text}"
             except Exception as e:
-                logger.warning("Companion core physical execution error: %s", e)
+                logger.warning("Companion core execution error: %s", e)
 
             if not reply_text:
                 try:
                     from hermes_relay_agent import get_hermes_relay
                     relay = get_hermes_relay()
                     res = relay.process_message(user_message=cmd, preferred_model="auto", voice_mode=False)
-                    reply_text = res.get("reply") or res.get("response_gu") or res.get("response_en") or ""
-                except Exception as e:
-                    logger.warning("Companion relay error: %s", e)
-
-            if not reply_text:
-                try:
-                    from aradhya_autonomous_core import get_aradhya_engine
-                    core = get_aradhya_engine()
-                    res = core.process_command(cmd, speak_response=False)
-                    reply_text = res.get("response_gu") or res.get("response_en") or "આદેશ સફળતાપૂર્વક ચલાવાયો છે."
+                    reply_text = res.get("reply") or res.get("response_gu") or res.get("response_en") or "આદેશ સફળતાપૂર્વક ચલાવાયો છે."
                 except Exception as e:
                     reply_text = f"ક્ષમા કરશો સાહેબ, ક્ષતિ આવી છે: {e}"
 
