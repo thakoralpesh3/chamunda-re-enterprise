@@ -16,7 +16,7 @@ from pathlib import Path
 from typing import Dict, Any, List, Optional, Tuple, Generator
 
 BASE_DIR = Path("/home/alpesh/chamunda_re_enterprise")
-JARVIS_DIR = Path("/home/alpesh/jarvis-agent")
+JARVIS_DIR = Path("/home/alpesh/aradhya-agent")
 DATA_DIR = BASE_DIR / "data"
 
 if str(BASE_DIR) not in sys.path:

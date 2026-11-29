@@ -306,7 +306,7 @@ DEFAULT_AGENTS: List[Dict[str, Any]] = [
         "color": "#00d2d3",
         "level": 10,
         "xp": 12500,
-        "workspace_path": "/home/alpesh/jarvis-agent",
+        "workspace_path": "/home/alpesh/aradhya-agent",
         "capabilities": [
             "Full System Resource Monitoring & Self-Healing",
             "Cross-Agent Natural Language Directive Dispatch",

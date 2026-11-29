@@ -52,7 +52,7 @@ class ChamundaSystemOptimizer:
 
     def __init__(self, base_dirs: Optional[List[str]] = None):
         self.base_dirs = [
-            Path(p) for p in (base_dirs or ["/home/alpesh/chamunda_re_enterprise", "/home/alpesh/jarvis-agent"])
+            Path(p) for p in (base_dirs or ["/home/alpesh/chamunda_re_enterprise", "/home/alpesh/aradhya-agent"])
             if Path(p).exists()
         ]
         self.current_pid = os.getpid()

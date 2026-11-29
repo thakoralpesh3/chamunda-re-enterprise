@@ -7,7 +7,7 @@ set -e
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$DIR"
 
-export PYTHONPATH="/home/alpesh/jarvis-agent:$DIR:$PYTHONPATH"
+export PYTHONPATH="/home/alpesh/aradhya-agent:$DIR:$PYTHONPATH"
 export PYTHONUNBUFFERED="1"
 
 echo "======================================================================"

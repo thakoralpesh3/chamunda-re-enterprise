@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-28 06:00:29",
+  "updated_at": "2026-11-29 18:10:29",
   "files": {
     "/home/alpesh/chamunda_re_enterprise/aradhya_autonomous_core.py": {
-      "sha256": "9392c4e2a59941b152342a9c46fbc310f416ee299042172c07558b4c421806ad",
-      "size_bytes": 131171,
-      "mtime": 1795346432.995235
+      "sha256": "824d262aad77592a6de59e9ebcd729d149aabddb42b22bfc54796b8f6693a0e1",
+      "size_bytes": 136524,
+      "mtime": 1795955191.6986728
     },
     "/home/alpesh/chamunda_re_enterprise/aradhya_security_sentry.py": {
       "sha256": "51bdb7d80b8d75717d850df694ce1dc1bd795851bc8cccbc4b4b286443c1b95f",
@@ -22,19 +22,19 @@
       "mtime": 1791661893.8864918
     },
     "/home/alpesh/chamunda_re_enterprise/aradhya_voice_engine.py": {
-      "sha256": "63ef37b4fabc62e0524f03fbcaaada4b11c332dff70e30e09b8a0466b6b3e137",
-      "size_bytes": 29184,
-      "mtime": 1794420479.4940774
+      "sha256": "7b023e593d310e2dacae05eb1d519f89b6e02834e4e6ac16d7eb1c35e82801ae",
+      "size_bytes": 30133,
+      "mtime": 1795953527.1613133
     },
     "/home/alpesh/chamunda_re_enterprise/aradhya_jarvis_daemon.py": {
-      "sha256": "10d89f354264a601c9cdacc7e3717fe8d946256dee7fb1cacdc374f056972e14",
-      "size_bytes": 30297,
-      "mtime": 1795346559.7225552
+      "sha256": "0c7f7577d814e013762bf48806f557fc4594b0221d2d93fb5635a61c6d665579",
+      "size_bytes": 30471,
+      "mtime": 1795954106.9365487
     },
     "/home/alpesh/chamunda_re_enterprise/aradhya_desktop_companion.py": {
-      "sha256": "ea4b277352810b45bf1481e3e3507596eda0550e7291fc8b958cf3ed11bb21c9",
-      "size_bytes": 32604,
-      "mtime": 1795345000.0951223
+      "sha256": "97fc7ee7fcb9253593a85b642beb386a4d0a41a502b216df45f1fdb72e370231",
+      "size_bytes": 32429,
+      "mtime": 1795953983.814037
     },
     "/home/alpesh/chamunda_re_enterprise/aradhya_startup_greeting.py": {
       "sha256": "e418059b536d9d62e6bf276ccbbe9c4cb85442381a456e1558016b3dd7fed930",
@@ -42,9 +42,9 @@
       "mtime": 1794419746.997964
     },
     "/home/alpesh/chamunda_re_enterprise/chhaya_agent_gateway.py": {
-      "sha256": "b6312ec32255d925d0c0f60340389461bd406b5a83f728c93e2463fc1688a172",
-      "size_bytes": 101104,
-      "mtime": 1791662370.6891806
+      "sha256": "ed999a5559a0b7d70d2f3ae019136a94f74123256505b44622917ed7f03d3a4d",
+      "size_bytes": 101105,
+      "mtime": 1795955191.7523756
     },
     "/home/alpesh/chamunda_re_enterprise/cloud_mirror_server.py": {
       "sha256": "7eebd957a348d03b6c0638172e719049494697830c4a1b3977bcc710c75d86f8",
@@ -72,9 +72,9 @@
       "mtime": 1791999815.838365
     },
     "/home/alpesh/chamunda_re_enterprise/chamunda_llm_engine.py": {
-      "sha256": "537f9000a5a8ccc96c4bd91fe367bcb5a3b16ea2dbf58ad11b9d147638ccff28",
-      "size_bytes": 33376,
-      "mtime": 1795346821.0452912
+      "sha256": "c7b3643e216473eadd01ee53ec12569d8f64745ac673e932cd3250e78434c83c",
+      "size_bytes": 34169,
+      "mtime": 1795953405.8114498
     },
     "/home/alpesh/chamunda_re_enterprise/aradhya_offline_knowledge.py": {
       "sha256": "09e449e5bedc5cdcefcde4be333088b905dd36781b6e8e03935406c04f0aad5c",
@@ -92,9 +92,9 @@
       "mtime": 1791917437.194184
     },
     "/home/alpesh/chamunda_re_enterprise/aradhya_autostart_boot.sh": {
-      "sha256": "f8910f936be3a5f57ea2da0165537049390572c290961a1e004642d06acff65d",
-      "size_bytes": 5293,
-      "mtime": 1795346462.1774683
+      "sha256": "59255907c6323d8dd3b2fba032a84bd2c2bf7e2efae686d88c0ff36c9818a65d",
+      "size_bytes": 5295,
+      "mtime": 1795955191.2713845
     },
     "/home/alpesh/chamunda_re_enterprise/aradhya_reboot_guardian.sh": {
       "sha256": "d878a194eb17efbcde8f11c733806077fc549f990c27d64514ce6e93661a16a4",
@@ -102,9 +102,9 @@
       "mtime": 1794419641.0450203
     },
     "/home/alpesh/bin/aradhya": {
-      "sha256": "ac59c2cf989bd118c2d6ea832def38706b6715f8cec94c666fa56c9aac4d4a5a",
-      "size_bytes": 26995,
-      "mtime": 1793542286.44187
+      "sha256": "768b1f0685def9a5242a3a83f61f73c513b9f01583c827a41ef9090ad19488c3",
+      "size_bytes": 27921,
+      "mtime": 1795953906.5463724
     }
   }
 }

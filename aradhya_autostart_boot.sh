@@ -67,10 +67,10 @@ if ! pgrep -f "aradhya_desktop_companion.py" >/dev/null 2>&1; then
 fi
 
 # 6. Run Daily YouTube Shorts pipeline quietly in background if due for today
-if [ -d "/home/alpesh/jarvis-agent" ]; then
+if [ -d "/home/alpesh/aradhya-agent" ]; then
     python3 -c "
 try:
-    import sys; sys.path.insert(0, '/home/alpesh/jarvis-agent')
+    import sys; sys.path.insert(0, '/home/alpesh/aradhya-agent')
     from core.youtube_commander import YouTubeShortsCommander
     yt = YouTubeShortsCommander()
     if yt.is_daily_run_due():

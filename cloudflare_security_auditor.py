@@ -38,7 +38,7 @@ AUDIT_LOG_FILE = DATA_DIR / "cloudflare_security_audit.json"
 
 KNOWN_AGENTS = [
     {"id": "chamunda_re_enterprise", "name": "Chamunda RE Enterprise & Aradhya CEO", "path": Path("/home/alpesh/chamunda_re_enterprise"), "port": 8081},
-    {"id": "jarvis_agent", "name": "Jarvis Mark VII System Commander", "path": Path("/home/alpesh/jarvis-agent"), "port": None},
+    {"id": "jarvis_agent", "name": "Jarvis Mark VII System Commander", "path": Path("/home/alpesh/aradhya-agent"), "port": None},
     {"id": "web_to_apk_agent", "name": "Web2APK Autonomous Android Packager", "path": Path("/home/alpesh/web-to-apk-agent"), "port": 8990},
     {"id": "web_to_ipa_agent", "name": "Web2IPA Autonomous iOS Packager", "path": Path("/home/alpesh/web-to-ipa-agent"), "port": 8992},
     {"id": "apk_tv_converter_agent", "name": "APK TV Converter Agent", "path": Path("/home/alpesh/apk-tv-converter-agent"), "port": 8000},

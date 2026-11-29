@@ -495,7 +495,7 @@ def execute_with_jarvis_bridge(prompt: str, work_info: Dict[str, Any]) -> Option
             "success": True,
             "reply": reply,
             "work": work_info,
-            "engine": "jarvis-agent",
+            "engine": "aradhya-agent",
         }
     except Exception as e:
         err_s = str(e)

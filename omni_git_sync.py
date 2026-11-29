@@ -57,10 +57,10 @@ REGISTERED_AGENTS: List[Dict[str, Any]] = [
         "remote": "thakoralpesh3/chamunda-re-enterprise"
     },
     {
-        "id": "jarvis_agent",
-        "name": "Jarvis Mark VII System Assistant",
-        "path": Path("/home/alpesh/jarvis-agent"),
-        "remote": "thakoralpesh3/jarvis-agent"
+        "id": "aradhya_agent",
+        "name": "Aradhya Agent (Autonomous OS & Multi-Agent Assistant)",
+        "path": Path("/home/alpesh/aradhya-agent"),
+        "remote": "thakoralpesh3/aradhya-agent"
     },
     {
         "id": "web_to_apk_agent",

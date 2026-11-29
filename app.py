@@ -21,7 +21,7 @@ import uvicorn
 # Add current directory to path
 BASE_DIR = Path(__file__).parent
 sys.path.insert(0, str(BASE_DIR))
-sys.path.insert(0, "/home/alpesh/jarvis-agent")
+sys.path.insert(0, "/home/alpesh/aradhya-agent")
 
 from inventory_engine import ChamundaInventoryManager
 from service_engine import ChamundaServiceManager

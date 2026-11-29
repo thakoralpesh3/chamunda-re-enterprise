@@ -33,7 +33,7 @@ from aradhya_voice_engine import get_voice_engine
 
 # Base Directories
 CHAMUNDA_DIR = Path("/home/alpesh/chamunda_re_enterprise")
-JARVIS_DIR = Path("/home/alpesh/jarvis-agent")
+JARVIS_DIR = Path("/home/alpesh/aradhya-agent")
 HOME_DIR = Path("/home/alpesh")
 DATA_DIR = CHAMUNDA_DIR / "data"
 STATIC_DIR = CHAMUNDA_DIR / "static"
@@ -232,7 +232,7 @@ class AradhyaAutonomousEngine:
             actual_root = "/home/alpesh/chamunda_re_enterprise"
             clean_q = re.sub(r'\s+in\s+chamunda\w*', '', clean_q, flags=re.IGNORECASE).strip()
         elif "in jarvis" in clean_q.lower():
-            actual_root = "/home/alpesh/jarvis-agent"
+            actual_root = "/home/alpesh/aradhya-agent"
             clean_q = re.sub(r'\s+in\s+jarvis\w*', '', clean_q, flags=re.IGNORECASE).strip()
         elif "in download" in clean_q.lower():
             actual_root = "/home/alpesh/Downloads"

@@ -6,8 +6,8 @@ Author: Aradhya (CEO), reporting to Alpesh Sir (Founder, Chairman & Master Tech)
 
 Features:
 1. Online Skill Synchronization:
-   - Syncs and verifies skills from https://github.com/thakoralpesh3/jarvis-agent
-   - Dynamically imports and executes tools from /home/alpesh/jarvis-agent/tools
+   - Syncs and verifies skills from https://github.com/thakoralpesh3/aradhya-agent
+   - Dynamically imports and executes tools from /home/alpesh/aradhya-agent/tools
 2. Offline Resilient Caching:
    - All tools are cached locally on disk.
    - When offline, execution runs 100% locally with zero internet dependency.
@@ -23,7 +23,7 @@ import importlib
 from pathlib import Path
 from typing import Dict, Any, List, Optional
 
-JARVIS_DIR = Path("/home/alpesh/jarvis-agent")
+JARVIS_DIR = Path("/home/alpesh/aradhya-agent")
 TOOLS_DIR = JARVIS_DIR / "tools"
 CORE_DIR = JARVIS_DIR / "core"
 SKILL_CACHE_FILE = JARVIS_DIR / "memory" / "skills_catalog.json"
@@ -55,7 +55,7 @@ class JarvisSkillLoader:
         Pulls latest commits from origin/main if internet is accessible.
         """
         if not self.jarvis_dir.exists():
-            return {"success": False, "error": "jarvis-agent directory not found"}
+            return {"success": False, "error": "aradhya-agent directory not found"}
 
         try:
             res = subprocess.run(

@@ -887,7 +887,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
                     <span>🔄</span>
                     <div>
                         <div>Sync GitHub Skills</div>
-                        <small style="color:var(--text-muted);font-size:0.75rem;">thakoralpesh3/jarvis-agent</small>
+                        <small style="color:var(--text-muted);font-size:0.75rem;">thakoralpesh3/aradhya-agent</small>
                     </div>
                 </button>
             </div>

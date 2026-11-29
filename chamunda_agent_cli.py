@@ -15,7 +15,7 @@ from pathlib import Path
 
 # Add paths
 BASE_DIR = Path(__file__).resolve().parent
-JARVIS_DIR = Path("/home/alpesh/jarvis-agent")
+JARVIS_DIR = Path("/home/alpesh/aradhya-agent")
 
 sys.path.insert(0, str(BASE_DIR))
 sys.path.insert(0, str(JARVIS_DIR))
