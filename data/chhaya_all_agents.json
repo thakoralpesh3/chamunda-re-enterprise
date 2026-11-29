@@ -684,5 +684,34 @@
         "query": "Run automated diagnostic in apk-tv-converter-agent"
       }
     ]
+  },
+  {
+    "agent_id": "aradhya_agent",
+    "name": "Aradhya Agent",
+    "name_gu": "નવો સ્વાયત્ત એજન્ટ (Aradhya Agent)",
+    "designated_head": "Aradhya Agent Controller",
+    "department": "Autonomous Laptop Agent",
+    "category": "CUSTOM_FUTURE",
+    "status": "ONLINE",
+    "icon": "fa-solid fa-microchip",
+    "color": "#0984e3",
+    "level": 1,
+    "xp": 100,
+    "workspace_path": "/home/alpesh/aradhya-agent",
+    "capabilities": [
+      "Autonomous execution in aradhya-agent",
+      "Dynamic mobile task delegation",
+      "Self-monitoring & CLI execution"
+    ],
+    "quick_chips": [
+      {
+        "label": "⚡ Check Status",
+        "query": "Check status of aradhya_agent"
+      },
+      {
+        "label": "🛠️ Execute Task",
+        "query": "Run automated diagnostic in aradhya-agent"
+      }
+    ]
   }
 ]
