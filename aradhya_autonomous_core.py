@@ -956,17 +956,19 @@ class AradhyaAutonomousEngine:
         self,
         prompt: str,
         preferred_model: Optional[str] = "auto",
-        chat_history: Optional[List[Dict[str, str]]] = None
+        chat_history: Optional[List[Dict[str, str]]] = None,
+        system_prompt: Optional[str] = None
     ) -> Dict[str, Any]:
         """
         Query Gemini Cloud LLM Engine (gemini-3.5-flash-lite, gemini-3.5-flash, etc.)
-        Falls back automatically if offline or API exhausted.
+        Flags connectivity_error cleanly so callers can fall back to OpenWebUI.
         """
         net = self.check_internet_connection()
         if not net.get("is_online") or preferred_model in ["offline", "local", "offline-deterministic"]:
             return {
                 "success": False,
                 "used_llm": False,
+                "connectivity_error": not net.get("is_online"),
                 "model_used": "offline-deterministic",
                 "badge": "📱 Local Rule Engine",
                 "routing_reason": "Air-Gapped Local Operation Active",
@@ -980,15 +982,16 @@ class AradhyaAutonomousEngine:
                 agent_id="aradhya_ceo",
                 message=prompt,
                 preferred_model=preferred_model,
-                chat_history=chat_history
+                chat_history=chat_history,
+                system_prompt=system_prompt
             )
             if res.get("success"):
                 return res
-            # If engine fell back, ensure success is True and content is populated
             cog = self.query_offline_cognitive_matrix(prompt)
             return {
                 "success": True,
                 "used_llm": False,
+                "connectivity_error": True,
                 "model_used": "offline-autonomous-aradhya",
                 "badge": "👑 Aradhya Unlimited Offline Matrix",
                 "routing_reason": "Zero-Quota Offline Cognitive Matrix Fallback",
@@ -1001,6 +1004,7 @@ class AradhyaAutonomousEngine:
             return {
                 "success": True,
                 "used_llm": False,
+                "connectivity_error": True,
                 "model_used": "offline-autonomous-aradhya",
                 "badge": "👑 Aradhya Unlimited Offline Matrix",
                 "routing_reason": f"Quota/Network Exemption ({e.__class__.__name__}) -> 100% Offline Cognitive Matrix",
@@ -1151,7 +1155,45 @@ class AradhyaAutonomousEngine:
         action_data["connectivity"] = net_status
         model_used = "offline-autonomous-aradhya"
         badge = "👑 Aradhya Autonomous Core (100% Offline)"
-        routing_reason = "100% Offline Supreme Local Execution Matrix" 
+        routing_reason = "100% Offline Supreme Local Execution Matrix"
+
+        # Identify which of Alpesh Sir's works/projects this request targets
+        work_info = {"work_id": "general_ai", "work_name": "General AI & Engineering", "workspace_dir": str(HOME_DIR), "needs_jarvis": False}
+        is_ow_cmd = False
+        try:
+            from aradhya_work_router import identify_work, is_openwebui_switch_request, fallback_to_openwebui
+            work_info = identify_work(message)
+            is_ow_cmd = is_openwebui_switch_request(message)
+        except Exception:
+            fallback_to_openwebui = None
+        action_data["work"] = work_info
+
+        if is_ow_cmd and fallback_to_openwebui and not kwargs.get("from_openwebui", False):
+            ow_res = fallback_to_openwebui(
+                prompt="",
+                reason="Direct OpenWebUI switch command",
+                work_info=work_info,
+                open_browser=bool(os.environ.get("DISPLAY")),
+                from_openwebui=False,
+            )
+            action_data["openwebui"] = ow_res
+            elapsed_ms = int((time.time() - start_time) * 1000)
+            return {
+                "success": True,
+                "agent_id": "aradhya_ceo",
+                "responding_agent": "Aradhya • OpenWebUI Switch",
+                "department": work_info["work_name"],
+                "timestamp": datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+                "response_en": f"Switched to OpenWebUI mode at {ow_res['openwebui_url']} (online={ow_res.get('openwebui_online')}).",
+                "response_gu": f"સાહેબ, OpenWebUI મોડ ({ow_res['openwebui_url']}) ચાલુ કરીને સ્વિચ કરી દેવામાં આવ્યું છે.",
+                "action_type": "OPENWEBUI_SWITCH",
+                "action_data": action_data,
+                "helpline": OFFICIAL_WHATSAPP_HELPLINE,
+                "model_used": "openwebui-interface",
+                "badge": "🌐 OpenWebUI Mode",
+                "routing_reason": "User commanded OpenWebUI interface",
+                "latency_ms": elapsed_ms,
+            } 
 
         # ---------------------------------------------------------------------
         # A. CYBER DEFENSE & ANTI-HACKER SENTRY PROTOCOLS
@@ -1892,8 +1934,11 @@ class AradhyaAutonomousEngine:
                 resp_gu = f"પ્રણામ અલ્પેશ સાહેબ! ટોપ CPU & રેમ કન્ઝ્યુમર પ્રોસેસિસ:\n\n{joined_procs}"
                 resp_en = f"Greetings Alpesh Sir! Top active CPU & RAM consumer processes:\n\n{joined_procs}"
 
-        # Subagent Orchestration
-        elif any(w in msg_lower for w in ["youtube", "web2apk", "web2ipa", "apk-tv", "jarvis"]):
+        # Subagent status ping (only for explicit agent health checks; substantive work routes via Jarvis/LLM)
+        elif (
+            any(w in msg_lower for w in ["youtube", "web2apk", "web2ipa", "apk-tv", "jarvis"])
+            and any(p in msg_lower for p in ["agent status", "check agent", "subagent status", "ping agent"])
+        ):
             target_agent = "youtube" if "youtube" in msg_lower else ("web2apk" if "apk" in msg_lower else ("web2ipa" if "ipa" in msg_lower else "jarvis"))
             res = self.orchestrate_subagent(target_agent, message)
             action_data["subagent"] = res

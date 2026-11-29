@@ -117,13 +117,21 @@ class AradhyaOpenWebUIUpdater:
 
         if not st.get("openwebui_online"):
             logger.warning("OpenWebUI not reachable at %s. Restarting systemd service...", self.openwebui_url)
+            env = dict(os.environ)
+            env.setdefault("XDG_RUNTIME_DIR", f"/run/user/{os.getuid()}")
+            env.setdefault("DBUS_SESSION_BUS_ADDRESS", f"unix:path=/run/user/{os.getuid()}/bus")
             try:
-                subprocess.run(["systemctl", "--user", "restart", "open-webui.service"], check=False, timeout=10)
+                subprocess.run(["systemctl", "--user", "restart", "open-webui.service"], env=env, check=False, timeout=10)
                 time.sleep(2)
                 st_after = self.check_status()
                 if st_after.get("openwebui_online"):
                     healed = True
                     action = "restarted_service"
+                else:
+                    from aradhya_work_router import ensure_openwebui_running
+                    if ensure_openwebui_running(open_browser=False):
+                        healed = True
+                        action = "started_direct_process"
             except Exception as e:
                 action = f"restart_failed: {e}"
 

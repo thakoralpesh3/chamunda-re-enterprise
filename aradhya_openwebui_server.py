@@ -98,7 +98,7 @@ async def auto_update_system():
     """Trigger full self-healing, model discovery, bug fixing & autoupdate cycle."""
     from aradhya_openwebui_updater import get_openwebui_updater
     updater = get_openwebui_updater()
-    res = updater.run_full_update_cycle()
+    res = await asyncio.to_thread(updater.run_full_update_cycle)
     return JSONResponse(res)
 
 
@@ -107,20 +107,39 @@ async def chat_completions(request: Request):
     body = await request.body()
     relay = get_hermes_relay()
     payload = json.loads(body.decode("utf-8")) if body else {}
-    stream = payload.get("stream", False)
     user_msg = payload.get("messages", [{}])[-1].get("content", "")
     chosen_model = payload.get("model", "auto")
 
-    # Offline-First: If offline or offline model requested, immediately execute locally via core
-    is_offline = (not relay.is_online()) or (chosen_model in ["aradhya-offline", "offline", "local", "offline-deterministic"])
+    from aradhya_work_router import identify_work
+    work_info = payload.get("work_info") or identify_work(user_msg)
+
+    # Offline-First: run blocking checks/execution off the event loop so /health stays responsive
+    net_online = await asyncio.to_thread(relay.is_online)
+    is_offline = (not net_online) or (chosen_model in ["aradhya-offline", "offline", "local", "offline-deterministic"])
     if is_offline:
         try:
             from aradhya_autonomous_core import get_aradhya_engine
             core = get_aradhya_engine()
-            core_res = core.process_command(user_msg, preferred_model="aradhya-offline", speak_response=False)
-            reply_text = core_res.get("response_gu") or core_res.get("response_en") or "આદેશ સફળતાપૂર્વક ચલાવાયો છે."
+            core_res = await asyncio.to_thread(
+                core.process_command,
+                user_msg,
+                preferred_model="aradhya-offline",
+                speak_response=False,
+                from_openwebui=True,
+            )
+            has_guj = any("\u0a80" <= ch <= "\u0aff" for ch in (user_msg or ""))
+            if has_guj:
+                reply_text = core_res.get("response_gu") or core_res.get("response_en") or "આદેશ સફળતાપૂર્વક ચલાવાયો છે."
+            else:
+                reply_text = core_res.get("response_en") or core_res.get("response_gu") or "Command completed in OpenWebUI offline mode."
         except Exception:
-            fallback_res = relay.process_message(user_msg, preferred_model="aradhya-offline", voice_mode=False)
+            fallback_res = await asyncio.to_thread(
+                relay.process_message,
+                user_msg,
+                preferred_model="aradhya-offline",
+                voice_mode=False,
+                from_openwebui=True,
+            )
             reply_text = fallback_res.get("reply", "જય માતાજી અલ્પેશ સાહેબ! ઓફલાઇન કોગ્નિટિવ સિસ્ટમ સક્રિય છે.")
 
         return JSONResponse({
@@ -128,6 +147,7 @@ async def chat_completions(request: Request):
             "object": "chat.completion",
             "created": int(time.time()),
             "model": "aradhya-offline",
+            "work": work_info,
             "choices": [{
                 "index": 0,
                 "message": {"role": "assistant", "content": reply_text},
@@ -138,10 +158,12 @@ async def chat_completions(request: Request):
     # Online: Execute with Gemini models via Hermes Relay / Chamunda LLM Engine
     target_model = chosen_model if (chosen_model and chosen_model.startswith("gemini-")) else "gemini-3.5-flash"
     try:
-        online_res = relay.process_message(
+        online_res = await asyncio.to_thread(
+            relay.process_message,
             user_message=user_msg,
             preferred_model=target_model,
-            voice_mode=False
+            voice_mode=False,
+            from_openwebui=True,
         )
         reply_text = online_res.get("reply", "")
         model_used = online_res.get("model", target_model)
@@ -153,6 +175,7 @@ async def chat_completions(request: Request):
             "object": "chat.completion",
             "created": int(time.time()),
             "model": model_used,
+            "work": online_res.get("work", work_info),
             "choices": [{
                 "index": 0,
                 "message": {"role": "assistant", "content": reply_text},
@@ -161,13 +184,20 @@ async def chat_completions(request: Request):
         })
     except Exception as e:
         logger.warning("Online Gemini execution error (%s). Falling back seamlessly to offline core.", e)
-        fallback_res = relay.process_message(user_msg, preferred_model="aradhya-offline", voice_mode=False)
+        fallback_res = await asyncio.to_thread(
+            relay.process_message,
+            user_msg,
+            preferred_model="aradhya-offline",
+            voice_mode=False,
+            from_openwebui=True,
+        )
         reply_text = fallback_res.get("reply", "ક્ષમા કરશો સાહેબ, ઓફલાઇન મોડમાં પ્રક્રિયા કરવામાં આવી છે.")
         return JSONResponse({
             "id": f"chatcmpl-fallback-{int(time.time())}",
             "object": "chat.completion",
             "created": int(time.time()),
             "model": "aradhya-offline",
+            "work": work_info,
             "choices": [{
                 "index": 0,
                 "message": {"role": "assistant", "content": reply_text},
