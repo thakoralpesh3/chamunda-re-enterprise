@@ -126,6 +126,11 @@ VAULT_CLIPS = {
         "text": "હા અલ્પેશ સાહેબ, હું આપના સમગ્ર લેપટોપને નિયંત્રિત કરી શકું છું, ફાઇલો જોઈ શકું છું અને સિસ્ટમ કંટ્રોલ કરી શકું છું.",
         "voice": "gu-IN-DhwaniNeural",
         "keywords": ["સમગ્ર લેપટોપને નિયંત્રિત", "help", "સિસ્ટમ કંટ્રોલ"]
+    },
+    "openwebui_switch": {
+        "text": "સાહેબ, કનેક્ટિવિટી સમસ્યાને કારણે ઓપનવેબયુઆઈ મોડ પર સ્વિચ થઈ રહી છું.",
+        "voice": "gu-IN-DhwaniNeural",
+        "keywords": ["ઓપનવેબયુઆઈ", "openwebui", "openwebui_switch", "open webui"]
     }
 }
 
@@ -486,34 +491,43 @@ class AradhyaVoiceEngine:
             return {"success": False, "error": str(e)}
 
     def transcribe_offline_vosk(self, wav_file: Path) -> Dict[str, Any]:
-        """Transcribe audio using local Vosk model (100% offline)."""
+        """Transcribe audio using local Vosk models (EN-IN primary, HI fallback, 100% offline)."""
         wav_file = Path(wav_file)
-        model_path = next(
-            (p for p in (
+        candidate_models = [
+            p for p in (
                 Path("/home/alpesh/.cache/vosk/vosk-model-small-en-in-0.4"),
+                Path("/home/alpesh/.cache/vosk/vosk-model-small-hi-0.22"),
                 Path("/home/alpesh/.cache/vosk/vosk-model-small-en-us-0.15"),
-            ) if p.exists()),
-            None,
-        )
-        if not model_path:
+            ) if p.exists()
+        ]
+        if not candidate_models:
             return {"success": False, "error": "Vosk model not found."}
         try:
             import json
             import wave
             from vosk import Model, KaldiRecognizer
-            m = Model(str(model_path))
-            with wave.open(str(wav_file), "rb") as wf:
-                r = KaldiRecognizer(m, wf.getframerate())
-                while True:
-                    data = wf.readframes(4000)
-                    if len(data) == 0:
+            if not hasattr(self, "_vosk_cache"):
+                self._vosk_cache = {}
+            noise_words = {"huh", "the", "that", "a", "oh", "um", "ah", "an", "i", "uh", "mmm", "hmm"}
+            best_text = ""
+            for model_path in candidate_models[:2]:
+                key = str(model_path)
+                if key not in self._vosk_cache:
+                    self._vosk_cache[key] = Model(key)
+                with wave.open(str(wav_file), "rb") as wf:
+                    r = KaldiRecognizer(self._vosk_cache[key], wf.getframerate())
+                    while True:
+                        data = wf.readframes(4000)
+                        if len(data) == 0:
+                            break
+                        r.AcceptWaveform(data)
+                    text = json.loads(r.FinalResult()).get("text", "").strip()
+                    if text.lower() in noise_words:
+                        text = ""
+                    if text:
+                        best_text = text
                         break
-                    r.AcceptWaveform(data)
-                res = json.loads(r.FinalResult())
-                text = res.get("text", "").strip()
-                if text.lower() in {"huh", "the", "that", "a", "oh", "um", "ah", "an", "i", "uh", "mmm", "hmm"}:
-                    text = ""
-                return {"success": True, "transcribed_text": text, "model_used": "vosk-offline"}
+            return {"success": True, "transcribed_text": best_text, "model_used": "vosk-offline"}
         except Exception as e:
             return {"success": False, "error": str(e)}
 
@@ -547,7 +561,7 @@ The language is likely Gujarati, Hindi, or Indian English (for example: 'Hey Ara
 If there is no clear speech, or only background ambient silence/noise/hum, return EXACTLY: [SILENCE]
 Do NOT return timestamps like '00:01', do not add explanations or quotes. Return ONLY the spoken words.
 """
-            models_to_try = ["gemini-3.5-flash-lite"]
+            models_to_try = ["gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.8-flash"]
             last_e = None
 
             for key in candidate_keys:

@@ -109,49 +109,44 @@ class HermesRelayAgent:
         return is_laptop_action(text)
 
     def classify_intent(self, text: str) -> str:
-        """Classify user prompt into action, aradhya, or relay."""
-        if self.is_laptop_action(text):
-            return "action"
-
-        t = text.lower()
-        aradhya_keywords = [
-            "royal enfield", "classic", "bullet", "meteor", "hunter", "interceptor",
-            "continental", "himalayan", "guerrilla", "shotgun", "bear 650",
-            "engine oil", "tappet", "torque", "spark plug", "chain slack",
-            "fork oil", "tyre pressure", "service", "booking", "inventory",
-            "spare part", "part number", "price", "on road", "emi", "invoice",
-            "dms", "chhaya", "dealership", "showroom", "workshop",
-            "રોયલ એનફીલ્ડ", "ક્લાસિક", "બુલેટ", "સર્વિસ", "ઓઇલ", "પાર્ટ્સ", "કિંમત"
-        ]
-        for kw in aradhya_keywords:
-            if kw in t:
+        """Classify user prompt into work domain or action/aradhya/relay."""
+        try:
+            from aradhya_work_router import identify_work
+            work_id = identify_work(text)["work_id"]
+            if work_id == "laptop_os_jarvis" or self.is_laptop_action(text):
+                return "action"
+            if work_id == "chamunda_re":
                 return "aradhya"
-
-        return "relay"
+            return work_id
+        except Exception:
+            if self.is_laptop_action(text):
+                return "action"
+            return "relay"
 
     def process_message(
         self,
         user_message: str,
         preferred_model: str = "auto",
-        voice_mode: bool = False
+        voice_mode: bool = False,
+        from_openwebui: bool = False
     ) -> Dict[str, Any]:
-        """Processes user message with automatic offline fallback."""
+        """Processes user message with work routing and OpenWebUI/offline fallback."""
         if preferred_model in ["aradhya-offline", "offline", "local", "offline-deterministic"]:
             intent = self.classify_intent(user_message)
-            return self._execute_offline(user_message, intent, voice_mode)
+            return self._execute_offline(user_message, intent, voice_mode, from_openwebui=from_openwebui)
 
         online = self.is_online()
         intent = self.classify_intent(user_message)
         logger.info("Hermes dispatching query [Online=%s, Intent=%s]: '%s'", online, intent, user_message[:60])
 
         if not online:
-            return self._execute_offline(user_message, intent, voice_mode)
+            return self._execute_offline(user_message, intent, voice_mode, from_openwebui=from_openwebui)
 
         try:
-            return self._execute_online(user_message, intent, preferred_model, voice_mode)
+            return self._execute_online(user_message, intent, preferred_model, voice_mode, from_openwebui=from_openwebui)
         except Exception as e:
-            logger.warning("Online execution error (%s). Falling back to Offline Mode...", e)
-            res = self._execute_offline(user_message, intent, voice_mode)
+            logger.warning("Online execution error (%s). Falling back to Offline OpenWebUI Mode...", e)
+            res = self._execute_offline(user_message, intent, voice_mode, from_openwebui=from_openwebui)
             res["fallback_triggered"] = True
             res["fallback_reason"] = str(e)
             return res
@@ -161,19 +156,33 @@ class HermesRelayAgent:
         user_message: str,
         intent: str,
         preferred_model: str,
-        voice_mode: bool
+        voice_mode: bool,
+        from_openwebui: bool = False
     ) -> Dict[str, Any]:
+        work_info = {"work_id": intent, "work_name": "General AI", "system_prompt": None, "needs_jarvis": False}
+        try:
+            from aradhya_work_router import identify_work, execute_with_jarvis_bridge
+            work_info = identify_work(user_message)
+        except Exception:
+            execute_with_jarvis_bridge = None
+
         # Direct Whole-Laptop Physical Execution
         if (intent == "action" or self.is_laptop_action(user_message)) and get_aradhya_engine:
             try:
                 core = get_aradhya_engine()
-                core_res = core.process_command(user_message, preferred_model=preferred_model, speak_response=voice_mode)
+                core_res = core.process_command(
+                    user_message,
+                    preferred_model=preferred_model,
+                    speak_response=voice_mode,
+                    from_openwebui=from_openwebui
+                )
                 if core_res.get("action_type") not in ["ONLINE_GEMINI_INTELLIGENCE"]:
                     reply_text = core_res.get("response_gu") or core_res.get("response_en") or "આદેશ સફળતાપૂર્વક પૂર્ણ થયો છે."
                     return {
                         "agent": "aradhya-commander",
                         "mode": "online-physical-execution",
                         "model": core_res.get("model_used", "offline-autonomous-aradhya"),
+                        "work": work_info,
                         "reply": reply_text,
                         "response_gu": core_res.get("response_gu", reply_text),
                         "response_en": core_res.get("response_en", reply_text),
@@ -183,15 +192,27 @@ class HermesRelayAgent:
             except Exception as e:
                 logger.warning("Core execution in online mode failed: %s", e)
 
+        # Tool/workspace execution via Jarvis bridge when the identified work needs workspace tools
+        if execute_with_jarvis_bridge and work_info.get("needs_jarvis") and preferred_model in ["auto", "jarvis-commander", "hermes-relay"]:
+            j_res = execute_with_jarvis_bridge(user_message, work_info)
+            if j_res and j_res.get("success") and j_res.get("reply"):
+                reply = j_res["reply"]
+                return {
+                    "agent": f"jarvis:{work_info['work_id']}",
+                    "mode": "online-jarvis-tools",
+                    "model": "gemini-3.5-flash (Jarvis Tools)",
+                    "work": work_info,
+                    "reply": reply,
+                    "voice_ready": self._clean_for_voice(reply)
+                }
+
         if get_llm_engine:
             llm = get_llm_engine()
             target_model = "gemini-3.5-flash" if preferred_model in ["auto", "aradhya-ceo", "hermes-relay"] else preferred_model
 
-            system_instruction = (
-                "You are Aradhya (આરાધ્યા), the Chief Executive Officer (CEO) of Chamunda Automobile Enterprise "
-                "(Royal Enfield Dealership & Workshop) in Gujarat. You report directly to Alpesh Sir (Founder & Chairman). "
-                "Respond with deep technical Royal Enfield expertise, automotive leadership, and utmost respect ('જય માતાજી અલ્પેશ સાહેબ!'). "
-                "Support both Gujarati and English naturally."
+            system_instruction = work_info.get("system_prompt") or (
+                "You are Aradhya (આરાધ્યા), Alpesh Sir's intelligent multilingual AI assistant. "
+                "Respond clearly in the user's language (English or Gujarati)."
             )
             if voice_mode:
                 system_instruction += " Keep responses concise, clear, and phonetically smooth for real-time text-to-speech voice playback."
@@ -203,10 +224,13 @@ class HermesRelayAgent:
             )
             reply = ai_res.get("reply", "")
             if reply:
+                is_offline_fb = bool(ai_res.get("connectivity_error")) or (not ai_res.get("used_llm", True))
                 return {
-                    "agent": "aradhya-ceo" if intent == "aradhya" else "hermes-relay",
-                    "mode": "online",
+                    "agent": "aradhya-ceo" if intent == "aradhya" else f"work-{work_info['work_id']}",
+                    "mode": "offline-openwebui" if is_offline_fb else "online",
                     "model": ai_res.get("model_used", target_model),
+                    "work": work_info,
+                    "connectivity_error": is_offline_fb,
                     "reply": reply,
                     "voice_ready": self._clean_for_voice(reply)
                 }
@@ -217,14 +241,20 @@ class HermesRelayAgent:
         self,
         user_message: str,
         intent: str,
-        voice_mode: bool
+        voice_mode: bool,
+        from_openwebui: bool = False
     ) -> Dict[str, Any]:
         """100% Offline Air-Gapped Execution using Aradhya Autonomous Core & AOCKRE v2.0."""
         # Direct Whole-Laptop Physical Execution
         if (intent == "action" or self.is_laptop_action(user_message)) and get_aradhya_engine:
             try:
                 core = get_aradhya_engine()
-                core_res = core.process_command(user_message, preferred_model="offline", speak_response=voice_mode)
+                core_res = core.process_command(
+                    user_message,
+                    preferred_model="offline",
+                    speak_response=voice_mode,
+                    from_openwebui=from_openwebui
+                )
                 reply_text = core_res.get("response_gu") or core_res.get("response_en") or "ઓફલાઇન આદેશ સફળતાપૂર્વક ચલાવાયો છે."
                 return {
                     "agent": "aradhya-commander",
