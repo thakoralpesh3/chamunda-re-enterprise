@@ -230,7 +230,7 @@ class APIKeyPool:
                 self._clients[key] = genai.Client(
                     api_key=key,
                     http_options=types.HttpOptions(
-                        timeout=10000,
+                        timeout=30000,
                         retry_options=types.HttpRetryOptions(attempts=1)
                     )
                 )
@@ -521,7 +521,8 @@ Guidelines:
         message: str,
         preferred_model: Optional[str] = "auto",
         ground_truth: Optional[Dict[str, Any]] = None,
-        chat_history: Optional[List[Dict[str, str]]] = None
+        chat_history: Optional[List[Dict[str, str]]] = None,
+        system_prompt: Optional[str] = None
     ) -> Dict[str, Any]:
         """
         Executes query with multi-key rotation, high-capacity model cascading,
@@ -529,9 +530,10 @@ Guidelines:
         """
         start_time = time.time()
         gt = ground_truth or {}
+        cache_agent = f"{agent_id}:{hash(system_prompt) & 0xFFFF}" if system_prompt else agent_id
 
         # 1. Check Smart Response Cache (0ms, 0 tokens)
-        cached = self.cache.get(agent_id, message)
+        cached = self.cache.get(cache_agent, message)
         if cached:
             cached_copy = dict(cached)
             cached_copy["latency_ms"] = 1
@@ -551,7 +553,7 @@ Guidelines:
             if m not in candidate_models:
                 candidate_models.append(m)
 
-        sys_instruction = self.get_agent_system_prompt(agent_id, gt)
+        sys_instruction = system_prompt or self.get_agent_system_prompt(agent_id, gt)
 
         history_str = ""
         if chat_history:
@@ -579,11 +581,12 @@ Format your response strictly as:
 """
 
         from google.genai import types
+        # Gemini API enforces a minimum 10s HTTP deadline; 30s prevents 400 INVALID_ARGUMENT.
         config = types.GenerateContentConfig(
             system_instruction=sys_instruction,
             temperature=0.7,
             max_output_tokens=2048,
-            http_options=types.HttpOptions(timeout=6000)
+            http_options=types.HttpOptions(timeout=30000)
         )
 
         candidate_keys = self.key_pool.get_candidate_keys()
@@ -643,7 +646,7 @@ Format your response strictly as:
                     }
 
                     # Store in Smart Cache
-                    self.cache.set(agent_id, message, result)
+                    self.cache.set(cache_agent, message, result)
                     return result
 
                 except Exception as e:
@@ -651,20 +654,25 @@ Format your response strictly as:
                     err_str = str(e)
                     # Detect 429 Quota Exhaustion or Resource Exhausted
                     if "429" in err_str or "RESOURCE_EXHAUSTED" in err_str or "quota" in err_str.lower():
-                        # Put this model on 1-hour cooldown for this key
                         self.key_pool.mark_model_exhausted(key, candidate, cooldown_seconds=3600)
-                        # Continue to next model on same key, or next key
+                        continue
+                    elif "404" in err_str or "NOT_FOUND" in err_str:
+                        self.key_pool.mark_model_exhausted(key, candidate, cooldown_seconds=600)
                         continue
                     else:
-                        # Non-quota error (e.g. 404, deadline), continue to next model
                         continue
 
             if (time.time() - start_time) > 15.0:
                 break
 
         # Zero-Failure Fallback: Engage Offline Cognitive Matrix
-        reason = f"Cloud quota bypassed; served by 100% Offline Cognitive Matrix"
-        return self._execute_offline_fallback(agent_id, message, reason, start_time)
+        err_note = f"Cloud unreachable/exhausted ({last_err})" if last_err else "Cloud quota bypassed"
+        reason = f"{err_note}; served by 100% Offline Cognitive Matrix"
+        res = self._execute_offline_fallback(agent_id, message, reason, start_time)
+        res["connectivity_error"] = True
+        if last_err:
+            res["error"] = str(last_err)
+        return res
 
     def _execute_offline_fallback(
         self,
@@ -712,12 +720,19 @@ Format your response strictly as:
         res = self.generate_agent_response(
             agent_id="aradhya",
             message=prompt,
-            preferred_model=model_name
+            preferred_model=model_name,
+            system_prompt=system_prompt
         )
-        reply = res.get("response_gu") or res.get("response_en") or ""
+        has_guj = any("\u0a80" <= ch <= "\u0aff" for ch in (prompt or ""))
+        if has_guj:
+            reply = res.get("response_gu") or res.get("response_en") or ""
+        else:
+            reply = res.get("response_en") or res.get("response_gu") or ""
         return {
             "reply": reply,
             "model_used": res.get("model_used", model_name),
+            "used_llm": res.get("used_llm", False),
+            "connectivity_error": res.get("connectivity_error", False),
             "raw": res
         }
 
