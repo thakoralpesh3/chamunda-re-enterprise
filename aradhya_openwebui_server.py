@@ -15,6 +15,7 @@ import os
 import sys
 import json
 import time
+import asyncio
 import socket
 import logging
 from pathlib import Path
@@ -51,7 +52,7 @@ GATEWAY_URL = "http://127.0.0.1:8081/v1"
 @app.get("/health")
 async def health():
     relay = get_hermes_relay()
-    online = relay.is_online()
+    online = await asyncio.to_thread(relay.is_online)
     return {
         "status": "healthy",
         "online": online,
