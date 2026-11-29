@@ -449,13 +449,13 @@ class AradhyaJarvisDaemon:
         import numpy as np
         from vosk import KaldiRecognizer
 
-        # Auto-calibrate hardware input levels: +30dB Capture, +20dB preamp Boost, +5dB Digital (clean speech SNR without clipping)
+        # Auto-calibrate PipeWire/ALSA input levels (card 1 = PCH analog mic; card 0 is HDMI)
         try:
-            subprocess.run(["pactl", "set-source-mute", "alsa_input.pci-0000_00_1b.0.analog-stereo", "0"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=2)
-            subprocess.run(["amixer", "-c", "0", "sset", "Capture", "63", "unmute"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=2)
-            subprocess.run(["amixer", "-c", "0", "sset", "Internal Mic Boost", "2"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=2)
-            subprocess.run(["amixer", "-c", "0", "sset", "Digital", "70"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=2)
-            log(f"🎛️ Microphone hardware gain calibrated (Capture: +30dB, Boost: +20dB, Digital: +5dB, Model: {VOSK_MODEL_PATH.name}).")
+            subprocess.run(["pactl", "set-source-mute", "@DEFAULT_SOURCE@", "0"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=2)
+            subprocess.run(["pactl", "set-source-volume", "@DEFAULT_SOURCE@", "85%"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=2)
+            subprocess.run(["amixer", "-c", "1", "sset", "Capture", "63", "unmute"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=2)
+            subprocess.run(["amixer", "-c", "1", "sset", "Internal Mic Boost", "2"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=2)
+            log(f"🎛️ Microphone hardware gain calibrated via PipeWire/PCH (Model: {VOSK_MODEL_PATH.name}).")
         except Exception:
             pass
 
