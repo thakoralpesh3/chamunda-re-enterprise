@@ -1,5 +1,18 @@
 [
   {
+    "id": "NOTIF-1795958562",
+    "timestamp": "2026-11-29 18:52:42",
+    "title": "⚠️ સિસ્ટમ સૂચના (System Alert): પબ્લિક ટનલ ડિસ્કનેક્ટ થઈ (Tunnel Reconnected)",
+    "message": "ધ્યાન આપો અલ્પેશ સાહેબ! સિસ્ટમમાં સમસ્યા જણાઈ છે:\nEdge tunnel probe failed or revoked. Fresh tunnel spawned.",
+    "category": "WARNING",
+    "details": "Edge tunnel probe failed or revoked. Fresh tunnel spawned.",
+    "solution": "વોચડોગ દ્વારા નવી SSH સુરક્ષિત ટનલ આપમેળે બનાવી દેવામાં આવી છે.",
+    "dispatched_channels": [
+      "desktop_banner",
+      "whatsapp"
+    ]
+  },
+  {
     "id": "NOTIF-1795957021",
     "timestamp": "2026-11-29 18:27:01",
     "title": "⚠️ સિસ્ટમ સૂચના (System Alert): પબ્લિક ટનલ ડિસ્કનેક્ટ થઈ (Tunnel Reconnected)",
@@ -1258,19 +1271,6 @@
     "category": "WORK_DONE",
     "details": "Microphone gain calibrated, noise suppressed, desktop diagnostics added, zero-trust profile locked.",
     "solution": "તમામ સિસ્ટમ્સ 100% સુચારુ ચાલે છે સાહેબ.",
-    "dispatched_channels": [
-      "desktop_banner",
-      "whatsapp"
-    ]
-  },
-  {
-    "id": "NOTIF-1794076261",
-    "timestamp": "2026-11-08 00:01:01",
-    "title": "⚠️ સિસ્ટમ સૂચના (System Alert): પબ્લિક ટનલ ડિસ્કનેક્ટ થઈ (Tunnel Reconnected)",
-    "message": "ધ્યાન આપો અલ્પેશ સાહેબ! સિસ્ટમમાં સમસ્યા જણાઈ છે:\nEdge tunnel probe failed or revoked. Fresh tunnel spawned.",
-    "category": "WARNING",
-    "details": "Edge tunnel probe failed or revoked. Fresh tunnel spawned.",
-    "solution": "વોચડોગ દ્વારા નવી SSH સુરક્ષિત ટનલ આપમેળે બનાવી દેવામાં આવી છે.",
     "dispatched_channels": [
       "desktop_banner",
       "whatsapp"
