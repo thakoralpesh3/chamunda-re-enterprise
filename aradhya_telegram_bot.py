@@ -299,25 +299,18 @@ class AradhyaTelegramBot:
             )
             self.send_message(chat_id, reply)
 
-        elif text.startswith("/work"):
-            task = text[5:].strip()
+        elif text.startswith("/work") or text.startswith("/confirm"):
+            is_confirm = text.startswith("/confirm")
+            task = text.split(" ", 1)[1].strip() if " " in text else ""
             if not task:
-                self.send_message(chat_id, "Usage: `/work <કામ અથવા ટાસ્કનું નામ>`")
+                self.send_message(chat_id, "Usage: `/work <task>` (prefix `/confirm <task>` for destructive commands)")
                 return
-            self.send_message(chat_id, f"⏳ *કામ સ્વીકાર્યું:* '{task}'\n_આરાધ્યા ક્લાઉડ એક્ઝિક્યુટ કરી રહી છે..._")
-            simulator = AradhyaCloudSimulator(actor="thakoralpesh3") if AradhyaCloudSimulator else None
-            if simulator:
-                res = simulator.execute_command(task)
-                reply = (
-                    f"✅ *કામ પૂર્ણ થયું (Work Done)!*\n"
-                    f"──────────────────────────\n"
-                    f"*ટાસ્ક:* {task}\n"
-                    f"*એજન્ટ:* {res.get('agent_assigned')}\n\n"
-                    f"*પરિણામ:*\n{res.get('result_summary')}"
-                )
-                self.send_message(chat_id, reply)
-            else:
-                self.send_message(chat_id, f"✅ ટાસ્ક '{task}' ક્લાઉડ કતારમાં ઉમેર્યો.")
+            if self._needs_destructive_confirm(task) and not is_confirm:
+                self.send_message(chat_id, f"🛡️ Confirmation required for destructive command. Re-send as:\n`/confirm {task}`", parse_mode="Markdown")
+                return
+            self.send_message(chat_id, f"⏳ *કામ સ્વીકાર્યું:* '{task}'\n_આરાધ્યા કાર્યરત છે..._")
+            out = self._execute_aradhya_command(task)
+            self.send_message(chat_id, f"✅ *કામ પૂર્ણ થયું (Work Done)!*\n\n{out}")
 
         elif text.startswith("/re"):
             query = text[3:].strip()
