@@ -1,5 +1,1867 @@
 [
   {
+    "exp_id": "EXP-RE-20261202-2639",
+    "expedition_id": "EXP-RE-20261202-2639",
+    "timestamp": "2026-12-02T23:00:39.754073",
+    "rider_name": "Alpesh Patel",
+    "phone": "+91 98250 54321",
+    "bike_model": "Himalayan 450",
+    "registration_no": "GJ-01-AP-4500",
+    "destination_key": "ladakh_high_altitude",
+    "destination_title": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+    "destination_name": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+    "destination_terrain": "Extreme Altitude",
+    "planned_km": 3800,
+    "total_score": 94.0,
+    "clearance_tier": "EXPEDITION CERTIFIED - HIGH ALTITUDE & LADAKH READY",
+    "clearance_tier_gu": "એક્સપિડિશન સર્ટિફાઇડ (લદ્દાખ અને હાઇ-એલ્ટિટ્યુડ માટે ૧૦૦% મંજૂર)",
+    "badge_color": "#D4AF37",
+    "approved": true,
+    "clearance_granted": true,
+    "sos_shield": "24/7 GPS SOS Guard & Chamunda Highway Patrol",
+    "directive": "Full Expedition Clearance Granted. Motorcycle is structurally and mechanically optimal for extreme high-altitude mountain passes.",
+    "directives": [
+      "Full Expedition Clearance Granted. Motorcycle is structurally and mechanically optimal for extreme high-altitude mountain passes."
+    ],
+    "domains": [
+      {
+        "domain": "High-Altitude Fluids & Oil Viscosity",
+        "name": "High-Altitude Fluids & Oil Viscosity",
+        "domain_gu": "હાઇ-એલ્ટિટ્યુડ એન્જિન ઓઇલ અને ફ્લુઇડ વિસ્કોસિટી",
+        "max_pts": 20,
+        "earned_pts": 19,
+        "checks": [
+          {
+            "item": "Motul 7100 15W-50 Viscosity & Sheer Resistance",
+            "status": "Optimal High-Temp Film",
+            "pts": 7
+          },
+          {
+            "item": "DOT 4 Brake Fluid Moisture & Boiling Point (>230°C)",
+            "status": "Moisture <1.5%",
+            "pts": 7
+          },
+          {
+            "item": "Fork Oil Damping & Stanchion Dust Seals Integrity",
+            "status": "Zero Seal Weep",
+            "pts": 6
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Drive Chain & Sprocket Fatigue",
+        "name": "Drive Chain & Sprocket Fatigue",
+        "domain_gu": "ડ્રાઇવ ચેઇન સ્લેક અને સ્પ્રોકેટ લાઇફ",
+        "max_pts": 15,
+        "earned_pts": 18,
+        "checks": [
+          {
+            "item": "Drive Chain Slack Specification (25 - 30 mm)",
+            "status": "Perfect 28mm Tension",
+            "pts": 5
+          },
+          {
+            "item": "Rear/Front Sprocket Tooth Profile & Hooking Check",
+            "status": "Even Tooth Profile (<10% Wear)",
+            "pts": 5
+          },
+          {
+            "item": "O-Ring / X-Ring Lubrication & Master Link Clip Clip Orientation",
+            "status": "Lube Saturated & Clip Locked",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Braking Reserve for Mountain Descents",
+        "name": "Braking Reserve for Mountain Descents",
+        "domain_gu": "બ્રેકિંગ રિઝર્વ અને પહાડી ઢોળાવ સલામતી",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Front/Rear ByBre Pad Thickness (>3.5 mm Remaining)",
+            "status": "4.8mm Pad Reserve",
+            "pts": 5
+          },
+          {
+            "item": "Disc Rotor Thickness & Heat Scoring Trueness",
+            "status": "Runout <0.08mm",
+            "pts": 5
+          },
+          {
+            "item": "Dual-Channel ABS Sensor Line Routing & Armoring",
+            "status": "Zero Chafe / Secure",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Electrical & Auxiliary Touring Load",
+        "name": "Electrical & Auxiliary Touring Load",
+        "domain_gu": "ઇલેક્ટ્રિકલ સિસ્ટમ, ફોગ લાઇટ અને ઓલ્ટરનેટર લોડ",
+        "max_pts": 15,
+        "earned_pts": 15,
+        "checks": [
+          {
+            "item": "Alternator Charging Under Fog Lights (14.2V @ 2,500 RPM)",
+            "status": "Pass (Healthy 14.18V)",
+            "pts": 5
+          },
+          {
+            "item": "Battery Cold Cranking Reserve (100A Load Test >10.2V)",
+            "status": "Pass (10.6V Strong)",
+            "pts": 5
+          },
+          {
+            "item": "Waterproof Wiring Harness & Auxiliary Fuse Isolation",
+            "status": "Marine-Grade Sealed",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Chassis, Pannier Racks & Luggage Balance",
+        "name": "Chassis, Pannier Racks & Luggage Balance",
+        "domain_gu": "ચેસિસ, લગેજ રેક્સ અને પેનિયર લોડ બેલેન્સ",
+        "max_pts": 20,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Subframe Luggage Rack Mounting Torques (28 Nm)",
+            "status": "Factory Torqued",
+            "pts": 7
+          },
+          {
+            "item": "Steering Headstock Cone Bearings & Zero Notch Play",
+            "status": "Smooth Travel",
+            "pts": 7
+          },
+          {
+            "item": "Rear Gas Shock Preload Adjusted for Luggage Weight",
+            "status": "Preload Click 5 Set",
+            "pts": 6
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Tyres & High-Speed Highway Heat Endurance",
+        "name": "Tyres & High-Speed Highway Heat Endurance",
+        "domain_gu": "ટાયર્સ, ટ્રેડ ડેપ્થ અને હાઇ-સ્પીડ હીટ રેઝિસ્ટન્સ",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Tread Depth Center/Shoulder (>3.0 mm Highway Spec)",
+            "status": "4.5mm Remaining",
+            "pts": 5
+          },
+          {
+            "item": "Spoke Radial Trueness / Alloy Bead Seating Integrity",
+            "status": "True (<1.0mm)",
+            "pts": 5
+          },
+          {
+            "item": "Valve Stem Rubber Aging & High-Pressure Metal Caps",
+            "status": "New Brass Caps Fitted",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      }
+    ],
+    "spares_kit": {
+      "bike_model": "Himalayan 450",
+      "destination_key": "ladakh_high_altitude",
+      "destination": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+      "terrain": "Touring Route",
+      "total_parts_count": 6,
+      "item_count": 6,
+      "total_kit_mrp": 4500,
+      "total_estimated_cost_inr": 4500,
+      "items": [
+        {
+          "name": "Adjuster Nut, Clutch Cable",
+          "part_number": "RAL00815/B",
+          "mrp": 87,
+          "role": "Lifeline: Snapped clutch cable roadside repair",
+          "purpose": "Lifeline: Snapped clutch cable roadside repair",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 87
+        },
+        {
+          "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+          "part_number": "RAM00021/A",
+          "mrp": 185,
+          "role": "High-Altitude misfire / cold-foul backup",
+          "purpose": "High-Altitude misfire / cold-foul backup",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 185
+        },
+        {
+          "name": "Brake Pad Assembly",
+          "part_number": "KAB00612/A",
+          "mrp": 3003,
+          "role": "Mountain descent friction wear replacement",
+          "purpose": "Mountain descent friction wear replacement",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 3003
+        },
+        {
+          "name": "Heavy-Duty Drive Chain Master Link (520 / 525 O-Ring)",
+          "part_number": "OEM-CML-520",
+          "mrp": 150,
+          "role": "Broken chain reconnection on isolated highway",
+          "purpose": "Broken chain reconnection on isolated highway",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 150
+        },
+        {
+          "name": "Automotive Blade Fuse Emergency Assortment (5 Pcs)",
+          "part_number": "OEM-FUSE-SET",
+          "mrp": 95,
+          "role": "Electrical short-circuit / lighting circuit revival",
+          "purpose": "Electrical short-circuit / lighting circuit revival",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 95
+        },
+        {
+          "name": "Motul 7100 15W-50 4T Synthetic Oil (1L Emergency Top-up)",
+          "part_number": "MOTUL-7100-1L",
+          "mrp": 980,
+          "role": "Extreme high-temperature / mountain grade topping",
+          "purpose": "Extreme high-temperature / mountain grade topping",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 980
+        }
+      ]
+    },
+    "carry_along_spares": [
+      {
+        "name": "Adjuster Nut, Clutch Cable",
+        "part_number": "RAL00815/B",
+        "mrp": 87,
+        "role": "Lifeline: Snapped clutch cable roadside repair",
+        "purpose": "Lifeline: Snapped clutch cable roadside repair",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 87
+      },
+      {
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "part_number": "RAM00021/A",
+        "mrp": 185,
+        "role": "High-Altitude misfire / cold-foul backup",
+        "purpose": "High-Altitude misfire / cold-foul backup",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 185
+      },
+      {
+        "name": "Brake Pad Assembly",
+        "part_number": "KAB00612/A",
+        "mrp": 3003,
+        "role": "Mountain descent friction wear replacement",
+        "purpose": "Mountain descent friction wear replacement",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 3003
+      },
+      {
+        "name": "Heavy-Duty Drive Chain Master Link (520 / 525 O-Ring)",
+        "part_number": "OEM-CML-520",
+        "mrp": 150,
+        "role": "Broken chain reconnection on isolated highway",
+        "purpose": "Broken chain reconnection on isolated highway",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 150
+      },
+      {
+        "name": "Automotive Blade Fuse Emergency Assortment (5 Pcs)",
+        "part_number": "OEM-FUSE-SET",
+        "mrp": 95,
+        "role": "Electrical short-circuit / lighting circuit revival",
+        "purpose": "Electrical short-circuit / lighting circuit revival",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 95
+      },
+      {
+        "name": "Motul 7100 15W-50 4T Synthetic Oil (1L Emergency Top-up)",
+        "part_number": "MOTUL-7100-1L",
+        "mrp": 980,
+        "role": "Extreme high-temperature / mountain grade topping",
+        "purpose": "Extreme high-temperature / mountain grade topping",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 980
+      }
+    ],
+    "spares_total_cost": 4500,
+    "passport_html_file": "/home/alpesh/chamunda_re_enterprise/data/expeditions/EXP-RE-20261202-2639.html",
+    "qr_verification_url": "http://127.0.0.1:8080/expedition/EXP-RE-20261202-2639",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAAC5CAIAAAD7zwkLAAAESElEQVR4nO3dMXIkNwwFUK/L8V7Cqe9/Eqe+hC+gzTugPooE2LP1Xjqj7h7NLxZEgeSPr6+vPyDw5+0H4GPICilZISUrpGSFlKyQkhVSskJKVkj9tX755z9/zzzH///+t7jvzquf+FR9n6h03wfjCilZISUrpGSF1De17cO69ilZ12ul4m6n9Nv5RDtPdbDy3VG6r3GFlKyQkhVSskKqVts+3KrISoXh+s07k63rT7S+8kFj34JxhZSskJIVUrJCaqu27VOaEu0rddc/u1bqWPgIxhVSskJKVkjJCqmX1rZrt6aAH36DcrXEuEJKVkjJCilZIbVV245Vc31dsesb7UwBP17t+12NfQvGFVKyQkpWSMkKqVptO7Zgf600Ydq310GpqDw4yXvrWzCukJIVUrJCSlZI/Xjn2Q2lSnDszX0+op/BuEJKVkjJCilZIfVNbds3U9m3ur+ven3JY5QcrPSNK6RkhZSskJIVUrV5275/6B/sih2rIvse41Z/8ZpxhZSskJIVUrJCqnYuWV9n6/pSawdP8bpVkI79ch7M29JCVkjJCilZIXVy3vagg2u6xkrsnfuOPdUO4wopWSElK6RkhVTj/rYH5093tp19p75itq9qNq6QkhVSskJKVkidXEt28ITatb5p3LW+boedG40dgGZcISUrpGSFlKyQqtW2a7f2ii091fpSfWc3rN3aj8JaMlrICilZISUrpBr7bQ9O497ae2zt1scfmz5+MK6QkhVSskJKVkid7Le9deDC2MYIOxO1t5bDlS61ZlwhJSukZIWUrJDamrctGTtDYWxmdn3fsbMq1o9x8EbGFVKyQkpWSMkKqa21ZGP//X+JvpLzJa27a8YVUrJCSlZIyQqpxrVk60vd2jfg4M8e7Le9taGtsxtoISukZIWUrJCq9SSU9O1vO9Yku75yyViLgnlb7pMVUrJCSlZI1c7cXes7C3atb6nVw8Ey+dZ6MGvJmCArpGSFlKyQ+qa2LVWgpRpzbIusWyfUjv1ZMPZ5jSukZIWUrJCSFVIn9wArbYL1UKp8Sw7u1FW6Ud+VH5caa901rpCSFVKyQkpWSF1bS9anby1Z33//+345Bytf4wopWSElK6RkhVTjWrIdfXOgO/o6JZy5y29FVkjJCilZIXVyLdmOW12xDzvVa18b7EvOcDOukJIVUrJCSlZI1fptD1agL1lLdmvFV4n9bfkwskJKVkjJCqmttWS3Nmk9uGhtrDfg1lK6B2vJmCArpGSFlKyQOrlPwkE7TaN9M6R9u+6OfV772zJBVkjJCilZIfXS2vahtFVu3568Yz2zpUuVmLdlgqyQkhVSskJqq7YdWwA2to1A3766pafaaavYefOacYWUrJCSFVKyQqpW245tm3Bwsf/B5tz1qwdPhRjrwbCWjBayQkpWSMkKqZfub8sLGVdIyQopWSElK6RkhZSskJIVUrJCSlZI/QJ5W/dm3ZWBNwAAAABJRU5ErkJggg==",
+    "whatsapp_message_gu": "🏔️ *ચામુંડા રોયલ એનફિલ્ડ એક્સપિડિશન ક્લિયરન્સ પાસપોર્ટ* 📜\n\nનમસ્તે શ્રી Alpesh Patel જી!\nઆપની રોયલ એનફિલ્ડ *Himalayan 450* (`GJ-01-AP-4500`) નું ૪૮-પોઇન્ટ પ્રી-ટુર ઓડિટ પૂર્ણ થયું છે.\n\n🎯 *એક્સપિડિશન સ્કોર:* *94.0 / 100*\n🏅 *ક્લિયરન્સ સ્ટેટસ:* *એક્સપિડિશન સર્ટિફાઇડ (લદ્દાખ અને હાઇ-એલ્ટિટ્યુડ માટે ૧૦૦% મંજૂર)*\n🗺️ *પ્લાન્ડ ટૂર:* લેહ-લદ્દાખ અને સ્પીતિ વેલી (હાઇ-એલ્ટિટ્યુડ એક્સપિડિશન) (~3,800 KM)\n📦 *ટ્રિપ સ્પેર કીટ:* 6 સ્પેરપાર્ટ્સ પેકેજ (₹4,500)\n\n🚨 *૨૪/૭ હાઇવે બ્રેકડાઉન SOS હેલ્પલાઇન:* +91 98250 12345\n📱 *ડિજિટલ પાસપોર્ટ લાઈવ જુઓ:* http://127.0.0.1:8080/expedition/EXP-RE-20261202-2639\n\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "🏔️ *Chamunda Royal Enfield Expedition Clearance Passport* 📜\n\nNamaste Alpesh Patel ji!\n48-Point Pre-Touring Inspection completed for your *Himalayan 450* (`GJ-01-AP-4500`).\n\n🎯 *Touring Readiness Score:* *94.0 / 100*\n🏅 *Clearance Status:* *EXPEDITION CERTIFIED - HIGH ALTITUDE & LADAKH READY*\n🗺️ *Destination:* Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero) (~3,800 KM)\n📦 *Essential Spares Kit:* 6 Parts (₹4,500)\n\n🚨 *24/7 Highway SOS Helpline:* +91 98250 12345\n📱 *Verify Digital Passport:* http://127.0.0.1:8080/expedition/EXP-RE-20261202-2639\n\nChamunda Automobile Parts & Service - Royal Enfield Specialists"
+  },
+  {
+    "exp_id": "EXP-RE-20261202-2638",
+    "expedition_id": "EXP-RE-20261202-2638",
+    "timestamp": "2026-12-02T23:00:38.822176",
+    "rider_name": "Alpesh Patel (Expedition Lead)",
+    "phone": "+91 98250 54321",
+    "bike_model": "Himalayan 450",
+    "registration_no": "GJ-01-RE-2024",
+    "destination_key": "ladakh_high_altitude",
+    "destination_title": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+    "destination_name": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+    "destination_terrain": "Extreme Altitude",
+    "planned_km": 3500,
+    "total_score": 94.0,
+    "clearance_tier": "EXPEDITION CERTIFIED - HIGH ALTITUDE & LADAKH READY",
+    "clearance_tier_gu": "એક્સપિડિશન સર્ટિફાઇડ (લદ્દાખ અને હાઇ-એલ્ટિટ્યુડ માટે ૧૦૦% મંજૂર)",
+    "badge_color": "#D4AF37",
+    "approved": true,
+    "clearance_granted": true,
+    "sos_shield": "24/7 GPS SOS Guard & Chamunda Highway Patrol",
+    "directive": "Full Expedition Clearance Granted. Motorcycle is structurally and mechanically optimal for extreme high-altitude mountain passes.",
+    "directives": [
+      "Full Expedition Clearance Granted. Motorcycle is structurally and mechanically optimal for extreme high-altitude mountain passes."
+    ],
+    "domains": [
+      {
+        "domain": "High-Altitude Fluids & Oil Viscosity",
+        "name": "High-Altitude Fluids & Oil Viscosity",
+        "domain_gu": "હાઇ-એલ્ટિટ્યુડ એન્જિન ઓઇલ અને ફ્લુઇડ વિસ્કોસિટી",
+        "max_pts": 20,
+        "earned_pts": 19,
+        "checks": [
+          {
+            "item": "Motul 7100 15W-50 Viscosity & Sheer Resistance",
+            "status": "Optimal High-Temp Film",
+            "pts": 7
+          },
+          {
+            "item": "DOT 4 Brake Fluid Moisture & Boiling Point (>230°C)",
+            "status": "Moisture <1.5%",
+            "pts": 7
+          },
+          {
+            "item": "Fork Oil Damping & Stanchion Dust Seals Integrity",
+            "status": "Zero Seal Weep",
+            "pts": 6
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Drive Chain & Sprocket Fatigue",
+        "name": "Drive Chain & Sprocket Fatigue",
+        "domain_gu": "ડ્રાઇવ ચેઇન સ્લેક અને સ્પ્રોકેટ લાઇફ",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Drive Chain Slack Specification (25 - 30 mm)",
+            "status": "Perfect 28mm Tension",
+            "pts": 5
+          },
+          {
+            "item": "Rear/Front Sprocket Tooth Profile & Hooking Check",
+            "status": "Even Tooth Profile (<10% Wear)",
+            "pts": 5
+          },
+          {
+            "item": "O-Ring / X-Ring Lubrication & Master Link Clip Clip Orientation",
+            "status": "Lube Saturated & Clip Locked",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Braking Reserve for Mountain Descents",
+        "name": "Braking Reserve for Mountain Descents",
+        "domain_gu": "બ્રેકિંગ રિઝર્વ અને પહાડી ઢોળાવ સલામતી",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Front/Rear ByBre Pad Thickness (>3.5 mm Remaining)",
+            "status": "4.8mm Pad Reserve",
+            "pts": 5
+          },
+          {
+            "item": "Disc Rotor Thickness & Heat Scoring Trueness",
+            "status": "Runout <0.08mm",
+            "pts": 5
+          },
+          {
+            "item": "Dual-Channel ABS Sensor Line Routing & Armoring",
+            "status": "Zero Chafe / Secure",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Electrical & Auxiliary Touring Load",
+        "name": "Electrical & Auxiliary Touring Load",
+        "domain_gu": "ઇલેક્ટ્રિકલ સિસ્ટમ, ફોગ લાઇટ અને ઓલ્ટરનેટર લોડ",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Alternator Charging Under Fog Lights (14.2V @ 2,500 RPM)",
+            "status": "Pass (Healthy 14.18V)",
+            "pts": 5
+          },
+          {
+            "item": "Battery Cold Cranking Reserve (100A Load Test >10.2V)",
+            "status": "Pass (10.6V Strong)",
+            "pts": 5
+          },
+          {
+            "item": "Waterproof Wiring Harness & Auxiliary Fuse Isolation",
+            "status": "Marine-Grade Sealed",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Chassis, Pannier Racks & Luggage Balance",
+        "name": "Chassis, Pannier Racks & Luggage Balance",
+        "domain_gu": "ચેસિસ, લગેજ રેક્સ અને પેનિયર લોડ બેલેન્સ",
+        "max_pts": 20,
+        "earned_pts": 19,
+        "checks": [
+          {
+            "item": "Subframe Luggage Rack Mounting Torques (28 Nm)",
+            "status": "Factory Torqued",
+            "pts": 7
+          },
+          {
+            "item": "Steering Headstock Cone Bearings & Zero Notch Play",
+            "status": "Smooth Travel",
+            "pts": 7
+          },
+          {
+            "item": "Rear Gas Shock Preload Adjusted for Luggage Weight",
+            "status": "Preload Click 5 Set",
+            "pts": 6
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Tyres & High-Speed Highway Heat Endurance",
+        "name": "Tyres & High-Speed Highway Heat Endurance",
+        "domain_gu": "ટાયર્સ, ટ્રેડ ડેપ્થ અને હાઇ-સ્પીડ હીટ રેઝિસ્ટન્સ",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Tread Depth Center/Shoulder (>3.0 mm Highway Spec)",
+            "status": "4.5mm Remaining",
+            "pts": 5
+          },
+          {
+            "item": "Spoke Radial Trueness / Alloy Bead Seating Integrity",
+            "status": "True (<1.0mm)",
+            "pts": 5
+          },
+          {
+            "item": "Valve Stem Rubber Aging & High-Pressure Metal Caps",
+            "status": "New Brass Caps Fitted",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      }
+    ],
+    "spares_kit": {
+      "bike_model": "Himalayan 450",
+      "destination_key": "ladakh_high_altitude",
+      "destination": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+      "terrain": "Touring Route",
+      "total_parts_count": 6,
+      "item_count": 6,
+      "total_kit_mrp": 4500,
+      "total_estimated_cost_inr": 4500,
+      "items": [
+        {
+          "name": "Adjuster Nut, Clutch Cable",
+          "part_number": "RAL00815/B",
+          "mrp": 87,
+          "role": "Lifeline: Snapped clutch cable roadside repair",
+          "purpose": "Lifeline: Snapped clutch cable roadside repair",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 87
+        },
+        {
+          "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+          "part_number": "RAM00021/A",
+          "mrp": 185,
+          "role": "High-Altitude misfire / cold-foul backup",
+          "purpose": "High-Altitude misfire / cold-foul backup",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 185
+        },
+        {
+          "name": "Brake Pad Assembly",
+          "part_number": "KAB00612/A",
+          "mrp": 3003,
+          "role": "Mountain descent friction wear replacement",
+          "purpose": "Mountain descent friction wear replacement",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 3003
+        },
+        {
+          "name": "Heavy-Duty Drive Chain Master Link (520 / 525 O-Ring)",
+          "part_number": "OEM-CML-520",
+          "mrp": 150,
+          "role": "Broken chain reconnection on isolated highway",
+          "purpose": "Broken chain reconnection on isolated highway",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 150
+        },
+        {
+          "name": "Automotive Blade Fuse Emergency Assortment (5 Pcs)",
+          "part_number": "OEM-FUSE-SET",
+          "mrp": 95,
+          "role": "Electrical short-circuit / lighting circuit revival",
+          "purpose": "Electrical short-circuit / lighting circuit revival",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 95
+        },
+        {
+          "name": "Motul 7100 15W-50 4T Synthetic Oil (1L Emergency Top-up)",
+          "part_number": "MOTUL-7100-1L",
+          "mrp": 980,
+          "role": "Extreme high-temperature / mountain grade topping",
+          "purpose": "Extreme high-temperature / mountain grade topping",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 980
+        }
+      ]
+    },
+    "carry_along_spares": [
+      {
+        "name": "Adjuster Nut, Clutch Cable",
+        "part_number": "RAL00815/B",
+        "mrp": 87,
+        "role": "Lifeline: Snapped clutch cable roadside repair",
+        "purpose": "Lifeline: Snapped clutch cable roadside repair",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 87
+      },
+      {
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "part_number": "RAM00021/A",
+        "mrp": 185,
+        "role": "High-Altitude misfire / cold-foul backup",
+        "purpose": "High-Altitude misfire / cold-foul backup",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 185
+      },
+      {
+        "name": "Brake Pad Assembly",
+        "part_number": "KAB00612/A",
+        "mrp": 3003,
+        "role": "Mountain descent friction wear replacement",
+        "purpose": "Mountain descent friction wear replacement",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 3003
+      },
+      {
+        "name": "Heavy-Duty Drive Chain Master Link (520 / 525 O-Ring)",
+        "part_number": "OEM-CML-520",
+        "mrp": 150,
+        "role": "Broken chain reconnection on isolated highway",
+        "purpose": "Broken chain reconnection on isolated highway",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 150
+      },
+      {
+        "name": "Automotive Blade Fuse Emergency Assortment (5 Pcs)",
+        "part_number": "OEM-FUSE-SET",
+        "mrp": 95,
+        "role": "Electrical short-circuit / lighting circuit revival",
+        "purpose": "Electrical short-circuit / lighting circuit revival",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 95
+      },
+      {
+        "name": "Motul 7100 15W-50 4T Synthetic Oil (1L Emergency Top-up)",
+        "part_number": "MOTUL-7100-1L",
+        "mrp": 980,
+        "role": "Extreme high-temperature / mountain grade topping",
+        "purpose": "Extreme high-temperature / mountain grade topping",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 980
+      }
+    ],
+    "spares_total_cost": 4500,
+    "passport_html_file": "/home/alpesh/chamunda_re_enterprise/data/expeditions/EXP-RE-20261202-2638.html",
+    "qr_verification_url": "http://127.0.0.1:8080/expedition/EXP-RE-20261202-2638",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAAC5CAIAAAD7zwkLAAAEWklEQVR4nO3dO7LTQBAFUB5FzCZI2f9KSNkEG3hkBArGt2u6RzJ1TmrLknm3uprxfD4+Pz+/QODr3Q/A25AVUrJCSlZIyQopWSElK6RkhZSskPq2fvn7zx9nnuPPr9/5fUtvLt33ovExSjdq/IIl64dUV0jJCilZISUrpF70thfr3qdkp197SMddeox197rzVDtKX0FdISUrpGSFlKyQqvW2F6XOqLEjK33U+iFLLee61W18teTYX0FdISUrpGSFlKyQ2upt5zROFTjWkJaa6HekrpCSFVKyQkpWSD20t90ZTi19VOOg584nNw7jzlFXSMkKKVkhJSuktnrbuRascdbB3EOuG9Jj68GONcLqCilZISUrpGSFVK23PfbDeuM02NInN157bJD3GHWFlKyQkhVSskLq4y3Obpjbi+uuMd8LcxL4r8gKKVkhJSukavvb7izxusvO6Grjmx9y3zX729JDVkjJCilZIfWit71rRm2pX5ubZrB+8465/wfMjUSrK6RkhZSskJIVUlvjtju/pM8dJla6ttQmrz1z2LqRukJKVkjJCilZIdU537ZxxLDx/Nqdax9y4MJa4/SGNXWFlKyQkhVSskKq1tv+B8OaO898VzPbuP5t51p1hZSskJIVUrJC6kVve2zPgWPbv77FPIqdBWBzWy6oK6RkhZSskJIVUufmJJTM7QxwrNW9a1OF0mOUqCukZIWUrJCSFVKd47braxt/0J+779y1c43/se+rrpCSFVKyQkpWSJ07u+Ehw6lrzzw04SFTFNQVUrJCSlZIyQqp2pm7a43HBMxNzr3rkN21xu51577GbekhK6RkhZSskBqck7A2d2hCqQO9aw3bzrXHGv8LdYWUrJCSFVKyQmpwLdncuqyd4dSHLOJ6yGHGpb+RukJKVkjJCilZIbU1J+HY2Gvp1dInl55qbpOzu7pXcxIYISukZIWUrJCqnbm749gGr3MDpo0rze6adbB+jDV1hZSskJIVUrJCqjZuu+7IHjL4WLq25NgatvV9j/0v4UJdISUrpGSFlKyQ2pqTcOxErIvGxvDYyGyju76RukJKVkjJCilZIbW1T0LJsTVddx1TtjY3qH0xN8atrpCSFVKyQkpWSL0Yt50bfHzIsObO/rY7bz52VkXjhA11hZSskJIVUrJC6txasrW5k2IbtwQ79smlG5U4l4wTZIWUrJCSFVJba8l2zK3LKm2b0NhTz7W6c//sxm0ZISukZIWUrJDq3N92bW4SwtqxKcPr++5cu6PxHDZ1hZSskJIVUrJCaqu3PaZxZHZuEsL6zcc2kVjbmeerrpCSFVKyQkpWSD20t21c7H9svm3pMdYfddcRvGvqCilZISUrpGSFVOf+tneZ212s8Qf9xq0PGjc5K1FXSMkKKVkhJSukar3tsRHDZx411rjXQemTd15tnAuhrpCSFVKyQkpWSL04uwH+UVdIyQopWSElK6RkhZSskJIVUrJCSlZI/QX6DNBgL6TxmQAAAABJRU5ErkJggg==",
+    "whatsapp_message_gu": "🏔️ *ચામુંડા રોયલ એનફિલ્ડ એક્સપિડિશન ક્લિયરન્સ પાસપોર્ટ* 📜\n\nનમસ્તે શ્રી Alpesh Patel (Expedition Lead) જી!\nઆપની રોયલ એનફિલ્ડ *Himalayan 450* (`GJ-01-RE-2024`) નું ૪૮-પોઇન્ટ પ્રી-ટુર ઓડિટ પૂર્ણ થયું છે.\n\n🎯 *એક્સપિડિશન સ્કોર:* *94.0 / 100*\n🏅 *ક્લિયરન્સ સ્ટેટસ:* *એક્સપિડિશન સર્ટિફાઇડ (લદ્દાખ અને હાઇ-એલ્ટિટ્યુડ માટે ૧૦૦% મંજૂર)*\n🗺️ *પ્લાન્ડ ટૂર:* લેહ-લદ્દાખ અને સ્પીતિ વેલી (હાઇ-એલ્ટિટ્યુડ એક્સપિડિશન) (~3,500 KM)\n📦 *ટ્રિપ સ્પેર કીટ:* 6 સ્પેરપાર્ટ્સ પેકેજ (₹4,500)\n\n🚨 *૨૪/૭ હાઇવે બ્રેકડાઉન SOS હેલ્પલાઇન:* +91 98250 12345\n📱 *ડિજિટલ પાસપોર્ટ લાઈવ જુઓ:* http://127.0.0.1:8080/expedition/EXP-RE-20261202-2638\n\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "🏔️ *Chamunda Royal Enfield Expedition Clearance Passport* 📜\n\nNamaste Alpesh Patel (Expedition Lead) ji!\n48-Point Pre-Touring Inspection completed for your *Himalayan 450* (`GJ-01-RE-2024`).\n\n🎯 *Touring Readiness Score:* *94.0 / 100*\n🏅 *Clearance Status:* *EXPEDITION CERTIFIED - HIGH ALTITUDE & LADAKH READY*\n🗺️ *Destination:* Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero) (~3,500 KM)\n📦 *Essential Spares Kit:* 6 Parts (₹4,500)\n\n🚨 *24/7 Highway SOS Helpline:* +91 98250 12345\n📱 *Verify Digital Passport:* http://127.0.0.1:8080/expedition/EXP-RE-20261202-2638\n\nChamunda Automobile Parts & Service - Royal Enfield Specialists"
+  },
+  {
+    "exp_id": "EXP-RE-20261202-2637",
+    "expedition_id": "EXP-RE-20261202-2637",
+    "timestamp": "2026-12-02T23:00:37.921742",
+    "rider_name": "Alpesh Patel",
+    "phone": "+91 98250 54321",
+    "bike_model": "Himalayan 450",
+    "registration_no": "GJ-01-RE-4500",
+    "destination_key": "ladakh_high_altitude",
+    "destination_title": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+    "destination_name": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+    "destination_terrain": "Extreme Altitude",
+    "planned_km": 4200,
+    "total_score": 94.0,
+    "clearance_tier": "EXPEDITION CERTIFIED - HIGH ALTITUDE & LADAKH READY",
+    "clearance_tier_gu": "એક્સપિડિશન સર્ટિફાઇડ (લદ્દાખ અને હાઇ-એલ્ટિટ્યુડ માટે ૧૦૦% મંજૂર)",
+    "badge_color": "#D4AF37",
+    "approved": true,
+    "clearance_granted": true,
+    "sos_shield": "24/7 GPS SOS Guard & Chamunda Highway Patrol",
+    "directive": "Full Expedition Clearance Granted. Motorcycle is structurally and mechanically optimal for extreme high-altitude mountain passes.",
+    "directives": [
+      "Full Expedition Clearance Granted. Motorcycle is structurally and mechanically optimal for extreme high-altitude mountain passes."
+    ],
+    "domains": [
+      {
+        "domain": "High-Altitude Fluids & Oil Viscosity",
+        "name": "High-Altitude Fluids & Oil Viscosity",
+        "domain_gu": "હાઇ-એલ્ટિટ્યુડ એન્જિન ઓઇલ અને ફ્લુઇડ વિસ્કોસિટી",
+        "max_pts": 20,
+        "earned_pts": 19,
+        "checks": [
+          {
+            "item": "Motul 7100 15W-50 Viscosity & Sheer Resistance",
+            "status": "Optimal High-Temp Film",
+            "pts": 7
+          },
+          {
+            "item": "DOT 4 Brake Fluid Moisture & Boiling Point (>230°C)",
+            "status": "Moisture <1.5%",
+            "pts": 7
+          },
+          {
+            "item": "Fork Oil Damping & Stanchion Dust Seals Integrity",
+            "status": "Zero Seal Weep",
+            "pts": 6
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Drive Chain & Sprocket Fatigue",
+        "name": "Drive Chain & Sprocket Fatigue",
+        "domain_gu": "ડ્રાઇવ ચેઇન સ્લેક અને સ્પ્રોકેટ લાઇફ",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Drive Chain Slack Specification (25 - 30 mm)",
+            "status": "Perfect 28mm Tension",
+            "pts": 5
+          },
+          {
+            "item": "Rear/Front Sprocket Tooth Profile & Hooking Check",
+            "status": "Even Tooth Profile (<10% Wear)",
+            "pts": 5
+          },
+          {
+            "item": "O-Ring / X-Ring Lubrication & Master Link Clip Clip Orientation",
+            "status": "Lube Saturated & Clip Locked",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Braking Reserve for Mountain Descents",
+        "name": "Braking Reserve for Mountain Descents",
+        "domain_gu": "બ્રેકિંગ રિઝર્વ અને પહાડી ઢોળાવ સલામતી",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Front/Rear ByBre Pad Thickness (>3.5 mm Remaining)",
+            "status": "4.8mm Pad Reserve",
+            "pts": 5
+          },
+          {
+            "item": "Disc Rotor Thickness & Heat Scoring Trueness",
+            "status": "Runout <0.08mm",
+            "pts": 5
+          },
+          {
+            "item": "Dual-Channel ABS Sensor Line Routing & Armoring",
+            "status": "Zero Chafe / Secure",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Electrical & Auxiliary Touring Load",
+        "name": "Electrical & Auxiliary Touring Load",
+        "domain_gu": "ઇલેક્ટ્રિકલ સિસ્ટમ, ફોગ લાઇટ અને ઓલ્ટરનેટર લોડ",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Alternator Charging Under Fog Lights (14.2V @ 2,500 RPM)",
+            "status": "Pass (Healthy 14.18V)",
+            "pts": 5
+          },
+          {
+            "item": "Battery Cold Cranking Reserve (100A Load Test >10.2V)",
+            "status": "Pass (10.6V Strong)",
+            "pts": 5
+          },
+          {
+            "item": "Waterproof Wiring Harness & Auxiliary Fuse Isolation",
+            "status": "Marine-Grade Sealed",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Chassis, Pannier Racks & Luggage Balance",
+        "name": "Chassis, Pannier Racks & Luggage Balance",
+        "domain_gu": "ચેસિસ, લગેજ રેક્સ અને પેનિયર લોડ બેલેન્સ",
+        "max_pts": 20,
+        "earned_pts": 19,
+        "checks": [
+          {
+            "item": "Subframe Luggage Rack Mounting Torques (28 Nm)",
+            "status": "Factory Torqued",
+            "pts": 7
+          },
+          {
+            "item": "Steering Headstock Cone Bearings & Zero Notch Play",
+            "status": "Smooth Travel",
+            "pts": 7
+          },
+          {
+            "item": "Rear Gas Shock Preload Adjusted for Luggage Weight",
+            "status": "Preload Click 5 Set",
+            "pts": 6
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Tyres & High-Speed Highway Heat Endurance",
+        "name": "Tyres & High-Speed Highway Heat Endurance",
+        "domain_gu": "ટાયર્સ, ટ્રેડ ડેપ્થ અને હાઇ-સ્પીડ હીટ રેઝિસ્ટન્સ",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Tread Depth Center/Shoulder (>3.0 mm Highway Spec)",
+            "status": "4.5mm Remaining",
+            "pts": 5
+          },
+          {
+            "item": "Spoke Radial Trueness / Alloy Bead Seating Integrity",
+            "status": "True (<1.0mm)",
+            "pts": 5
+          },
+          {
+            "item": "Valve Stem Rubber Aging & High-Pressure Metal Caps",
+            "status": "New Brass Caps Fitted",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      }
+    ],
+    "spares_kit": {
+      "bike_model": "Himalayan 450",
+      "destination_key": "ladakh_high_altitude",
+      "destination": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+      "terrain": "Touring Route",
+      "total_parts_count": 6,
+      "item_count": 6,
+      "total_kit_mrp": 4500,
+      "total_estimated_cost_inr": 4500,
+      "items": [
+        {
+          "name": "Adjuster Nut, Clutch Cable",
+          "part_number": "RAL00815/B",
+          "mrp": 87,
+          "role": "Lifeline: Snapped clutch cable roadside repair",
+          "purpose": "Lifeline: Snapped clutch cable roadside repair",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 87
+        },
+        {
+          "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+          "part_number": "RAM00021/A",
+          "mrp": 185,
+          "role": "High-Altitude misfire / cold-foul backup",
+          "purpose": "High-Altitude misfire / cold-foul backup",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 185
+        },
+        {
+          "name": "Brake Pad Assembly",
+          "part_number": "KAB00612/A",
+          "mrp": 3003,
+          "role": "Mountain descent friction wear replacement",
+          "purpose": "Mountain descent friction wear replacement",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 3003
+        },
+        {
+          "name": "Heavy-Duty Drive Chain Master Link (520 / 525 O-Ring)",
+          "part_number": "OEM-CML-520",
+          "mrp": 150,
+          "role": "Broken chain reconnection on isolated highway",
+          "purpose": "Broken chain reconnection on isolated highway",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 150
+        },
+        {
+          "name": "Automotive Blade Fuse Emergency Assortment (5 Pcs)",
+          "part_number": "OEM-FUSE-SET",
+          "mrp": 95,
+          "role": "Electrical short-circuit / lighting circuit revival",
+          "purpose": "Electrical short-circuit / lighting circuit revival",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 95
+        },
+        {
+          "name": "Motul 7100 15W-50 4T Synthetic Oil (1L Emergency Top-up)",
+          "part_number": "MOTUL-7100-1L",
+          "mrp": 980,
+          "role": "Extreme high-temperature / mountain grade topping",
+          "purpose": "Extreme high-temperature / mountain grade topping",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 980
+        }
+      ]
+    },
+    "carry_along_spares": [
+      {
+        "name": "Adjuster Nut, Clutch Cable",
+        "part_number": "RAL00815/B",
+        "mrp": 87,
+        "role": "Lifeline: Snapped clutch cable roadside repair",
+        "purpose": "Lifeline: Snapped clutch cable roadside repair",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 87
+      },
+      {
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "part_number": "RAM00021/A",
+        "mrp": 185,
+        "role": "High-Altitude misfire / cold-foul backup",
+        "purpose": "High-Altitude misfire / cold-foul backup",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 185
+      },
+      {
+        "name": "Brake Pad Assembly",
+        "part_number": "KAB00612/A",
+        "mrp": 3003,
+        "role": "Mountain descent friction wear replacement",
+        "purpose": "Mountain descent friction wear replacement",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 3003
+      },
+      {
+        "name": "Heavy-Duty Drive Chain Master Link (520 / 525 O-Ring)",
+        "part_number": "OEM-CML-520",
+        "mrp": 150,
+        "role": "Broken chain reconnection on isolated highway",
+        "purpose": "Broken chain reconnection on isolated highway",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 150
+      },
+      {
+        "name": "Automotive Blade Fuse Emergency Assortment (5 Pcs)",
+        "part_number": "OEM-FUSE-SET",
+        "mrp": 95,
+        "role": "Electrical short-circuit / lighting circuit revival",
+        "purpose": "Electrical short-circuit / lighting circuit revival",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 95
+      },
+      {
+        "name": "Motul 7100 15W-50 4T Synthetic Oil (1L Emergency Top-up)",
+        "part_number": "MOTUL-7100-1L",
+        "mrp": 980,
+        "role": "Extreme high-temperature / mountain grade topping",
+        "purpose": "Extreme high-temperature / mountain grade topping",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 980
+      }
+    ],
+    "spares_total_cost": 4500,
+    "passport_html_file": "/home/alpesh/chamunda_re_enterprise/data/expeditions/EXP-RE-20261202-2637.html",
+    "qr_verification_url": "http://127.0.0.1:8080/expedition/EXP-RE-20261202-2637",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAAC5CAIAAAD7zwkLAAAERUlEQVR4nO3dMXIcOQwFUNvl2JfYdO9/kk33Er6AnHdAfRYBNOV6L9WMukf6hYIoNvj94+PjGwR+vH0DfBmyQkpWSMkKKVkhJSukZIWUrJCSFVI/11/+9e8/M/fx+7//8+tuvXjrug+Ft7F1ocIPuGV9k+oKKVkhJSukZIXUJ73tw7r32XLSr13ScW/dxrp7PbmrE1sfQV0hJSukZIWUrJDa620ftjqjt7q59U1utZzrVrfwq1vGfgvqCilZISUrpGSF1FFv26ewTxxrSLea6K9IXSElK6RkhZSskLq0t+1b1jzZynqyqrtW+Hn7qCukZIWUrJCSFVJHvW1fC3byiNdYn3iyXlxorBFWV0jJCilZISUrpPZ627F/rBdug936zoXvHVvkHaOukJIVUrJCSlZIff8SZzcUdnOFg7sK2ZPAX0VWSMkKKVkhtTff9mSrQJ++AQWFL77kumvm21JDVkjJCilZIfVJb3vnjtr1iwu3GZzc1Vrf3wF9K9HqCilZISUrpGSFVOV+263GsG+bwdaL13e19Z3/gilfa+oKKVkhJSukZIXUJ/ttxw6dXV+3sMcc21ewNtbaF96zukJKVkjJCilZIdU437Zv10GfO5vZk7Xmwr8/1BVSskJKVkjJCqnKddv1e+9cMB3bddB3ob6f1YO6QkpWSMkKKVkhdfQsWeGDWG/NOugbSlv4o7tkPIW6QkpWSMkKKVkhdcu6beF1TxTec9+5ZIULtVvvVVdIyQopWSElK6SOzm4YG6A1tnB556EJl2xRUFdIyQopWSElK6SOzm4o/P/+lsLzCMYO2V0r7F5PrmvdlhqyQkpWSMkKqcYzd/v2zK71bQbYUng+2CXr4+oKKVkhJSukZIXUXm/bd7zr2FLsW0/H9V3oxNZas7pCSlZIyQopWSG19yxZ4TSDsVMh+gbLjt3GicIWW10hJSukZIWUrJBqnJNwoq/zLZwftuWSHRon1BVSskJKVkjJCqm9c8nGVki3OrKx4QZjS8Dr644dA/GgrpCSFVKyQkpWSL125u5a336GsVO83hrC61wy3icrpGSFlKyQqtyTUPji9XsfxhrhE2P7bfuef1NXSMkKKVkhJSukGmeAnRg7zXdL3+G+b52HZk4CLWSFlKyQkhVSe2c39DlZIT3ZnHvSGI5tgy1cTXYuGRNkhZSskJIVUpXPkm05ae7W+kYf9K2Qjs2jOPn46gopWSElK6RkhdTRs2RvDaM68dZ5Ew9bK8InCu9ZXSElK6RkhZSskGqckzBm7ESJk13AfU+pbTnZ56uukJIVUrJCSlZIXdrbFg7SHWt1H8a65jHqCilZISUrpGSF1FFve8k2g76jxsZmLDxcMnrtQV0hJSukZIWUrJDa623HVgxP+rWx82sLH4fr21ZRuBdCXSElK6RkhZSskLp0vi0XUldIyQopWSElK6RkhZSskJIVUrJCSlZI/QHRvdcUFxdHOAAAAABJRU5ErkJggg==",
+    "whatsapp_message_gu": "🏔️ *ચામુંડા રોયલ એનફિલ્ડ એક્સપિડિશન ક્લિયરન્સ પાસપોર્ટ* 📜\n\nનમસ્તે શ્રી Alpesh Patel જી!\nઆપની રોયલ એનફિલ્ડ *Himalayan 450* (`GJ-01-RE-4500`) નું ૪૮-પોઇન્ટ પ્રી-ટુર ઓડિટ પૂર્ણ થયું છે.\n\n🎯 *એક્સપિડિશન સ્કોર:* *94.0 / 100*\n🏅 *ક્લિયરન્સ સ્ટેટસ:* *એક્સપિડિશન સર્ટિફાઇડ (લદ્દાખ અને હાઇ-એલ્ટિટ્યુડ માટે ૧૦૦% મંજૂર)*\n🗺️ *પ્લાન્ડ ટૂર:* લેહ-લદ્દાખ અને સ્પીતિ વેલી (હાઇ-એલ્ટિટ્યુડ એક્સપિડિશન) (~4,200 KM)\n📦 *ટ્રિપ સ્પેર કીટ:* 6 સ્પેરપાર્ટ્સ પેકેજ (₹4,500)\n\n🚨 *૨૪/૭ હાઇવે બ્રેકડાઉન SOS હેલ્પલાઇન:* +91 98250 12345\n📱 *ડિજિટલ પાસપોર્ટ લાઈવ જુઓ:* http://127.0.0.1:8080/expedition/EXP-RE-20261202-2637\n\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "🏔️ *Chamunda Royal Enfield Expedition Clearance Passport* 📜\n\nNamaste Alpesh Patel ji!\n48-Point Pre-Touring Inspection completed for your *Himalayan 450* (`GJ-01-RE-4500`).\n\n🎯 *Touring Readiness Score:* *94.0 / 100*\n🏅 *Clearance Status:* *EXPEDITION CERTIFIED - HIGH ALTITUDE & LADAKH READY*\n🗺️ *Destination:* Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero) (~4,200 KM)\n📦 *Essential Spares Kit:* 6 Parts (₹4,500)\n\n🚨 *24/7 Highway SOS Helpline:* +91 98250 12345\n📱 *Verify Digital Passport:* http://127.0.0.1:8080/expedition/EXP-RE-20261202-2637\n\nChamunda Automobile Parts & Service - Royal Enfield Specialists"
+  },
+  {
+    "exp_id": "EXP-RE-20261202-2636",
+    "expedition_id": "EXP-RE-20261202-2636",
+    "timestamp": "2026-12-02T23:00:36.351519",
+    "rider_name": "Test Rider",
+    "phone": "+91 98000 11111",
+    "bike_model": "Bullet 350",
+    "registration_no": "GJ-01-XX-1111",
+    "destination_key": "desert_run",
+    "destination_title": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+    "destination_name": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+    "destination_terrain": "Extreme Altitude",
+    "planned_km": 2500,
+    "total_score": 66.0,
+    "clearance_tier": "EXPEDITION REJECTED - CRITICAL DEFECTS",
+    "clearance_tier_gu": "એક્સપિડિશન અસ્વીકાર્ય (ગંભીર ખામીઓ - મુસાફરી જોખમી)",
+    "badge_color": "#ef4444",
+    "approved": false,
+    "clearance_granted": false,
+    "sos_shield": "24/7 GPS SOS Guard & Chamunda Highway Patrol",
+    "directive": "Expedition Clearance DENIED. Critical safety items (brakes/chain/tyres) must be overhauled prior to highway travel.",
+    "directives": [
+      "Expedition Clearance DENIED. Critical safety items (brakes/chain/tyres) must be overhauled prior to highway travel."
+    ],
+    "domains": [
+      {
+        "domain": "High-Altitude Fluids & Oil Viscosity",
+        "name": "High-Altitude Fluids & Oil Viscosity",
+        "domain_gu": "હાઇ-એલ્ટિટ્યુડ એન્જિન ઓઇલ અને ફ્લુઇડ વિસ્કોસિટી",
+        "max_pts": 20,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Motul 7100 15W-50 Viscosity & Sheer Resistance",
+            "status": "Optimal High-Temp Film",
+            "pts": 7
+          },
+          {
+            "item": "DOT 4 Brake Fluid Moisture & Boiling Point (>230°C)",
+            "status": "Moisture <1.5%",
+            "pts": 7
+          },
+          {
+            "item": "Fork Oil Damping & Stanchion Dust Seals Integrity",
+            "status": "Zero Seal Weep",
+            "pts": 6
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Drive Chain & Sprocket Fatigue",
+        "name": "Drive Chain & Sprocket Fatigue",
+        "domain_gu": "ડ્રાઇવ ચેઇન સ્લેક અને સ્પ્રોકેટ લાઇફ",
+        "max_pts": 15,
+        "earned_pts": 12,
+        "checks": [
+          {
+            "item": "Drive Chain Slack Specification (25 - 30 mm)",
+            "status": "Perfect 28mm Tension",
+            "pts": 5
+          },
+          {
+            "item": "Rear/Front Sprocket Tooth Profile & Hooking Check",
+            "status": "Even Tooth Profile (<10% Wear)",
+            "pts": 5
+          },
+          {
+            "item": "O-Ring / X-Ring Lubrication & Master Link Clip Clip Orientation",
+            "status": "Lube Saturated & Clip Locked",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Braking Reserve for Mountain Descents",
+        "name": "Braking Reserve for Mountain Descents",
+        "domain_gu": "બ્રેકિંગ રિઝર્વ અને પહાડી ઢોળાવ સલામતી",
+        "max_pts": 15,
+        "earned_pts": 10,
+        "checks": [
+          {
+            "item": "Front/Rear ByBre Pad Thickness (>3.5 mm Remaining)",
+            "status": "4.8mm Pad Reserve",
+            "pts": 5
+          },
+          {
+            "item": "Disc Rotor Thickness & Heat Scoring Trueness",
+            "status": "Runout <0.08mm",
+            "pts": 5
+          },
+          {
+            "item": "Dual-Channel ABS Sensor Line Routing & Armoring",
+            "status": "Zero Chafe / Secure",
+            "pts": 5
+          }
+        ],
+        "status": "ATTENTION"
+      },
+      {
+        "domain": "Electrical & Auxiliary Touring Load",
+        "name": "Electrical & Auxiliary Touring Load",
+        "domain_gu": "ઇલેક્ટ્રિકલ સિસ્ટમ, ફોગ લાઇટ અને ઓલ્ટરનેટર લોડ",
+        "max_pts": 15,
+        "earned_pts": 10,
+        "checks": [
+          {
+            "item": "Alternator Charging Under Fog Lights (14.2V @ 2,500 RPM)",
+            "status": "Pass (Healthy 14.18V)",
+            "pts": 5
+          },
+          {
+            "item": "Battery Cold Cranking Reserve (100A Load Test >10.2V)",
+            "status": "Pass (10.6V Strong)",
+            "pts": 5
+          },
+          {
+            "item": "Waterproof Wiring Harness & Auxiliary Fuse Isolation",
+            "status": "Marine-Grade Sealed",
+            "pts": 5
+          }
+        ],
+        "status": "ATTENTION"
+      },
+      {
+        "domain": "Chassis, Pannier Racks & Luggage Balance",
+        "name": "Chassis, Pannier Racks & Luggage Balance",
+        "domain_gu": "ચેસિસ, લગેજ રેક્સ અને પેનિયર લોડ બેલેન્સ",
+        "max_pts": 20,
+        "earned_pts": 10,
+        "checks": [
+          {
+            "item": "Subframe Luggage Rack Mounting Torques (28 Nm)",
+            "status": "Factory Torqued",
+            "pts": 7
+          },
+          {
+            "item": "Steering Headstock Cone Bearings & Zero Notch Play",
+            "status": "Smooth Travel",
+            "pts": 7
+          },
+          {
+            "item": "Rear Gas Shock Preload Adjusted for Luggage Weight",
+            "status": "Preload Click 5 Set",
+            "pts": 6
+          }
+        ],
+        "status": "ATTENTION"
+      },
+      {
+        "domain": "Tyres & High-Speed Highway Heat Endurance",
+        "name": "Tyres & High-Speed Highway Heat Endurance",
+        "domain_gu": "ટાયર્સ, ટ્રેડ ડેપ્થ અને હાઇ-સ્પીડ હીટ રેઝિસ્ટન્સ",
+        "max_pts": 15,
+        "earned_pts": 10,
+        "checks": [
+          {
+            "item": "Tread Depth Center/Shoulder (>3.0 mm Highway Spec)",
+            "status": "4.5mm Remaining",
+            "pts": 5
+          },
+          {
+            "item": "Spoke Radial Trueness / Alloy Bead Seating Integrity",
+            "status": "True (<1.0mm)",
+            "pts": 5
+          },
+          {
+            "item": "Valve Stem Rubber Aging & High-Pressure Metal Caps",
+            "status": "New Brass Caps Fitted",
+            "pts": 5
+          }
+        ],
+        "status": "ATTENTION"
+      }
+    ],
+    "spares_kit": {
+      "bike_model": "Bullet 350",
+      "destination_key": "desert_run",
+      "destination": "Desert Run",
+      "terrain": "Touring Route",
+      "total_parts_count": 5,
+      "item_count": 5,
+      "total_kit_mrp": 3520,
+      "total_estimated_cost_inr": 3520,
+      "items": [
+        {
+          "name": "Adjuster Nut, Clutch Cable",
+          "part_number": "RAL00815/B",
+          "mrp": 87,
+          "role": "Lifeline: Snapped clutch cable roadside repair",
+          "purpose": "Lifeline: Snapped clutch cable roadside repair",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 87
+        },
+        {
+          "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+          "part_number": "RAM00021/A",
+          "mrp": 185,
+          "role": "High-Altitude misfire / cold-foul backup",
+          "purpose": "High-Altitude misfire / cold-foul backup",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 185
+        },
+        {
+          "name": "Brake Pad Assembly",
+          "part_number": "KAB00612/A",
+          "mrp": 3003,
+          "role": "Mountain descent friction wear replacement",
+          "purpose": "Mountain descent friction wear replacement",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 3003
+        },
+        {
+          "name": "Heavy-Duty Drive Chain Master Link (520 / 525 O-Ring)",
+          "part_number": "OEM-CML-520",
+          "mrp": 150,
+          "role": "Broken chain reconnection on isolated highway",
+          "purpose": "Broken chain reconnection on isolated highway",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 150
+        },
+        {
+          "name": "Automotive Blade Fuse Emergency Assortment (5 Pcs)",
+          "part_number": "OEM-FUSE-SET",
+          "mrp": 95,
+          "role": "Electrical short-circuit / lighting circuit revival",
+          "purpose": "Electrical short-circuit / lighting circuit revival",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 95
+        }
+      ]
+    },
+    "carry_along_spares": [
+      {
+        "name": "Adjuster Nut, Clutch Cable",
+        "part_number": "RAL00815/B",
+        "mrp": 87,
+        "role": "Lifeline: Snapped clutch cable roadside repair",
+        "purpose": "Lifeline: Snapped clutch cable roadside repair",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 87
+      },
+      {
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "part_number": "RAM00021/A",
+        "mrp": 185,
+        "role": "High-Altitude misfire / cold-foul backup",
+        "purpose": "High-Altitude misfire / cold-foul backup",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 185
+      },
+      {
+        "name": "Brake Pad Assembly",
+        "part_number": "KAB00612/A",
+        "mrp": 3003,
+        "role": "Mountain descent friction wear replacement",
+        "purpose": "Mountain descent friction wear replacement",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 3003
+      },
+      {
+        "name": "Heavy-Duty Drive Chain Master Link (520 / 525 O-Ring)",
+        "part_number": "OEM-CML-520",
+        "mrp": 150,
+        "role": "Broken chain reconnection on isolated highway",
+        "purpose": "Broken chain reconnection on isolated highway",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 150
+      },
+      {
+        "name": "Automotive Blade Fuse Emergency Assortment (5 Pcs)",
+        "part_number": "OEM-FUSE-SET",
+        "mrp": 95,
+        "role": "Electrical short-circuit / lighting circuit revival",
+        "purpose": "Electrical short-circuit / lighting circuit revival",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 95
+      }
+    ],
+    "spares_total_cost": 3520,
+    "passport_html_file": "/home/alpesh/chamunda_re_enterprise/data/expeditions/EXP-RE-20261202-2636.html",
+    "qr_verification_url": "http://127.0.0.1:8080/expedition/EXP-RE-20261202-2636",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAAC5CAIAAAD7zwkLAAAERklEQVR4nO3dMZIcNwwFUMvlWJdw6vufxKkv4Qus8g64H0WAzVG9l+7OdM/qFwrisMEfX19ff0Dgz7dvgI8hK6RkhZSskJIVUrJCSlZIyQopWSH11/rHP//5+8x9/P/vf/l1S79cuu5D422ULtT4AUvWN6mukJIVUrJCSlZIfdPbPqx7n5Kdfu2Sjrt0G+vudeeudpQ+grpCSlZIyQopWSFV620fSp3RW93c+iZLLee61W38acmxfwV1hZSskJIVUrJCaqu3ndPYJx5rSEtN9CdSV0jJCilZISUrpC7tbed6zJ2trDurumuNy7hz1BVSskJKVkjJCqmt3nauBSu9885DXDt21osbHWuE1RVSskJKVkjJCqlab3vsi/XGbbCld2587bFF3mPUFVKyQkpWSMkKqR8fcXZDYzfXOLirkT0J/FZkhZSskJIVUrX5tjvTYOfMDSho/OVLrrtmvi09ZIWUrJCSFVLf9LZv7agt9Wtz2wzWv7xj7v8BcyvR6gopWSElK6RkhVTnuWSlxvCSgw9KbfLabzDla01dISUrpGSFlKyQ6txvO3cewdwMsMbrlsztIF5fyLotJ8gKKVkhJSukvultG7/gnjs+69g7v9XMzjXvpdeqK6RkhZSskJIVUrXedq4xnDuOoXHttbE/bbzQ3OLyg7pCSlZIyQopWSHV+SzZzqGzjbsO1tc9NpS2cavAJeMp1BVSskJKVkjJCqmtPQklc0eNzW2caHztsRG9c59XXSElK6RkhZSskNp6lqxxgFbjNNgddx6acMkWBXWFlKyQkhVSskJq6+yGuWMC3lr0fLhzbELjH8e6LSNkhZSskJIVUoPPkq3f6qFxZfaS3amNjf+xVWy9LT1khZSskJIVUrVnyd56LmvtI7rIS8Y1PJSuq66QkhVSskJKVkhtrdu+9U36W4O7ji09N2oc16CukJIVUrJCSlZIfbNuu3bnGIHGxeW5WbGf+OycukJKVkjJCilZIbXV2x57imnuNo5daG5Eb+m1a9Zt6SErpGSFlKyQ2upt1y45xOzYrIOHuXFib30idYWUrJCSFVKyQmrr7IY7T8Z9mJur23gbjRqnDD+oK6RkhZSskJIVUltnN8xp7KkbNa4mHztbrPHQNnWFlKyQkhVSskKqdnbDnGMbGEq3sXOyw9qx/bYPziXjBFkhJSukZIVUbb/tW9/R7yyYzt1zae11bqtAyU6brK6QkhVSskJKVkidm5Nw597Vt1Z1S6/d0bh/Q10hJSukZIWUrJAanJPQaG5rxNwmhNK4hmN29vmqK6RkhZSskJIVUpf2to1HKjQ+4rV+54djXfMx6gopWSElK6RkhdS5c8nesrNSeec5wY2j10rUFVKyQkpWSMkKqVpve8kJYHOrumuNZ4uV3nnnp417IdQVUrJCSlZIyQqpS+fbciF1hZSskJIVUrJCSlZIyQopWSElK6RkhdQvZUDPjvECdAoAAAAASUVORK5CYII=",
+    "whatsapp_message_gu": "🏔️ *ચામુંડા રોયલ એનફિલ્ડ એક્સપિડિશન ક્લિયરન્સ પાસપોર્ટ* 📜\n\nનમસ્તે શ્રી Test Rider જી!\nઆપની રોયલ એનફિલ્ડ *Bullet 350* (`GJ-01-XX-1111`) નું ૪૮-પોઇન્ટ પ્રી-ટુર ઓડિટ પૂર્ણ થયું છે.\n\n🎯 *એક્સપિડિશન સ્કોર:* *66.0 / 100*\n🏅 *ક્લિયરન્સ સ્ટેટસ:* *એક્સપિડિશન અસ્વીકાર્ય (ગંભીર ખામીઓ - મુસાફરી જોખમી)*\n🗺️ *પ્લાન્ડ ટૂર:* લેહ-લદ્દાખ અને સ્પીતિ વેલી (હાઇ-એલ્ટિટ્યુડ એક્સપિડિશન) (~2,500 KM)\n📦 *ટ્રિપ સ્પેર કીટ:* 5 સ્પેરપાર્ટ્સ પેકેજ (₹3,520)\n\n🚨 *૨૪/૭ હાઇવે બ્રેકડાઉન SOS હેલ્પલાઇન:* +91 98250 12345\n📱 *ડિજિટલ પાસપોર્ટ લાઈવ જુઓ:* http://127.0.0.1:8080/expedition/EXP-RE-20261202-2636\n\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "🏔️ *Chamunda Royal Enfield Expedition Clearance Passport* 📜\n\nNamaste Test Rider ji!\n48-Point Pre-Touring Inspection completed for your *Bullet 350* (`GJ-01-XX-1111`).\n\n🎯 *Touring Readiness Score:* *66.0 / 100*\n🏅 *Clearance Status:* *EXPEDITION REJECTED - CRITICAL DEFECTS*\n🗺️ *Destination:* Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero) (~2,500 KM)\n📦 *Essential Spares Kit:* 5 Parts (₹3,520)\n\n🚨 *24/7 Highway SOS Helpline:* +91 98250 12345\n📱 *Verify Digital Passport:* http://127.0.0.1:8080/expedition/EXP-RE-20261202-2636\n\nChamunda Automobile Parts & Service - Royal Enfield Specialists"
+  },
+  {
+    "exp_id": "EXP-RE-20261202-2635",
+    "expedition_id": "EXP-RE-20261202-2635",
+    "timestamp": "2026-12-02T23:00:35.462044",
+    "rider_name": "Ketan Parmar",
+    "phone": "+91 98251 11223",
+    "bike_model": "Classic 350",
+    "registration_no": "GJ-01-KP-3500",
+    "destination_key": "coastal_highway",
+    "destination_title": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+    "destination_name": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+    "destination_terrain": "Extreme Altitude",
+    "planned_km": 1800,
+    "total_score": 83.0,
+    "clearance_tier": "HIGHWAY TOURING READY",
+    "clearance_tier_gu": "હાઇવે ટૂરિંગ રેડી (૨,૫૦૦+ કિમી હાઇવે માટે મંજૂર)",
+    "badge_color": "#10b981",
+    "approved": true,
+    "clearance_granted": true,
+    "sos_shield": "24/7 GPS SOS Guard & Chamunda Highway Patrol",
+    "directive": "Approved for national highway long-distance expeditions. Recommend carrying Chamunda custom spares kit.",
+    "directives": [
+      "Approved for national highway long-distance expeditions. Recommend carrying Chamunda custom spares kit."
+    ],
+    "domains": [
+      {
+        "domain": "High-Altitude Fluids & Oil Viscosity",
+        "name": "High-Altitude Fluids & Oil Viscosity",
+        "domain_gu": "હાઇ-એલ્ટિટ્યુડ એન્જિન ઓઇલ અને ફ્લુઇડ વિસ્કોસિટી",
+        "max_pts": 20,
+        "earned_pts": 17,
+        "checks": [
+          {
+            "item": "Motul 7100 15W-50 Viscosity & Sheer Resistance",
+            "status": "Optimal High-Temp Film",
+            "pts": 7
+          },
+          {
+            "item": "DOT 4 Brake Fluid Moisture & Boiling Point (>230°C)",
+            "status": "Moisture <1.5%",
+            "pts": 7
+          },
+          {
+            "item": "Fork Oil Damping & Stanchion Dust Seals Integrity",
+            "status": "Zero Seal Weep",
+            "pts": 6
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Drive Chain & Sprocket Fatigue",
+        "name": "Drive Chain & Sprocket Fatigue",
+        "domain_gu": "ડ્રાઇવ ચેઇન સ્લેક અને સ્પ્રોકેટ લાઇફ",
+        "max_pts": 15,
+        "earned_pts": 17,
+        "checks": [
+          {
+            "item": "Drive Chain Slack Specification (25 - 30 mm)",
+            "status": "Perfect 28mm Tension",
+            "pts": 5
+          },
+          {
+            "item": "Rear/Front Sprocket Tooth Profile & Hooking Check",
+            "status": "Even Tooth Profile (<10% Wear)",
+            "pts": 5
+          },
+          {
+            "item": "O-Ring / X-Ring Lubrication & Master Link Clip Clip Orientation",
+            "status": "Lube Saturated & Clip Locked",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Braking Reserve for Mountain Descents",
+        "name": "Braking Reserve for Mountain Descents",
+        "domain_gu": "બ્રેકિંગ રિઝર્વ અને પહાડી ઢોળાવ સલામતી",
+        "max_pts": 15,
+        "earned_pts": 12,
+        "checks": [
+          {
+            "item": "Front/Rear ByBre Pad Thickness (>3.5 mm Remaining)",
+            "status": "4.8mm Pad Reserve",
+            "pts": 5
+          },
+          {
+            "item": "Disc Rotor Thickness & Heat Scoring Trueness",
+            "status": "Runout <0.08mm",
+            "pts": 5
+          },
+          {
+            "item": "Dual-Channel ABS Sensor Line Routing & Armoring",
+            "status": "Zero Chafe / Secure",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Electrical & Auxiliary Touring Load",
+        "name": "Electrical & Auxiliary Touring Load",
+        "domain_gu": "ઇલેક્ટ્રિકલ સિસ્ટમ, ફોગ લાઇટ અને ઓલ્ટરનેટર લોડ",
+        "max_pts": 15,
+        "earned_pts": 12,
+        "checks": [
+          {
+            "item": "Alternator Charging Under Fog Lights (14.2V @ 2,500 RPM)",
+            "status": "Pass (Healthy 14.18V)",
+            "pts": 5
+          },
+          {
+            "item": "Battery Cold Cranking Reserve (100A Load Test >10.2V)",
+            "status": "Pass (10.6V Strong)",
+            "pts": 5
+          },
+          {
+            "item": "Waterproof Wiring Harness & Auxiliary Fuse Isolation",
+            "status": "Marine-Grade Sealed",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Chassis, Pannier Racks & Luggage Balance",
+        "name": "Chassis, Pannier Racks & Luggage Balance",
+        "domain_gu": "ચેસિસ, લગેજ રેક્સ અને પેનિયર લોડ બેલેન્સ",
+        "max_pts": 20,
+        "earned_pts": 12,
+        "checks": [
+          {
+            "item": "Subframe Luggage Rack Mounting Torques (28 Nm)",
+            "status": "Factory Torqued",
+            "pts": 7
+          },
+          {
+            "item": "Steering Headstock Cone Bearings & Zero Notch Play",
+            "status": "Smooth Travel",
+            "pts": 7
+          },
+          {
+            "item": "Rear Gas Shock Preload Adjusted for Luggage Weight",
+            "status": "Preload Click 5 Set",
+            "pts": 6
+          }
+        ],
+        "status": "ATTENTION"
+      },
+      {
+        "domain": "Tyres & High-Speed Highway Heat Endurance",
+        "name": "Tyres & High-Speed Highway Heat Endurance",
+        "domain_gu": "ટાયર્સ, ટ્રેડ ડેપ્થ અને હાઇ-સ્પીડ હીટ રેઝિસ્ટન્સ",
+        "max_pts": 15,
+        "earned_pts": 13,
+        "checks": [
+          {
+            "item": "Tread Depth Center/Shoulder (>3.0 mm Highway Spec)",
+            "status": "4.5mm Remaining",
+            "pts": 5
+          },
+          {
+            "item": "Spoke Radial Trueness / Alloy Bead Seating Integrity",
+            "status": "True (<1.0mm)",
+            "pts": 5
+          },
+          {
+            "item": "Valve Stem Rubber Aging & High-Pressure Metal Caps",
+            "status": "New Brass Caps Fitted",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      }
+    ],
+    "spares_kit": {
+      "bike_model": "Classic 350",
+      "destination_key": "coastal_highway",
+      "destination": "Coastal Highway",
+      "terrain": "Touring Route",
+      "total_parts_count": 5,
+      "item_count": 5,
+      "total_kit_mrp": 3520,
+      "total_estimated_cost_inr": 3520,
+      "items": [
+        {
+          "name": "Adjuster Nut, Clutch Cable",
+          "part_number": "RAL00815/B",
+          "mrp": 87,
+          "role": "Lifeline: Snapped clutch cable roadside repair",
+          "purpose": "Lifeline: Snapped clutch cable roadside repair",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 87
+        },
+        {
+          "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+          "part_number": "RAM00021/A",
+          "mrp": 185,
+          "role": "High-Altitude misfire / cold-foul backup",
+          "purpose": "High-Altitude misfire / cold-foul backup",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 185
+        },
+        {
+          "name": "Brake Pad Assembly",
+          "part_number": "KAB00612/A",
+          "mrp": 3003,
+          "role": "Mountain descent friction wear replacement",
+          "purpose": "Mountain descent friction wear replacement",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 3003
+        },
+        {
+          "name": "Heavy-Duty Drive Chain Master Link (520 / 525 O-Ring)",
+          "part_number": "OEM-CML-520",
+          "mrp": 150,
+          "role": "Broken chain reconnection on isolated highway",
+          "purpose": "Broken chain reconnection on isolated highway",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 150
+        },
+        {
+          "name": "Automotive Blade Fuse Emergency Assortment (5 Pcs)",
+          "part_number": "OEM-FUSE-SET",
+          "mrp": 95,
+          "role": "Electrical short-circuit / lighting circuit revival",
+          "purpose": "Electrical short-circuit / lighting circuit revival",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 95
+        }
+      ]
+    },
+    "carry_along_spares": [
+      {
+        "name": "Adjuster Nut, Clutch Cable",
+        "part_number": "RAL00815/B",
+        "mrp": 87,
+        "role": "Lifeline: Snapped clutch cable roadside repair",
+        "purpose": "Lifeline: Snapped clutch cable roadside repair",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 87
+      },
+      {
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "part_number": "RAM00021/A",
+        "mrp": 185,
+        "role": "High-Altitude misfire / cold-foul backup",
+        "purpose": "High-Altitude misfire / cold-foul backup",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 185
+      },
+      {
+        "name": "Brake Pad Assembly",
+        "part_number": "KAB00612/A",
+        "mrp": 3003,
+        "role": "Mountain descent friction wear replacement",
+        "purpose": "Mountain descent friction wear replacement",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 3003
+      },
+      {
+        "name": "Heavy-Duty Drive Chain Master Link (520 / 525 O-Ring)",
+        "part_number": "OEM-CML-520",
+        "mrp": 150,
+        "role": "Broken chain reconnection on isolated highway",
+        "purpose": "Broken chain reconnection on isolated highway",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 150
+      },
+      {
+        "name": "Automotive Blade Fuse Emergency Assortment (5 Pcs)",
+        "part_number": "OEM-FUSE-SET",
+        "mrp": 95,
+        "role": "Electrical short-circuit / lighting circuit revival",
+        "purpose": "Electrical short-circuit / lighting circuit revival",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 95
+      }
+    ],
+    "spares_total_cost": 3520,
+    "passport_html_file": "/home/alpesh/chamunda_re_enterprise/data/expeditions/EXP-RE-20261202-2635.html",
+    "qr_verification_url": "http://127.0.0.1:8080/expedition/EXP-RE-20261202-2635",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAAC5CAIAAAD7zwkLAAAEZElEQVR4nO3dMXLcMAwF0DiTOpdIm/ufJG0ukQs4vQruxxCgtJ732rVXWvsPB8OFwI/Pz89vEPh+9w3wNmSFlKyQkhVSskJKVkjJCilZISUrpH6sX/75+9eZ+/j35+/iujuvvuNdzX2i0nUvrCukZIWUrJCSFVIvatuLde1Tsq7XSsXdTum384l27qqx8t1Ruq51hZSskJIVUrJCqlbbXhyryNa/u1NF7my2lu6qsSBdX2ht5zasK6RkhZSskJIVUlu17ZxSUblTkK5L3fXvrpU6Ft6CdYWUrJCSFVKyQuqhte0xO70BX6BcLbGukJIVUrJCSlZIbdW2x6q5nZ6EuYe4Sjuzc3+rY/8F6wopWSElK6RkhVSttj32wP5a47yCxlfXGjd57/ovWFdIyQopWSElK6Q+nnl2w9zX/aV3fsjwrYewrpCSFVKyQkpWSNXm2zbuVM6VjaXegLkhAw8pohuHOVhXSMkKKVkhJSukavu2x77uv2gs0O462aF0G8c6FkoXsq6QkhVSskJKVkgN9iQ880iFnevO9cw+pNK3b0sPWSElK6RkhdS5ftu53dWd8u3Y/umxXew51hVSskJKVkjJCqmtOQlzo7nmvu5/iLlidq5qtq6QkhVSskJKVki92LdtHA67U6CVrlt657m7ujj28edGTFhXSMkKKVkhJSukOs8lazzUq3FHuDQnYe7shrW75lF4lowRskJKVkjJCqnOOQnrH764q2l0bk5C6UJzPcJrO3926wopWSElK6RkhdTgvu2xR7x2qsjGmyxd6NjfqvRWa9YVUrJCSlZIyQqpzn7bi8YO02NdsY3XPXZIxPo2Gi9kXSElK6RkhZSskKrt2zY2q+44NglhZ2e2ZO55MM+ScQNZISUrpGSFVGdPwlpjkTV3Htr61bl242fuNV9YV0jJCilZISUrpDrPbrjrMa1j3/43dmg8c8jZmnWFlKyQkhVSskLqxb7tXYdrzW16zl23VEXe9TyYZ8k4QVZIyQopWSH1orad6yGdq3xLbzVn7iaPHdZwYV0hJSukZIWUrJAa7EloLLLmZsWWrtu4X9w4A2z9w+vbKLGukJIVUrJCSlZIbc0Am5vy9ZDO1mPf/s9NfmhsFLGukJIVUrJCSlZIde7bNrpryMDa3EEPztzlS5EVUrJCSlZI1Z4lmzM3r2DuCbfLD881ut51iNmFdYWUrJCSFVKyQmrr7IYdc6fqlh5aKzn28eeuu74NPQn0kBVSskJKVkhtnd1w15DWuRbaud6A0mbrsfbbEusKKVkhJSukZIXUuXPJSkrF7M6r6+vuvNWx0cDHZuNaV0jJCilZISUrpB5a217cdYxu41SzubcqsW/LCbJCSlZIyQqprdr22LEIcyMI5poBSrvJOw0Mc+N9L6wrpGSFlKyQkhVStdr22NiEna/sS9XcThPCzoV2+igaRx94lowRskJKVkjJCqmHzrflgawrpGSFlKyQkhVSskJKVkjJCilZISUrpP4DG5TkQ07BJmgAAAAASUVORK5CYII=",
+    "whatsapp_message_gu": "🏔️ *ચામુંડા રોયલ એનફિલ્ડ એક્સપિડિશન ક્લિયરન્સ પાસપોર્ટ* 📜\n\nનમસ્તે શ્રી Ketan Parmar જી!\nઆપની રોયલ એનફિલ્ડ *Classic 350* (`GJ-01-KP-3500`) નું ૪૮-પોઇન્ટ પ્રી-ટુર ઓડિટ પૂર્ણ થયું છે.\n\n🎯 *એક્સપિડિશન સ્કોર:* *83.0 / 100*\n🏅 *ક્લિયરન્સ સ્ટેટસ:* *હાઇવે ટૂરિંગ રેડી (૨,૫૦૦+ કિમી હાઇવે માટે મંજૂર)*\n🗺️ *પ્લાન્ડ ટૂર:* લેહ-લદ્દાખ અને સ્પીતિ વેલી (હાઇ-એલ્ટિટ્યુડ એક્સપિડિશન) (~1,800 KM)\n📦 *ટ્રિપ સ્પેર કીટ:* 5 સ્પેરપાર્ટ્સ પેકેજ (₹3,520)\n\n🚨 *૨૪/૭ હાઇવે બ્રેકડાઉન SOS હેલ્પલાઇન:* +91 98250 12345\n📱 *ડિજિટલ પાસપોર્ટ લાઈવ જુઓ:* http://127.0.0.1:8080/expedition/EXP-RE-20261202-2635\n\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "🏔️ *Chamunda Royal Enfield Expedition Clearance Passport* 📜\n\nNamaste Ketan Parmar ji!\n48-Point Pre-Touring Inspection completed for your *Classic 350* (`GJ-01-KP-3500`).\n\n🎯 *Touring Readiness Score:* *83.0 / 100*\n🏅 *Clearance Status:* *HIGHWAY TOURING READY*\n🗺️ *Destination:* Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero) (~1,800 KM)\n📦 *Essential Spares Kit:* 5 Parts (₹3,520)\n\n🚨 *24/7 Highway SOS Helpline:* +91 98250 12345\n📱 *Verify Digital Passport:* http://127.0.0.1:8080/expedition/EXP-RE-20261202-2635\n\nChamunda Automobile Parts & Service - Royal Enfield Specialists"
+  },
+  {
+    "exp_id": "EXP-RE-20261202-2634",
+    "expedition_id": "EXP-RE-20261202-2634",
+    "timestamp": "2026-12-02T23:00:34.548484",
+    "rider_name": "Alpesh Patel",
+    "phone": "+91 98250 54321",
+    "bike_model": "Himalayan 450",
+    "registration_no": "GJ-01-RE-4500",
+    "destination_key": "ladakh_high_altitude",
+    "destination_title": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+    "destination_name": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+    "destination_terrain": "Extreme Altitude",
+    "planned_km": 4200,
+    "total_score": 99.0,
+    "clearance_tier": "EXPEDITION CERTIFIED - HIGH ALTITUDE & LADAKH READY",
+    "clearance_tier_gu": "એક્સપિડિશન સર્ટિફાઇડ (લદ્દાખ અને હાઇ-એલ્ટિટ્યુડ માટે ૧૦૦% મંજૂર)",
+    "badge_color": "#D4AF37",
+    "approved": true,
+    "clearance_granted": true,
+    "sos_shield": "24/7 GPS SOS Guard & Chamunda Highway Patrol",
+    "directive": "Full Expedition Clearance Granted. Motorcycle is structurally and mechanically optimal for extreme high-altitude mountain passes.",
+    "directives": [
+      "Full Expedition Clearance Granted. Motorcycle is structurally and mechanically optimal for extreme high-altitude mountain passes."
+    ],
+    "domains": [
+      {
+        "domain": "High-Altitude Fluids & Oil Viscosity",
+        "name": "High-Altitude Fluids & Oil Viscosity",
+        "domain_gu": "હાઇ-એલ્ટિટ્યુડ એન્જિન ઓઇલ અને ફ્લુઇડ વિસ્કોસિટી",
+        "max_pts": 20,
+        "earned_pts": 20,
+        "checks": [
+          {
+            "item": "Motul 7100 15W-50 Viscosity & Sheer Resistance",
+            "status": "Optimal High-Temp Film",
+            "pts": 7
+          },
+          {
+            "item": "DOT 4 Brake Fluid Moisture & Boiling Point (>230°C)",
+            "status": "Moisture <1.5%",
+            "pts": 7
+          },
+          {
+            "item": "Fork Oil Damping & Stanchion Dust Seals Integrity",
+            "status": "Zero Seal Weep",
+            "pts": 6
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Drive Chain & Sprocket Fatigue",
+        "name": "Drive Chain & Sprocket Fatigue",
+        "domain_gu": "ડ્રાઇવ ચેઇન સ્લેક અને સ્પ્રોકેટ લાઇફ",
+        "max_pts": 15,
+        "earned_pts": 19,
+        "checks": [
+          {
+            "item": "Drive Chain Slack Specification (25 - 30 mm)",
+            "status": "Perfect 28mm Tension",
+            "pts": 5
+          },
+          {
+            "item": "Rear/Front Sprocket Tooth Profile & Hooking Check",
+            "status": "Even Tooth Profile (<10% Wear)",
+            "pts": 5
+          },
+          {
+            "item": "O-Ring / X-Ring Lubrication & Master Link Clip Clip Orientation",
+            "status": "Lube Saturated & Clip Locked",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Braking Reserve for Mountain Descents",
+        "name": "Braking Reserve for Mountain Descents",
+        "domain_gu": "બ્રેકિંગ રિઝર્વ અને પહાડી ઢોળાવ સલામતી",
+        "max_pts": 15,
+        "earned_pts": 15,
+        "checks": [
+          {
+            "item": "Front/Rear ByBre Pad Thickness (>3.5 mm Remaining)",
+            "status": "4.8mm Pad Reserve",
+            "pts": 5
+          },
+          {
+            "item": "Disc Rotor Thickness & Heat Scoring Trueness",
+            "status": "Runout <0.08mm",
+            "pts": 5
+          },
+          {
+            "item": "Dual-Channel ABS Sensor Line Routing & Armoring",
+            "status": "Zero Chafe / Secure",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Electrical & Auxiliary Touring Load",
+        "name": "Electrical & Auxiliary Touring Load",
+        "domain_gu": "ઇલેક્ટ્રિકલ સિસ્ટમ, ફોગ લાઇટ અને ઓલ્ટરનેટર લોડ",
+        "max_pts": 15,
+        "earned_pts": 15,
+        "checks": [
+          {
+            "item": "Alternator Charging Under Fog Lights (14.2V @ 2,500 RPM)",
+            "status": "Pass (Healthy 14.18V)",
+            "pts": 5
+          },
+          {
+            "item": "Battery Cold Cranking Reserve (100A Load Test >10.2V)",
+            "status": "Pass (10.6V Strong)",
+            "pts": 5
+          },
+          {
+            "item": "Waterproof Wiring Harness & Auxiliary Fuse Isolation",
+            "status": "Marine-Grade Sealed",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Chassis, Pannier Racks & Luggage Balance",
+        "name": "Chassis, Pannier Racks & Luggage Balance",
+        "domain_gu": "ચેસિસ, લગેજ રેક્સ અને પેનિયર લોડ બેલેન્સ",
+        "max_pts": 20,
+        "earned_pts": 15,
+        "checks": [
+          {
+            "item": "Subframe Luggage Rack Mounting Torques (28 Nm)",
+            "status": "Factory Torqued",
+            "pts": 7
+          },
+          {
+            "item": "Steering Headstock Cone Bearings & Zero Notch Play",
+            "status": "Smooth Travel",
+            "pts": 7
+          },
+          {
+            "item": "Rear Gas Shock Preload Adjusted for Luggage Weight",
+            "status": "Preload Click 5 Set",
+            "pts": 6
+          }
+        ],
+        "status": "PASSED"
+      },
+      {
+        "domain": "Tyres & High-Speed Highway Heat Endurance",
+        "name": "Tyres & High-Speed Highway Heat Endurance",
+        "domain_gu": "ટાયર્સ, ટ્રેડ ડેપ્થ અને હાઇ-સ્પીડ હીટ રેઝિસ્ટન્સ",
+        "max_pts": 15,
+        "earned_pts": 15,
+        "checks": [
+          {
+            "item": "Tread Depth Center/Shoulder (>3.0 mm Highway Spec)",
+            "status": "4.5mm Remaining",
+            "pts": 5
+          },
+          {
+            "item": "Spoke Radial Trueness / Alloy Bead Seating Integrity",
+            "status": "True (<1.0mm)",
+            "pts": 5
+          },
+          {
+            "item": "Valve Stem Rubber Aging & High-Pressure Metal Caps",
+            "status": "New Brass Caps Fitted",
+            "pts": 5
+          }
+        ],
+        "status": "PASSED"
+      }
+    ],
+    "spares_kit": {
+      "bike_model": "Himalayan 450",
+      "destination_key": "ladakh_high_altitude",
+      "destination": "Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero)",
+      "terrain": "Touring Route",
+      "total_parts_count": 6,
+      "item_count": 6,
+      "total_kit_mrp": 4500,
+      "total_estimated_cost_inr": 4500,
+      "items": [
+        {
+          "name": "Adjuster Nut, Clutch Cable",
+          "part_number": "RAL00815/B",
+          "mrp": 87,
+          "role": "Lifeline: Snapped clutch cable roadside repair",
+          "purpose": "Lifeline: Snapped clutch cable roadside repair",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 87
+        },
+        {
+          "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+          "part_number": "RAM00021/A",
+          "mrp": 185,
+          "role": "High-Altitude misfire / cold-foul backup",
+          "purpose": "High-Altitude misfire / cold-foul backup",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 185
+        },
+        {
+          "name": "Brake Pad Assembly",
+          "part_number": "KAB00612/A",
+          "mrp": 3003,
+          "role": "Mountain descent friction wear replacement",
+          "purpose": "Mountain descent friction wear replacement",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 3003
+        },
+        {
+          "name": "Heavy-Duty Drive Chain Master Link (520 / 525 O-Ring)",
+          "part_number": "OEM-CML-520",
+          "mrp": 150,
+          "role": "Broken chain reconnection on isolated highway",
+          "purpose": "Broken chain reconnection on isolated highway",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 150
+        },
+        {
+          "name": "Automotive Blade Fuse Emergency Assortment (5 Pcs)",
+          "part_number": "OEM-FUSE-SET",
+          "mrp": 95,
+          "role": "Electrical short-circuit / lighting circuit revival",
+          "purpose": "Electrical short-circuit / lighting circuit revival",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 95
+        },
+        {
+          "name": "Motul 7100 15W-50 4T Synthetic Oil (1L Emergency Top-up)",
+          "part_number": "MOTUL-7100-1L",
+          "mrp": 980,
+          "role": "Extreme high-temperature / mountain grade topping",
+          "purpose": "Extreme high-temperature / mountain grade topping",
+          "criticality": "HIGH",
+          "qty": 1,
+          "price": 980
+        }
+      ]
+    },
+    "carry_along_spares": [
+      {
+        "name": "Adjuster Nut, Clutch Cable",
+        "part_number": "RAL00815/B",
+        "mrp": 87,
+        "role": "Lifeline: Snapped clutch cable roadside repair",
+        "purpose": "Lifeline: Snapped clutch cable roadside repair",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 87
+      },
+      {
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "part_number": "RAM00021/A",
+        "mrp": 185,
+        "role": "High-Altitude misfire / cold-foul backup",
+        "purpose": "High-Altitude misfire / cold-foul backup",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 185
+      },
+      {
+        "name": "Brake Pad Assembly",
+        "part_number": "KAB00612/A",
+        "mrp": 3003,
+        "role": "Mountain descent friction wear replacement",
+        "purpose": "Mountain descent friction wear replacement",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 3003
+      },
+      {
+        "name": "Heavy-Duty Drive Chain Master Link (520 / 525 O-Ring)",
+        "part_number": "OEM-CML-520",
+        "mrp": 150,
+        "role": "Broken chain reconnection on isolated highway",
+        "purpose": "Broken chain reconnection on isolated highway",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 150
+      },
+      {
+        "name": "Automotive Blade Fuse Emergency Assortment (5 Pcs)",
+        "part_number": "OEM-FUSE-SET",
+        "mrp": 95,
+        "role": "Electrical short-circuit / lighting circuit revival",
+        "purpose": "Electrical short-circuit / lighting circuit revival",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 95
+      },
+      {
+        "name": "Motul 7100 15W-50 4T Synthetic Oil (1L Emergency Top-up)",
+        "part_number": "MOTUL-7100-1L",
+        "mrp": 980,
+        "role": "Extreme high-temperature / mountain grade topping",
+        "purpose": "Extreme high-temperature / mountain grade topping",
+        "criticality": "HIGH",
+        "qty": 1,
+        "price": 980
+      }
+    ],
+    "spares_total_cost": 4500,
+    "passport_html_file": "/home/alpesh/chamunda_re_enterprise/data/expeditions/EXP-RE-20261202-2634.html",
+    "qr_verification_url": "http://127.0.0.1:8080/expedition/EXP-RE-20261202-2634",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAAC5CAIAAAD7zwkLAAAEVUlEQVR4nO3dO5IcNxAFQFEhm5eQq/ufRK4uoQssfRjYV4EqdA8j050dNmb3RUURg8+Pr6+vPyDw59MD4GPICilZISUrpGSFlKyQkhVSskJKVkj9tX/55z9/3xnH///+lz+39MOl5y4ah1F6UOMHLNkPUl0hJSukZIWUrJD6prdd7HufkpN+7SUdd2kY++71ZFQnSh9BXSElK6RkhZSskKr1totSZ/RUN7cfZKnl3Le6ja+WXPsrqCukZIWUrJCSFVJHve2cUgu27xOvNaSlJvoTqSukZIWUrJCSFVIv7W0bJz0bl7KezOruNU7jzlFXSMkKKVkhJSukjnrbuRas8Tv6uUGezBc3utYIqyukZIWUrJCSFVK13vbaF+tz/WnjuoKT2eTGSd5r1BVSskJKVkjJCqkfH3F3Q2M313hwVyNrEvityAopWSElK6Rq59uenAY7Z+6AgrmFvU89d8/5tvSQFVKyQkpWSH3T2z61orZxI1bjGWCNzfvc/wPmZqLVFVKyQkpWSMkKqc7zbUuN4bVTWff/1H5UJ0eR/X7UFVKyQkpWSMkKqaO9ZHNff1+7taxxkvepzWPX5prVFVKyQkpWSMkKqdpespdMa8711Iunbg9bNO5/O3mvukJKVkjJCilZIfVNb/vUtbKN7du1Ue3NPWjuNt+FukJKVkjJCilZITV4BthcJzg3B/qJDfi1Y8zUFVKyQkpWSMkKqdq87aLxIKvG555oHPPcvWRz7bk1CfSQFVKyQkpWSN27u6HUrn7EyoFrXrJEQV0hJSukZIWUrJAavLuhdG7A/tWn9qHNLd3dP2iv8Zdj3pYRskJKVkjJCqnBNQl711YsXFsqUBrGyXuvLUZeqCukZIWUrJCSFVKdZ4Bdm3y8ts53bhPXSy4zLv1y1BVSskJKVkjJCqmj9bYn86d7Jye6vuSHF0/dWtbYYqsrpGSFlKyQkhVSnettT17dP/fEyajmzop9atXBfhh76gopWSElK6RkhVTtzt2Sp1qwvZecwHBy5+61ayAW6gopWSElK6RkhdRgbzvXgs3tJZubmW301CdSV0jJCilZISUrpDrPSbi2/HZxssPtWmN4bb3t3P43dYWUrJCSFVKyQure3Q0lc+cVXLsJ+Nr0cWNrv6eukJIVUrJCSlZI1faSzTmZIS29t/H022vLYBtnk91Lxg2yQkpWSMkKqdp626e+o2+cEl3MzZA2Xrz2kq106gopWSElK6RkhdTRXrLGNbOl95amU/fmTt1tnBE+0bgkQ10hJSukZIWUrJAaPCehUeOE6bVFCMsPz+1SKzn51akrpGSFlKyQkhVSL+1tX3Iwwsns6rWu+Rp1hZSskJIVUrJC6qi3fWrycTF3yte1MxYWLzl6baGukJIVUrJCSlZI1XrbazOGJ3urXrLetvSgxgPD5tZCqCukZIWUrJCSFVIvPd+WF1JXSMkKKVkhJSukZIWUrJCSFVKyQkpWSP0CPRHMiBQeBLkAAAAASUVORK5CYII=",
+    "whatsapp_message_gu": "🏔️ *ચામુંડા રોયલ એનફિલ્ડ એક્સપિડિશન ક્લિયરન્સ પાસપોર્ટ* 📜\n\nનમસ્તે શ્રી Alpesh Patel જી!\nઆપની રોયલ એનફિલ્ડ *Himalayan 450* (`GJ-01-RE-4500`) નું ૪૮-પોઇન્ટ પ્રી-ટુર ઓડિટ પૂર્ણ થયું છે.\n\n🎯 *એક્સપિડિશન સ્કોર:* *99.0 / 100*\n🏅 *ક્લિયરન્સ સ્ટેટસ:* *એક્સપિડિશન સર્ટિફાઇડ (લદ્દાખ અને હાઇ-એલ્ટિટ્યુડ માટે ૧૦૦% મંજૂર)*\n🗺️ *પ્લાન્ડ ટૂર:* લેહ-લદ્દાખ અને સ્પીતિ વેલી (હાઇ-એલ્ટિટ્યુડ એક્સપિડિશન) (~4,200 KM)\n📦 *ટ્રિપ સ્પેર કીટ:* 6 સ્પેરપાર્ટ્સ પેકેજ (₹4,500)\n\n🚨 *૨૪/૭ હાઇવે બ્રેકડાઉન SOS હેલ્પલાઇન:* +91 98250 12345\n📱 *ડિજિટલ પાસપોર્ટ લાઈવ જુઓ:* http://127.0.0.1:8080/expedition/EXP-RE-20261202-2634\n\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "🏔️ *Chamunda Royal Enfield Expedition Clearance Passport* 📜\n\nNamaste Alpesh Patel ji!\n48-Point Pre-Touring Inspection completed for your *Himalayan 450* (`GJ-01-RE-4500`).\n\n🎯 *Touring Readiness Score:* *99.0 / 100*\n🏅 *Clearance Status:* *EXPEDITION CERTIFIED - HIGH ALTITUDE & LADAKH READY*\n🗺️ *Destination:* Leh-Ladakh & Spiti Valley (High Altitude / Sub-Zero) (~4,200 KM)\n📦 *Essential Spares Kit:* 6 Parts (₹4,500)\n\n🚨 *24/7 Highway SOS Helpline:* +91 98250 12345\n📱 *Verify Digital Passport:* http://127.0.0.1:8080/expedition/EXP-RE-20261202-2634\n\nChamunda Automobile Parts & Service - Royal Enfield Specialists"
+  },
+  {
     "exp_id": "EXP-RE-20260917-6707",
     "expedition_id": "EXP-RE-20260917-6707",
     "timestamp": "2026-09-17T23:08:27.029620",

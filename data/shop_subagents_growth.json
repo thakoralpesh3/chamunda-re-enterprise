@@ -5,9 +5,9 @@
     "designated_head": "Master Tech Ramesh (12+ Yrs RE Specialist)",
     "level": 5,
     "title": "Autonomous Master Authority",
-    "xp": 3530,
+    "xp": 3580,
     "xp_to_next_level": 1500,
-    "issues_resolved_autonomously": 83,
+    "issues_resolved_autonomously": 84,
     "autonomous_healing_rate": "99.4%",
     "learned_capabilities": [
       "Acoustic Decompressor Tappet Calibration for J-Series",
@@ -17,6 +17,15 @@
       "Autonomous Test Skill: Advanced Twin-Cylinder Exhaust Tuning"
     ],
     "incident_history": [
+      {
+        "incident_id": "INC-BAY_-20261202-230048",
+        "timestamp": "2026-12-02 11:00 PM",
+        "issue": "Pushrod tappet clearance out of spec by 0.05 mm under cold test",
+        "root_cause": "Exhaust rocker arm clearance expanded beyond 0.18 mm tolerance due to thermal expansion.",
+        "applied_solution": "Micrometer calibration applied; hydraulic lifter bled; tappet gap set to intake 0.08 mm, exhaust 0.18 mm. Sound normalized <82 dB.",
+        "new_skill_unlocked": "Precision Hydraulic Rocker Arm Calibration",
+        "xp_awarded": 50
+      },
       {
         "incident_id": "INC-BAY_-20260917-232308",
         "timestamp": "2026-09-17 11:23 PM",
