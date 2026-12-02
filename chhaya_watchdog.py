@@ -537,8 +537,13 @@ class Chhaya247Watchdog:
                 except Exception as e:
                     logger.debug("Model updater auto-discovery error: %s", e)
 
-            # 8. Omni-Agent Autonomous Git Cloud Auto-Sync to GitHub (Runs every 60s)
+            # 8. Omni-Agent Autonomous Git Cloud Auto-Sync & Private Control Queue Poll (Runs every 60s)
             if iteration % 12 == 0:
+                try:
+                    from aradhya_telegram_bot import get_aradhya_telegram_bot
+                    get_aradhya_telegram_bot().sync_private_control_queue()
+                except Exception as q_err:
+                    logger.debug("Private control queue sync error: %s", q_err)
                 try:
                     from omni_git_sync import get_omni_sync_engine
                     sync_summary = get_omni_sync_engine().sync_all(reason="Autonomous Watchdog Auto-Sync")

@@ -71,7 +71,7 @@ class AradhyaCloudSimulator:
         Only Alpesh Sir (thakoralpesh3) or local scheduled simulation runs are permitted.
         """
         permitted_actors = [AUTHORIZED_GITHUB_ACTOR, "alpesh", "github-actions[bot]"]
-        if self.actor not in permitted_actors and not os.getenv("ARADHYA_OVERRIDE_AUTH"):
+        if self.actor not in permitted_actors:
             msg = f"⛔ UNAUTHORIZED ACCESS BLOCKED: Actor '{self.actor}' attempted to access Aradhya Cloud Simulator."
             logger.critical(msg)
             self._log_threat(self.actor, "UNAUTHORIZED_CLOUD_ACCESS_ATTEMPT")

@@ -405,20 +405,14 @@ class AradhyaTelegramBot:
             self.send_message(chat_id, reply)
 
         else:
-            # Natural Language Processing via Cloud Shadow Replicas
-            if self.shadow_mgr:
-                res = self.shadow_mgr.process_remote_offline_query(text, sender="Alpesh Sir (Telegram)")
-                reply = (
-                    f"*{res.get('responding_agent')}:*\n\n"
-                    f"{res.get('response_gu')}\n\n"
-                    f"[English]: {res.get('response_en')}"
-                )
-                self.send_message(chat_id, reply)
-            else:
-                self.send_message(chat_id, f"આદેશ પ્રાપ્ત થયો: '{text}'.")
+            if self._needs_destructive_confirm(text):
+                self.send_message(chat_id, f"🛡️ Confirmation required for destructive command. Re-send as:\n`/confirm {text}`")
+                return
+            out = self._execute_aradhya_command(text)
+            self.send_message(chat_id, out)
 
     def run_polling(self):
-        """Continuous polling loop."""
+        """Continuous polling loop + periodic private GitHub control queue sync."""
         token = self.get_token()
         if not token:
             logger.warning("TELEGRAM_BOT_TOKEN not configured. Bot polling standby.")
@@ -427,9 +421,17 @@ class AradhyaTelegramBot:
         logger.info("🚀 Aradhya 24/7 Telegram Bot Polling Worker started successfully!")
         self.running = True
         offset = 0
+        last_queue_sync = 0.0
 
         while self.running:
             try:
+                now = time.time()
+                if now - last_queue_sync >= 60.0:
+                    last_queue_sync = now
+                    try:
+                        self.sync_private_control_queue()
+                    except Exception as qe:
+                        logger.debug("Queue sync check warning: %s", qe)
                 res = self.api_call("getUpdates", {"offset": offset, "timeout": 20})
                 if res.get("ok") and res.get("result"):
                     for update in res["result"]:
