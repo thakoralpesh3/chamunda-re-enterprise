@@ -81,7 +81,6 @@ class AradhyaTelegramBot:
                     "bot_token": os.getenv("TELEGRAM_BOT_TOKEN", ""),
                     "chat_id": os.getenv("TELEGRAM_CHAT_ID", "") or os.getenv("ALPESH_TELEGRAM_CHAT_ID", ""),
                     "bot_username": "@AradhyaCeoBot",
-                    "auth_pin": "7874"
                 }
             }
         }
@@ -94,8 +93,7 @@ class AradhyaTelegramBot:
                         t_cfg["bot_token"] = os.getenv("TELEGRAM_BOT_TOKEN", "")
                     if not t_cfg.get("chat_id"):
                         t_cfg["chat_id"] = os.getenv("TELEGRAM_CHAT_ID", "") or os.getenv("ALPESH_TELEGRAM_CHAT_ID", "")
-                    if not t_cfg.get("auth_pin"):
-                        t_cfg["auth_pin"] = "7874"
+                    t_cfg.pop("auth_pin", None)
                     return cfg
             except Exception as e:
                 logger.debug("Config error: %s", e)
@@ -138,11 +136,99 @@ class AradhyaTelegramBot:
             return {"ok": False, "error": str(e)}
 
     def send_message(self, chat_id: int | str, text: str, parse_mode: str = "Markdown") -> Dict[str, Any]:
-        return self.api_call("sendMessage", {
-            "chat_id": chat_id,
-            "text": text,
-            "parse_mode": parse_mode
-        })
+        safe_text = (text or "")[:3900]
+        payload: Dict[str, Any] = {"chat_id": chat_id, "text": safe_text}
+        if parse_mode:
+            payload["parse_mode"] = parse_mode
+        res = self.api_call("sendMessage", payload)
+        if not res.get("ok") and parse_mode:
+            # Retry plain text so underscores/asterisks in paths or code never drop alerts.
+            res = self.api_call("sendMessage", {"chat_id": chat_id, "text": safe_text})
+        return res
+
+    def _needs_destructive_confirm(self, text: str) -> bool:
+        t = (text or "").lower()
+        cues = ("rm -rf", "shutdown", "reboot", "poweroff", "mkfs", "dd if=", "kill -9", "lockdown")
+        return any(c in t for c in cues)
+
+    def _execute_aradhya_command(self, task_text: str) -> str:
+        """Execute a work-aware command locally via Aradhya core (and OpenWebUI fallback)."""
+        try:
+            from aradhya_autonomous_core import get_aradhya_engine
+            core = get_aradhya_engine()
+            res = core.process_command(task_text, sender="telegram_mobile", speak_response=False)
+            work_name = res.get("action_data", {}).get("work", {}).get("work_name", "General AI")
+            has_guj = any("\u0a80" <= ch <= "\u0aff" for ch in task_text)
+            body = (res.get("response_gu") if has_guj else res.get("response_en")) or res.get("response_en") or res.get("response_gu") or "Completed."
+            return f"[{work_name}]\n{body}"
+        except Exception as e:
+            logger.warning("Local core dispatch error: %s", e)
+            simulator = AradhyaCloudSimulator(actor="thakoralpesh3") if AradhyaCloudSimulator else None
+            if simulator:
+                res = simulator.execute_command(task_text)
+                return f"[{res.get('agent_assigned')}]\n{res.get('result_summary')}"
+            return f"⚠️ Execution error: {e}"
+
+    def sync_private_control_queue(self) -> int:
+        """Pull HMAC-signed laptop tasks from ~/aradhya-control-private, verify, and execute."""
+        import subprocess
+        ctrl_repo = Path("/home/alpesh/aradhya-control-private")
+        queue_file = ctrl_repo / "queue" / "tasks.json"
+        if not ctrl_repo.exists() or not queue_file.exists():
+            return 0
+        hmac_key = os.getenv("ARADHYA_CMD_HMAC_KEY", "").strip()
+        if not hmac_key:
+            return 0
+
+        try:
+            subprocess.run(["git", "-C", str(ctrl_repo), "pull", "--ff-only"], capture_output=True, timeout=15)
+            q_data = json.loads(queue_file.read_text(encoding="utf-8"))
+        except Exception as e:
+            logger.debug("Private control pull error: %s", e)
+            return 0
+
+        pending = q_data.get("pending_tasks", [])
+        if not pending:
+            return 0
+
+        if str(ctrl_repo / "scripts") not in sys.path:
+            sys.path.insert(0, str(ctrl_repo / "scripts"))
+        from aradhya_cloud_control import verify_task, save_queue
+
+        remaining = []
+        done_count = 0
+        auth_chat = self.get_authorized_chat_id()
+        for task in pending:
+            ok, reason = verify_task(task, hmac_key)
+            if not ok:
+                logger.warning("Rejected queued task %s: %s", task.get("id"), reason)
+                task["rejected_reason"] = reason
+                q_data.setdefault("completed_tasks", []).append(task)
+                continue
+            cmd = task.get("command", "")
+            if self._needs_destructive_confirm(cmd) and not cmd.lower().startswith("confirm:"):
+                out = "⛔ Blocked destructive queued command without explicit 'confirm:' prefix."
+            else:
+                clean_cmd = cmd.split(":", 1)[1].strip() if cmd.lower().startswith("confirm:") else cmd
+                out = self._execute_aradhya_command(clean_cmd)
+            task["status"] = "completed"
+            task["completed_at"] = int(time.time())
+            task["result_preview"] = out[:500]
+            q_data.setdefault("completed_tasks", []).append(task)
+            done_count += 1
+            if auth_chat and self.get_token():
+                self.send_message(auth_chat, f"✅ Queued GitHub Task Done ({task.get('id')})\n\n{out}", parse_mode="")
+
+        q_data["pending_tasks"] = remaining
+        q_data["completed_tasks"] = q_data.get("completed_tasks", [])[-100:]
+        save_queue(q_data, queue_file)
+        try:
+            subprocess.run(["git", "-C", str(ctrl_repo), "add", "queue/tasks.json"], capture_output=True, timeout=10)
+            subprocess.run(["git", "-C", str(ctrl_repo), "commit", "-m", "chore(queue): mark laptop tasks complete [skip ci]"], capture_output=True, timeout=10)
+            subprocess.run(["git", "-C", str(ctrl_repo), "push", "origin", "main"], capture_output=True, timeout=20)
+        except Exception as e:
+            logger.warning("Failed pushing queue state back to private repo: %s", e)
+        return done_count
 
     def handle_message(self, message: Dict[str, Any]):
         chat = message.get("chat", {})
@@ -155,43 +241,20 @@ class AradhyaTelegramBot:
 
         logger.info("Received message from chat_id=%s (@%s): '%s'", chat_id, from_user, text)
 
-        # 1. PIN Authentication check
-        if text.startswith("/auth"):
-            parts = text.split()
-            pin = parts[1] if len(parts) > 1 else ""
-            expected_pin = self.config.get("channels", {}).get("telegram", {}).get("auth_pin", "7874")
-            if pin == expected_pin:
-                self.config["channels"]["telegram"]["chat_id"] = str(chat_id)
-                self._save_config()
-                reply = (
-                    "👑 *જય માતાજી અલ્પેશ સાહેબ!* 🙏\n\n"
-                    "આપનું Telegram એકાઉન્ટ સફળતાપૂર્વક આરાધ્યા ૨૪/૭ બોટ સાથે પેર થઈ ગયું છે.\n"
-                    "હવે માત્ર આપ જ આ બોટ દ્વારા લેપટોપ અને ક્લાઉડને નિયંત્રિત કરી શકશો.\n\n"
-                    "ઉપલબ્ધ કમાન્ડ્સ જોવા માટે `/help` ટાઈપ કરો."
-                )
-                self.send_message(chat_id, reply)
-                return
-            else:
-                self.send_message(chat_id, "❌ ખોટો PIN! એક્સેસ નકારવામાં આવ્યો છે.")
-                return
-
-        # 2. Strict Access Control
+        # Strict numeric TELEGRAM_CHAT_ID whitelist (no auto-pairing PIN backdoor)
         if not self.is_authorized(chat_id):
-            # If no chat_id is set at all, prompt for PIN
+            logger.warning("Blocked unauthorized Telegram message from chat_id=%s", chat_id)
             if not self.get_authorized_chat_id():
                 self.send_message(
                     chat_id,
                     "🔒 *Aradhya 24/7 Security Shield*\n\n"
-                    "જય માતાજી! આ બોટ માત્ર અલ્પેશ સાહેબ (Alpesh Sir) માટે સુરક્ષિત છે.\n"
-                    "કૃપા કરીને પેરિંગ કરવા માટે નીચે મુજબ ટાઈપ કરો:\n"
-                    "`/auth <PIN>`"
+                    "Set `TELEGRAM_CHAT_ID` inside `/home/alpesh/.config/aradhya/notify.env` on the laptop to authorize your account.",
                 )
             else:
-                logger.warning("Blocked unauthorized Telegram message from chat_id=%s", chat_id)
                 self.send_message(
                     chat_id,
                     "⛔ *Access Denied*\n"
-                    "આ બોટ માત્ર અલ્પેશ સાહેબ (Alpesh Sir - Founder & Chairman) માટે ૨૪/૭ સુરક્ષિત છે."
+                    "આ બોટ માત્ર અલ્પેશ સાહેબ (Alpesh Sir) માટે ૨૪/૭ સુરક્ષિત છે."
                 )
             return
 
