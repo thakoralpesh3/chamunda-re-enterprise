@@ -14,7 +14,7 @@
       "today_jobs": 28,
       "today_revenue_inr": 84500,
       "stock_sku_count": 4469,
-      "stock_valuation_inr": 2776400,
+      "stock_valuation_inr": 2766600,
       "status": "Online",
       "color_badge": "success"
     },
@@ -32,7 +32,7 @@
       "today_jobs": 14,
       "today_revenue_inr": 36200,
       "stock_sku_count": 1820,
-      "stock_valuation_inr": 938750,
+      "stock_valuation_inr": 941250,
       "status": "Online",
       "color_badge": "primary"
     },
@@ -50,7 +50,7 @@
       "today_jobs": 11,
       "today_revenue_inr": 24800,
       "stock_sku_count": 1240,
-      "stock_valuation_inr": 688600,
+      "stock_valuation_inr": 689650,
       "status": "Online",
       "color_badge": "info"
     },
@@ -68,7 +68,7 @@
       "today_jobs": 9,
       "today_revenue_inr": 19400,
       "stock_sku_count": 1450,
-      "stock_valuation_inr": 755000,
+      "stock_valuation_inr": 757500,
       "status": "Online",
       "color_badge": "warning"
     },
@@ -86,12 +86,76 @@
       "today_jobs": 8,
       "today_revenue_inr": 22100,
       "stock_sku_count": 1100,
-      "stock_valuation_inr": 616250,
+      "stock_valuation_inr": 620000,
       "status": "Online",
       "color_badge": "danger"
     }
   ],
   "transfers": [
+    {
+      "transfer_id": "TRF-20261202-2702",
+      "timestamp": "2026-12-02 11:01 PM",
+      "from_branch": "HQ-MEHSANA",
+      "from_branch_name": "Mehsana Central Hub & Master Warehouse",
+      "to_branch": "BR-PATAN-01",
+      "to_branch_name": "Patan Heritage Spares & Service Hub",
+      "part_number": "574012/A",
+      "part_name": "OEM Spares Part #574012/A",
+      "quantity": 2,
+      "unit_mrp": 1250.0,
+      "total_value_inr": 2500.0,
+      "requested_by": "Jignesh Prajapati",
+      "status": "In-Transit",
+      "notes": "Emergency test transfer"
+    },
+    {
+      "transfer_id": "TRF-20261202-2702",
+      "timestamp": "2026-12-02 11:01 PM",
+      "from_branch": "HQ-MEHSANA",
+      "from_branch_name": "Mehsana Central Hub & Master Warehouse",
+      "to_branch": "BR-PALAN-04",
+      "to_branch_name": "Palanpur Highway Outpost & Expedition Base",
+      "part_number": "KXA00310",
+      "part_name": "OEM Spares Part #KXA00310",
+      "quantity": 3,
+      "unit_mrp": 1250.0,
+      "total_value_inr": 3750.0,
+      "requested_by": "Dhaval Vaghela",
+      "status": "In-Transit",
+      "notes": "Highway SOS spares buffer"
+    },
+    {
+      "transfer_id": "TRF-20261202-2702",
+      "timestamp": "2026-12-02 11:01 PM",
+      "from_branch": "HQ-MEHSANA",
+      "from_branch_name": "Mehsana Central Hub & Master Warehouse",
+      "to_branch": "BR-UNJHA-03",
+      "to_branch_name": "Unjha Spares Depot & Highway Quick Service",
+      "part_number": "RAM00008/B",
+      "part_name": "OEM Spares Part #RAM00008/B",
+      "quantity": 2,
+      "unit_mrp": 1250.0,
+      "total_value_inr": 2500.0,
+      "requested_by": "Haresh Chaudhari",
+      "status": "In-Transit",
+      "notes": "Urgent front brake overhaul stock"
+    },
+    {
+      "transfer_id": "TRF-20261202-2701",
+      "timestamp": "2026-12-02 11:01 PM",
+      "from_branch": "HQ-MEHSANA",
+      "from_branch_name": "Mehsana Central Hub & Master Warehouse",
+      "to_branch": "BR-VISN-02",
+      "to_branch_name": "Visnagar Express Bay & Diagnostics",
+      "part_number": "574050/C",
+      "part_name": "Genuine Oil Filter Element",
+      "quantity": 5,
+      "unit_mrp": 210.0,
+      "total_value_inr": 1050.0,
+      "requested_by": "Pravin Solanki",
+      "status": "In-Transit",
+      "notes": "Express replenish for evening express bays"
+    },
     {
       "transfer_id": "TRF-20260917-6739",
       "timestamp": "2026-09-17 11:08 PM",
@@ -585,5 +649,5 @@
       "notes": "SOS stock replenishment for Himalayan 450 Abu highway travelers."
     }
   ],
-  "last_sync": "2026-09-17 11:08 PM"
+  "last_sync": "2026-12-02 11:01 PM"
 }

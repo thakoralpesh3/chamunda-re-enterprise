@@ -646,5 +646,41 @@
     "status": "Confirmed",
     "bay_allocated": "Priority Bay #3",
     "created_at": "2026-09-17 23:09:03"
+  },
+  {
+    "booking_id": "BK-RE-20261202-055",
+    "customer_name": "Maheshbhai Vaghela",
+    "phone": "9825199999",
+    "bike_model": "Classic 350 Reborn",
+    "registration_no": "GJ-01-EF-5678",
+    "preferred_date": "Tomorrow 11:00 AM",
+    "customer_issues": "Periodic Engine Service & Tappet Check",
+    "status": "Confirmed",
+    "bay_allocated": "Priority Bay #1",
+    "created_at": "2026-12-02 23:01:44"
+  },
+  {
+    "booking_id": "BK-RE-20261202-056",
+    "customer_name": "Valued Rider",
+    "phone": "+91 98250 12345",
+    "bike_model": "Classic 350",
+    "registration_no": "GJ-01-RE-TEMP",
+    "preferred_date": "Tomorrow 10:00 AM",
+    "customer_issues": "\u0ab8\u0ab0\u0acd\u0ab5\u0abf\u0ab8 \u0aac\u0ac1\u0a95\u0abf\u0a82\u0a97 \u0a95\u0ab0\u0ab5\u0ac0 \u0a9b\u0ac7 Classic 350",
+    "status": "Confirmed",
+    "bay_allocated": "Priority Bay #2",
+    "created_at": "2026-12-02 23:01:46"
+  },
+  {
+    "booking_id": "BK-RE-20261202-057",
+    "customer_name": "Parthivbhai",
+    "phone": "+91 98250 99999",
+    "bike_model": "Meteor 350",
+    "registration_no": "GJ-01-RE-7788",
+    "preferred_date": "Tomorrow 10:00 AM",
+    "customer_issues": "Periodic Service & Engine Sound Check",
+    "status": "Confirmed",
+    "bay_allocated": "Priority Bay #3",
+    "created_at": "2026-12-02 23:01:48"
   }
 ]

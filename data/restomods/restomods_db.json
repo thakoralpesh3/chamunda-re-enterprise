@@ -1,5 +1,1373 @@
 [
   {
+    "resto_id": "RESTO-RE-20261202-2683",
+    "blueprint_id": "RESTO-RE-20261202-2683",
+    "timestamp": "2026-12-02T23:01:23.152607",
+    "customer_name": "API Tester",
+    "phone": "+91 99988 77665",
+    "bike_model": "Classic 350 Reborn",
+    "registration_no": "GJ-01-API-99",
+    "base_style": "cafe_racer",
+    "style_name": "Urban Cafe Racer (અર્બન કેફે રેસર)",
+    "style_name_gu": "અર્બન કેફે રેસર",
+    "custom_paint": "british_racing_green",
+    "paint_name": "British Racing Green Gloss",
+    "stage_tune": "stage_1",
+    "performance_stage": "Stage-1 Street Bolt-On Performance",
+    "tune_name": "Stage-1 Street Bolt-On Performance",
+    "bhp_gain": 3.4,
+    "torque_gain_nm": 4.2,
+    "rto_compliant": true,
+    "timeline_days": 18,
+    "parts_total": 16266.0,
+    "fabrication_cost": 42000.0,
+    "paint_cost": 18000.0,
+    "tune_cost": 14500.0,
+    "cost_breakdown": {
+      "style_labor": 42000.0,
+      "paint_finish": 18000.0,
+      "performance_tuning": 23000.0,
+      "vintage_ci_package": 0.0,
+      "bom_spares": 16266.0
+    },
+    "performance_specs": {
+      "hp_gain": "+3.4 HP",
+      "torque_gain": "+4.2 Nm",
+      "top_speed_gain": "+8-12 km/h",
+      "accel_improvement": "-0.7s (0-60 km/h)",
+      "exhaust_note_db": "82.8 dB",
+      "rto_legal_noise": true
+    },
+    "grand_total": 99266.0,
+    "bom_items": [
+      {
+        "category": "Acoustic Exhaust",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "part_number": "RAK02373/A",
+        "mrp": 473.0,
+        "qty": 1,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "category": "Air Intake & Fuel",
+        "name": "Air Filter Box Assembly",
+        "part_number": "RLY00268/B",
+        "mrp": 1108.0,
+        "qty": 1,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "category": "Ignition Electrical",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "part_number": "RAM00021/A",
+        "mrp": 185.0,
+        "qty": 1,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "category": "Chassis & Ergonomics",
+        "name": "Handcrafted Urban Cafe Racer Handlebar Assembly",
+        "part_number": "CHAM-HBAR-CUSTOM",
+        "mrp": 3800.0,
+        "qty": 1,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "category": "Upholstery & Saddle",
+        "name": "Chamunda Hand-Stitched Saddle (Urban Cafe Racer)",
+        "part_number": "CHAM-SEAT-LEATHER",
+        "mrp": 6200.0,
+        "qty": 1,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "category": "LED Lighting",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "part_number": "CHAM-LED-VINTAGE",
+        "mrp": 4500.0,
+        "qty": 1,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "bom_parts": [
+      {
+        "sku": "RAK02373/A",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "category": "Acoustic Exhaust",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "sku": "RLY00268/B",
+        "name": "Air Filter Box Assembly",
+        "category": "Air Intake & Fuel",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "sku": "RAM00021/A",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "category": "Ignition Electrical",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "sku": "CHAM-HBAR-CUSTOM",
+        "name": "Handcrafted Urban Cafe Racer Handlebar Assembly",
+        "category": "Chassis & Ergonomics",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "sku": "CHAM-SEAT-LEATHER",
+        "name": "Chamunda Hand-Stitched Saddle (Urban Cafe Racer)",
+        "category": "Upholstery & Saddle",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "sku": "CHAM-LED-VINTAGE",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "category": "LED Lighting",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "blueprint_html_file": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2683.html",
+    "blueprint_html_path": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2683.html",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAN4AAADeCAIAAADdBSngAAAE/UlEQVR4nO3dS44kNRRAURoxZhNM2f9KmLIJNpDMCQSW5ee41X3OsJUZWZV9ZemV4/Pt8/n8BD0/v/0DwL+TJlHSJEqaREmTKGkSJU2ipEmUNImSJlHSJOqXlRf9+vtv0z/Hf/jrjz//8S8rP8/zXSueR145zqnvZ+83fffIe1a+VasmUdIkSppESZMoaRK1NKE/7c2/K/Ymx/4EujL7z83jc+9asfd7WTWJkiZR0iRKmkRJk6jNCf3p1GQ9965Tx9mbtW/O7HtnAqwcZ8Wp/x2rJlHSJEqaREmTKGkSdWxCv2nvLPfnu27O2ns/Ye3cgJusmkRJkyhpEiVNoqRJ1Jec0PeuDZ87i3vuyHuf9X1M8VZNoqRJlDSJkiZR0iTq2IR+c0o9ZW6SfffI714FcIpVkyhpEiVNoqRJlDSJ2pzQ392lndsf3zur/N2rzk+ddV/bebdqEiVNoqRJlDSJkiZRSxN6f3/83Su43/2sude8y6pJlDSJkiZR0iRKmkR9+3w+//uiU/Nvf9f45j3PT3n3ye9zT6u3ahIlTaKkSZQ0iZImUbk99Jv3YJ8zN+3O7dfPnRu/981bNYmSJlHSJEqaREmTqM099Ke5K51vTrunjvzU/6w99tD54UiTKGkSJU2ipEnU5h76yr723nHmJr4VN/+GsHecU5/efxq7VZMoaRIlTaKkSZQ0iVqa0Ofmu3fn8ZtH3rM3EffvLb/CqkmUNImSJlHSJEqaRA1eh/4V96P3zP2me5/+Fa9nf7JqEiVNoqRJlDSJkiZRm3voK27eY/zmc8z3zD2x/aabd+SzahIlTaKkSZQ0iZImUUsT+tPcRDw3A777rLebV3DPfZbr0EGaVEmTKGkSJU2iNif0p7md7pvz+Km/M+y5uYPff2KdVZMoaRIlTaKkSZQ0iTo2oT/t7ZjvHWfvXXN73zdn29pnedoa3zlpEiVNoqRJlDSJOnanuJv3Bl/59FNOPWluTu3MBPdy5zsnTaKkSZQ0iZImUceetrbyrhWn5s2VObr21LYf5/z5FVZNoqRJlDSJkiZR0iTq2+fz+d8XzU3oN6+PvnlfuFOfPmfuCXqnvjGrJlHSJEqaREmTKGkSdew69LmrxU/9PO8e56l2HsK794V7smoSJU2ipEmUNImSJlHHrkNf8e79w+f262tT/M3vee7bsGoSJU2ipEmUNImSJlGbe+hzs+3cxHfqaWsrbl4X/+459nNHtmoSJU2ipEmUNImSJlHHrkM/NW++e1f2uSPfPOe//x26Dp0vTJpESZMoaRIlTaKWJvSar/iE9D03J+Knm/eFe7JqEiVNoqRJlDSJkiZRm09bu+nU9D13/7TaXfJW7H36zafIWTWJkiZR0iRKmkRJk6jN69DnZsmbe8Tv7qHPTfF7e9975v7OYNUkSppESZMoaRIlTaIGn7a24uZkfcrcGfWnPmvvNXPsofNdkSZR0iRKmkRJk6hjE/pN756dvuLUzvu7z3F7unluvFWTKGkSJU2ipEmUNIn6khP609xzyvbU7ue2966b18U/WTWJkiZR0iRKmkRJk6hjE/rNae7ms9ffvZf7nrlrzFdec+pcBasmUdIkSppESZMoaRK1OaF/xeua545z6hrzuZ33ubPT5/birZpESZMoaRIlTaKkSdSXfB46PwKrJlHSJEqaREmTKGkSJU2ipEmUNImSJlHSJEqaRP0NEhzpstSPFIsAAAAASUVORK5CYII=",
+    "whatsapp_message_gu": "👑 *ચામુંડા રોયલ એનફિલ્ડ કસ્ટમ રેસ્ટો-મોડ બ્લુપ્રિન્ટ*\nનમસ્તે API Tester,\nઆપના Classic 350 Reborn (GJ-01-API-99) માટે કસ્ટમ Urban Cafe Racer (અર્બન કેફે રેસર) બ્લુપ્રિન્ટ તૈયાર છે:\n🎨 *પેઇન્ટ:* British Racing Green Gloss\n⚡ *પરફોર્મન્સ:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *સમયગાળો:* 18 દિવસ\n💰 *કુલ એસ્ટીમેટ:* ₹99,266.00\n📱 *ડિજિટલ બ્લુપ્રિન્ટ જુઓ:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2683\n\nચામુંડા ઓટોમોબાઇલ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "👑 *Chamunda Royal Enfield Custom Resto-Mod Blueprint*\nDear API Tester,\nCustom Urban Cafe Racer blueprint for your Classic 350 Reborn (GJ-01-API-99) is ready:\n🎨 *Paint:* British Racing Green Gloss\n⚡ *Performance:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *Timeline:* 18 Working Days\n💰 *Total Investment:* ₹99,266.00\n📱 *View Blueprint:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2683\n\nChamunda Automobile - Royal Enfield Specialists"
+  },
+  {
+    "resto_id": "RESTO-RE-20261202-2682",
+    "blueprint_id": "RESTO-RE-20261202-2682",
+    "timestamp": "2026-12-02T23:01:22.624217",
+    "customer_name": "Valued Rider",
+    "phone": "+91 98250 88776",
+    "bike_model": "Bullet 350 Cast-Iron CI",
+    "registration_no": "GJ-01-RM-1985",
+    "base_style": "bobber_solo",
+    "style_name": "Classic Bobber Solo (સિંગલ સીટ બોબર)",
+    "style_name_gu": "સિંગલ સીટ બોબર",
+    "custom_paint": "gunmetal_grey_metallic",
+    "paint_name": "Gunmetal Grey Metallic Flake",
+    "stage_tune": "stage_1",
+    "performance_stage": "Stage-1 Street Bolt-On Performance",
+    "tune_name": "Stage-1 Street Bolt-On Performance",
+    "bhp_gain": 3.4,
+    "torque_gain_nm": 4.2,
+    "rto_compliant": true,
+    "timeline_days": 14,
+    "parts_total": 16266.0,
+    "fabrication_cost": 34000.0,
+    "paint_cost": 20000.0,
+    "tune_cost": 14500.0,
+    "cost_breakdown": {
+      "style_labor": 34000.0,
+      "paint_finish": 20000.0,
+      "performance_tuning": 23000.0,
+      "vintage_ci_package": 0.0,
+      "bom_spares": 16266.0
+    },
+    "performance_specs": {
+      "hp_gain": "+3.4 HP",
+      "torque_gain": "+4.2 Nm",
+      "top_speed_gain": "+8-12 km/h",
+      "accel_improvement": "-0.7s (0-60 km/h)",
+      "exhaust_note_db": "82.8 dB",
+      "rto_legal_noise": true
+    },
+    "grand_total": 93266.0,
+    "bom_items": [
+      {
+        "category": "Acoustic Exhaust",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "part_number": "RAK02373/A",
+        "mrp": 473.0,
+        "qty": 1,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "category": "Air Intake & Fuel",
+        "name": "Air Filter Box Assembly",
+        "part_number": "RLY00268/B",
+        "mrp": 1108.0,
+        "qty": 1,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "category": "Ignition Electrical",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "part_number": "RAM00021/A",
+        "mrp": 185.0,
+        "qty": 1,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "category": "Chassis & Ergonomics",
+        "name": "Handcrafted Classic Bobber Solo Handlebar Assembly",
+        "part_number": "CHAM-HBAR-CUSTOM",
+        "mrp": 3800.0,
+        "qty": 1,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "category": "Upholstery & Saddle",
+        "name": "Chamunda Hand-Stitched Saddle (Classic Bobber Solo)",
+        "part_number": "CHAM-SEAT-LEATHER",
+        "mrp": 6200.0,
+        "qty": 1,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "category": "LED Lighting",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "part_number": "CHAM-LED-VINTAGE",
+        "mrp": 4500.0,
+        "qty": 1,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "bom_parts": [
+      {
+        "sku": "RAK02373/A",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "category": "Acoustic Exhaust",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "sku": "RLY00268/B",
+        "name": "Air Filter Box Assembly",
+        "category": "Air Intake & Fuel",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "sku": "RAM00021/A",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "category": "Ignition Electrical",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "sku": "CHAM-HBAR-CUSTOM",
+        "name": "Handcrafted Classic Bobber Solo Handlebar Assembly",
+        "category": "Chassis & Ergonomics",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "sku": "CHAM-SEAT-LEATHER",
+        "name": "Chamunda Hand-Stitched Saddle (Classic Bobber Solo)",
+        "category": "Upholstery & Saddle",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "sku": "CHAM-LED-VINTAGE",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "category": "LED Lighting",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "blueprint_html_file": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2682.html",
+    "blueprint_html_path": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2682.html",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAN4AAADeCAIAAADdBSngAAAFD0lEQVR4nO3dy23sNgBA0TjIOk1km/4ryTZNpIFJAXrIYwh+roVz1raksS8IcChRX5/P5xfo+fX2BcCPSZMoaRIlTaKkSZQ0iZImUdIkSppESZMoaRL128gP/f7nH7uv4z/889ffP/2ZuSucO/LIb80dZ+RTrLrm/v/UqEmUNImSJlHSJEqaRA3N0J/mZqkjRmaOJ+fjI1bNrEfm0au+MRg5+ypzf1WjJlHSJEqaREmTKGkSNTlDf9o3a547zsjcdu7Ic+Zm1idX+UeOPGLV2Y2aREmTKGkSJU2ipEnUshn6Xavu2b47I151rpNXuI9RkyhpEiVNoqRJlDSJ+pYz9FVPcO97FnvVfe9zvuN8/MmoSZQ0iZImUdIkSppELZuh350V7ltZru3wNmLVce7+T42aREmTKGkSJU2ipEnU5Az97k7gc7PmuZ+Zs+9c+/Zpv/s/fTJqEiVNoqRJlDSJkiZRX5/P5/Y1/G+1Neu77t5Rv49RkyhpEiVNoqRJlDSJGpqh1/ZG27c+3j/7iNrb6OY+hVGTKGkSJU2ipEmUNIk6uoa+aj+3k29A27dCfXd3u33z8VVnN2oSJU2ipEmUNImSJlFH34c+99byk7PmkeOsuuZVc+Ta8/UjvzXCqEmUNImSJlHSJEqaRA3N0O+upc4dZ9U13/3G4OTz4yOf4uQ3BkZNoqRJlDSJkiZR0iRq43PoJ+/HnrPqqeqTx9l39lVWreAbNYmSJlHSJEqaREmTqGV3uc+5O9Ov7Y02YtWa/slvFayh8yrSJEqaREmTKGkSNTRDX3WH9t37qE/eq/+O3dTnjmwNnZeTJlHSJEqaREmTqMnn0OfmZSMztf4e43OfdN81j9j3BvmR41hD51WkSZQ0iZImUdIkauMa+t13gj/tm33PHWduT/h9a9Z3v0N4MmoSJU2ipEmUNImSJlHL9nI/eaf3ybeE79sTft/Za/fYzzFqEiVNoqRJlDSJkiZRk2voJ++aHnF3h/NVa9b9J+VHeA6dl5MmUdIkSppESZOoybetPZ28+3rVuU6ua48cec53vMvdc+h8Y9IkSppESZMoaRI1+ba1Vfei79vvfd8q/93vImr2fYNh1CRKmkRJkyhpEiVNoja+D33fG7fvPq895+5K9767BfZ9q2DUJEqaREmTKGkSJU2iJu9yPzmPPnmcfffGj9h35Lmz3/1rGDWJkiZR0iRKmkRJk6hla+j73ol2997vk2c/edf9qm9U9r1Bz6hJlDSJkiZR0iRKmkRt3Clu7jgj9q2Gn1w13nf2u9zlzstJkyhpEiVNoqRJ1OTb1ubUdi+fO1dNbRf9Vd9gGDWJkiZR0iRKmkRJk6ihGfrdWepzNnf3jvq76/X7dsk7+VcdYdQkSppESZMoaRIlTaI2vm1tzsm9yufMHefuM+Zz13OXUZMoaRIlTaKkSZQ0iVq2U9yq/dXnrLr7esTJp9fvvqNt5Dgj12Mvd15FmkRJkyhpEiVNoja+D/2kk+9xm5tH79sFbt/96nPvQ38yQ+dVpEmUNImSJlHSJOolM/S5ufbcz+zbde3p7pPyI9czchxvW+NVpEmUNImSJlHSJCr3PvQ5J5/gPrleP3KcOfv2oPO2NV5OmkRJkyhpEiVNoiZn6Hd3d983j346uWp80qr5+NOqz27UJEqaREmTKGkSJU2ivj6fz+1rgB8wahIlTaKkSZQ0iZImUdIkSppESZMoaRIlTaKkSdS/Vcni1OtVRqsAAAAASUVORK5CYII=",
+    "whatsapp_message_gu": "👑 *ચામુંડા રોયલ એનફિલ્ડ કસ્ટમ રેસ્ટો-મોડ બ્લુપ્રિન્ટ*\nનમસ્તે Valued Rider,\nઆપના Bullet 350 Cast-Iron CI (GJ-01-RM-1985) માટે કસ્ટમ Classic Bobber Solo (સિંગલ સીટ બોબર) બ્લુપ્રિન્ટ તૈયાર છે:\n🎨 *પેઇન્ટ:* Gunmetal Grey Metallic Flake\n⚡ *પરફોર્મન્સ:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *સમયગાળો:* 14 દિવસ\n💰 *કુલ એસ્ટીમેટ:* ₹93,266.00\n📱 *ડિજિટલ બ્લુપ્રિન્ટ જુઓ:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2682\n\nચામુંડા ઓટોમોબાઇલ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "👑 *Chamunda Royal Enfield Custom Resto-Mod Blueprint*\nDear Valued Rider,\nCustom Classic Bobber Solo blueprint for your Bullet 350 Cast-Iron CI (GJ-01-RM-1985) is ready:\n🎨 *Paint:* Gunmetal Grey Metallic Flake\n⚡ *Performance:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *Timeline:* 14 Working Days\n💰 *Total Investment:* ₹93,266.00\n📱 *View Blueprint:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2682\n\nChamunda Automobile - Royal Enfield Specialists"
+  },
+  {
+    "resto_id": "RESTO-RE-20261202-2682",
+    "blueprint_id": "RESTO-RE-20261202-2682",
+    "timestamp": "2026-12-02T23:01:22.088218",
+    "customer_name": "Maheshbhai",
+    "phone": "+91 98250 99999",
+    "bike_model": "Bullet 350 Cast-Iron CI",
+    "registration_no": "GJ-01-XX-1980",
+    "base_style": "bobber_solo",
+    "style_name": "Classic Bobber Solo (સિંગલ સીટ બોબર)",
+    "style_name_gu": "સિંગલ સીટ બોબર",
+    "custom_paint": "gunmetal_grey_metallic",
+    "paint_name": "Gunmetal Grey Metallic Flake",
+    "stage_tune": "stage_1",
+    "performance_stage": "Stage-1 Street Bolt-On Performance",
+    "tune_name": "Stage-1 Street Bolt-On Performance",
+    "bhp_gain": 3.4,
+    "torque_gain_nm": 4.2,
+    "rto_compliant": true,
+    "timeline_days": 14,
+    "parts_total": 16266.0,
+    "fabrication_cost": 34000.0,
+    "paint_cost": 20000.0,
+    "tune_cost": 14500.0,
+    "cost_breakdown": {
+      "style_labor": 34000.0,
+      "paint_finish": 20000.0,
+      "performance_tuning": 23000.0,
+      "vintage_ci_package": 0.0,
+      "bom_spares": 16266.0
+    },
+    "performance_specs": {
+      "hp_gain": "+3.4 HP",
+      "torque_gain": "+4.2 Nm",
+      "top_speed_gain": "+8-12 km/h",
+      "accel_improvement": "-0.7s (0-60 km/h)",
+      "exhaust_note_db": "82.8 dB",
+      "rto_legal_noise": true
+    },
+    "grand_total": 93266.0,
+    "bom_items": [
+      {
+        "category": "Acoustic Exhaust",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "part_number": "RAK02373/A",
+        "mrp": 473.0,
+        "qty": 1,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "category": "Air Intake & Fuel",
+        "name": "Air Filter Box Assembly",
+        "part_number": "RLY00268/B",
+        "mrp": 1108.0,
+        "qty": 1,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "category": "Ignition Electrical",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "part_number": "RAM00021/A",
+        "mrp": 185.0,
+        "qty": 1,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "category": "Chassis & Ergonomics",
+        "name": "Handcrafted Classic Bobber Solo Handlebar Assembly",
+        "part_number": "CHAM-HBAR-CUSTOM",
+        "mrp": 3800.0,
+        "qty": 1,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "category": "Upholstery & Saddle",
+        "name": "Chamunda Hand-Stitched Saddle (Classic Bobber Solo)",
+        "part_number": "CHAM-SEAT-LEATHER",
+        "mrp": 6200.0,
+        "qty": 1,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "category": "LED Lighting",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "part_number": "CHAM-LED-VINTAGE",
+        "mrp": 4500.0,
+        "qty": 1,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "bom_parts": [
+      {
+        "sku": "RAK02373/A",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "category": "Acoustic Exhaust",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "sku": "RLY00268/B",
+        "name": "Air Filter Box Assembly",
+        "category": "Air Intake & Fuel",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "sku": "RAM00021/A",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "category": "Ignition Electrical",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "sku": "CHAM-HBAR-CUSTOM",
+        "name": "Handcrafted Classic Bobber Solo Handlebar Assembly",
+        "category": "Chassis & Ergonomics",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "sku": "CHAM-SEAT-LEATHER",
+        "name": "Chamunda Hand-Stitched Saddle (Classic Bobber Solo)",
+        "category": "Upholstery & Saddle",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "sku": "CHAM-LED-VINTAGE",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "category": "LED Lighting",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "blueprint_html_file": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2682.html",
+    "blueprint_html_path": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2682.html",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAN4AAADeCAIAAADdBSngAAAFD0lEQVR4nO3dy23sNgBA0TjIOk1km/4ryTZNpIFJAXrIYwh+roVz1raksS8IcChRX5/P5xfo+fX2BcCPSZMoaRIlTaKkSZQ0iZImUdIkSppESZMoaRL128gP/f7nH7uv4z/889ffP/2ZuSucO/LIb80dZ+RTrLrm/v/UqEmUNImSJlHSJEqaRA3N0J/mZqkjRmaOJ+fjI1bNrEfm0au+MRg5+ypzf1WjJlHSJEqaREmTKGkSNTlDf9o3a547zsjcdu7Ic+Zm1idX+UeOPGLV2Y2aREmTKGkSJU2ipEnUshn6Xavu2b47I151rpNXuI9RkyhpEiVNoqRJlDSJ+pYz9FVPcO97FnvVfe9zvuN8/MmoSZQ0iZImUdIkSppELZuh350V7ltZru3wNmLVce7+T42aREmTKGkSJU2ipEnU5Az97k7gc7PmuZ+Zs+9c+/Zpv/s/fTJqEiVNoqRJlDSJkiZRX5/P5/Y1/G+1Neu77t5Rv49RkyhpEiVNoqRJlDSJGpqh1/ZG27c+3j/7iNrb6OY+hVGTKGkSJU2ipEmUNIk6uoa+aj+3k29A27dCfXd3u33z8VVnN2oSJU2ipEmUNImSJlFH34c+99byk7PmkeOsuuZVc+Ta8/UjvzXCqEmUNImSJlHSJEqaRA3N0O+upc4dZ9U13/3G4OTz4yOf4uQ3BkZNoqRJlDSJkiZR0iRq43PoJ+/HnrPqqeqTx9l39lVWreAbNYmSJlHSJEqaREmTqGV3uc+5O9Ov7Y02YtWa/slvFayh8yrSJEqaREmTKGkSNTRDX3WH9t37qE/eq/+O3dTnjmwNnZeTJlHSJEqaREmTqMnn0OfmZSMztf4e43OfdN81j9j3BvmR41hD51WkSZQ0iZImUdIkauMa+t13gj/tm33PHWduT/h9a9Z3v0N4MmoSJU2ipEmUNImSJlHL9nI/eaf3ybeE79sTft/Za/fYzzFqEiVNoqRJlDSJkiZRk2voJ++aHnF3h/NVa9b9J+VHeA6dl5MmUdIkSppESZOoybetPZ28+3rVuU6ua48cec53vMvdc+h8Y9IkSppESZMoaRI1+ba1Vfei79vvfd8q/93vImr2fYNh1CRKmkRJkyhpEiVNoja+D33fG7fvPq895+5K9767BfZ9q2DUJEqaREmTKGkSJU2iJu9yPzmPPnmcfffGj9h35Lmz3/1rGDWJkiZR0iRKmkRJk6hla+j73ol2997vk2c/edf9qm9U9r1Bz6hJlDSJkiZR0iRKmkRt3Clu7jgj9q2Gn1w13nf2u9zlzstJkyhpEiVNoqRJ1OTb1ubUdi+fO1dNbRf9Vd9gGDWJkiZR0iRKmkRJk6ihGfrdWepzNnf3jvq76/X7dsk7+VcdYdQkSppESZMoaRIlTaI2vm1tzsm9yufMHefuM+Zz13OXUZMoaRIlTaKkSZQ0iVq2U9yq/dXnrLr7esTJp9fvvqNt5Dgj12Mvd15FmkRJkyhpEiVNoja+D/2kk+9xm5tH79sFbt/96nPvQ38yQ+dVpEmUNImSJlHSJOolM/S5ufbcz+zbde3p7pPyI9czchxvW+NVpEmUNImSJlHSJCr3PvQ5J5/gPrleP3KcOfv2oPO2NV5OmkRJkyhpEiVNoiZn6Hd3d983j346uWp80qr5+NOqz27UJEqaREmTKGkSJU2ivj6fz+1rgB8wahIlTaKkSZQ0iZImUdIkSppESZMoaRIlTaKkSdS/Vcni1OtVRqsAAAAASUVORK5CYII=",
+    "whatsapp_message_gu": "👑 *ચામુંડા રોયલ એનફિલ્ડ કસ્ટમ રેસ્ટો-મોડ બ્લુપ્રિન્ટ*\nનમસ્તે Maheshbhai,\nઆપના Bullet 350 Cast-Iron CI (GJ-01-XX-1980) માટે કસ્ટમ Classic Bobber Solo (સિંગલ સીટ બોબર) બ્લુપ્રિન્ટ તૈયાર છે:\n🎨 *પેઇન્ટ:* Gunmetal Grey Metallic Flake\n⚡ *પરફોર્મન્સ:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *સમયગાળો:* 14 દિવસ\n💰 *કુલ એસ્ટીમેટ:* ₹93,266.00\n📱 *ડિજિટલ બ્લુપ્રિન્ટ જુઓ:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2682\n\nચામુંડા ઓટોમોબાઇલ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "👑 *Chamunda Royal Enfield Custom Resto-Mod Blueprint*\nDear Maheshbhai,\nCustom Classic Bobber Solo blueprint for your Bullet 350 Cast-Iron CI (GJ-01-XX-1980) is ready:\n🎨 *Paint:* Gunmetal Grey Metallic Flake\n⚡ *Performance:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *Timeline:* 14 Working Days\n💰 *Total Investment:* ₹93,266.00\n📱 *View Blueprint:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2682\n\nChamunda Automobile - Royal Enfield Specialists"
+  },
+  {
+    "resto_id": "RESTO-RE-20261202-2681",
+    "blueprint_id": "RESTO-RE-20261202-2681",
+    "timestamp": "2026-12-02T23:01:21.601874",
+    "customer_name": "Kishorbhai Parmar",
+    "phone": "+91 98250 44551",
+    "bike_model": "Bullet 350 Cast-Iron CI",
+    "registration_no": "GJ-01-AB-1982",
+    "base_style": "bobber_solo",
+    "style_name": "Classic Bobber Solo (સિંગલ સીટ બોબર)",
+    "style_name_gu": "સિંગલ સીટ બોબર",
+    "custom_paint": "gunmetal_grey_metallic",
+    "paint_name": "Gunmetal Grey Metallic Flake",
+    "stage_tune": "stage_1",
+    "performance_stage": "Stage-1 Street Bolt-On Performance",
+    "tune_name": "Stage-1 Street Bolt-On Performance",
+    "bhp_gain": 3.4,
+    "torque_gain_nm": 4.2,
+    "rto_compliant": true,
+    "timeline_days": 14,
+    "parts_total": 16266.0,
+    "fabrication_cost": 34000.0,
+    "paint_cost": 20000.0,
+    "tune_cost": 14500.0,
+    "cost_breakdown": {
+      "style_labor": 34000.0,
+      "paint_finish": 20000.0,
+      "performance_tuning": 23000.0,
+      "vintage_ci_package": 0.0,
+      "bom_spares": 16266.0
+    },
+    "performance_specs": {
+      "hp_gain": "+3.4 HP",
+      "torque_gain": "+4.2 Nm",
+      "top_speed_gain": "+8-12 km/h",
+      "accel_improvement": "-0.7s (0-60 km/h)",
+      "exhaust_note_db": "82.8 dB",
+      "rto_legal_noise": true
+    },
+    "grand_total": 93266.0,
+    "bom_items": [
+      {
+        "category": "Acoustic Exhaust",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "part_number": "RAK02373/A",
+        "mrp": 473.0,
+        "qty": 1,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "category": "Air Intake & Fuel",
+        "name": "Air Filter Box Assembly",
+        "part_number": "RLY00268/B",
+        "mrp": 1108.0,
+        "qty": 1,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "category": "Ignition Electrical",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "part_number": "RAM00021/A",
+        "mrp": 185.0,
+        "qty": 1,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "category": "Chassis & Ergonomics",
+        "name": "Handcrafted Classic Bobber Solo Handlebar Assembly",
+        "part_number": "CHAM-HBAR-CUSTOM",
+        "mrp": 3800.0,
+        "qty": 1,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "category": "Upholstery & Saddle",
+        "name": "Chamunda Hand-Stitched Saddle (Classic Bobber Solo)",
+        "part_number": "CHAM-SEAT-LEATHER",
+        "mrp": 6200.0,
+        "qty": 1,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "category": "LED Lighting",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "part_number": "CHAM-LED-VINTAGE",
+        "mrp": 4500.0,
+        "qty": 1,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "bom_parts": [
+      {
+        "sku": "RAK02373/A",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "category": "Acoustic Exhaust",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "sku": "RLY00268/B",
+        "name": "Air Filter Box Assembly",
+        "category": "Air Intake & Fuel",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "sku": "RAM00021/A",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "category": "Ignition Electrical",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "sku": "CHAM-HBAR-CUSTOM",
+        "name": "Handcrafted Classic Bobber Solo Handlebar Assembly",
+        "category": "Chassis & Ergonomics",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "sku": "CHAM-SEAT-LEATHER",
+        "name": "Chamunda Hand-Stitched Saddle (Classic Bobber Solo)",
+        "category": "Upholstery & Saddle",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "sku": "CHAM-LED-VINTAGE",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "category": "LED Lighting",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "blueprint_html_file": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2681.html",
+    "blueprint_html_path": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2681.html",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAN4AAADeCAIAAADdBSngAAAFEElEQVR4nO3dy40cNwBAQa+hs5Pw1flH4quScALjAFqwaIKfN6Oq8+50S/tAgNMk++v1ev0GPb/fvgH4MWkSJU2ipEmUNImSJlHSJEqaREmTKGkSJU2ivo380B9//bn7Pv7DP39//+nPzN3h3CeP/Nbc54z8K1bdc/9vatQkSppESZMoaRIlTaKGZuhPc7PUESMzx1Uz2blPnvutkfsZmUev+sZg5OqrzP2vGjWJkiZR0iRKmkRJk6jJGfrTvqfYc1Y9I151h3Mz65NP+Uc+ecSqqxs1iZImUdIkSppESZOoZTP0u1athL87I151rZN3uI9RkyhpEiVNoqRJlDSJessZ+qpd1Xef4O+7+jvOx5+MmkRJkyhpEiVNoqRJ1LIZ+t1Z4cnT2+6e8DZi1efc/ZsaNYmSJlHSJEqaREmTqMkZ+t2TwFfNrPfZdz/7zmm/+zd9MmoSJU2ipEmUNImSJlFfr9fr9j38b3fXkNd86v+GUZMoaRIlTaKkSZQ0iRqaodfORtu38nzf1e+uch9x973zT0ZNoqRJlDSJkiZR0iTq8klx/RlxbbZ78i1yq64199cxahIlTaKkSZQ0iZImUUf3oe+bNe/b9z3yySe/Q5i7w1VrHvadkvdk1CRKmkRJkyhpEiVNooZm6KvmkidXy+87P+3kLPXk/vG5v+DTqm8MjJpESZMoaRIlTaKkSdTkPvSnu8/H5+7nadUMdMS+vfNzV19l1fcwRk2ipEmUNImSJlHSJGrZSXH79keffAvY3RX1J2f6c05+P2DUJEqaREmTKGkSJU2ilq1yH/mtz3iGPnKt2vlyd3cTeIbOR5EmUdIkSppESZOooRn6vlPXVv3Mql3wq9bq310J8LRvn8LI59iHzkeRJlHSJEqaREmTqKFV7nPuvgFt1TP0fZ9zcnf/iJP7FMzQeWPSJEqaREmTKGkStexta/ve5zXyM/ueUO97J/jTvvPnR5x8Q/oIoyZR0iRKmkRJkyhpEjW5yn3Er7MTfNW/tH/C2wj70Plw0iRKmkRJkyhpEpVb5T73Ofv2R5+cNc+prXIfYZU7b0yaREmTKGkSJU2iNq5yPzkjXrVC++RJaKuufte+7zSMmkRJkyhpEiVNoqRJ1MZV7r/O2vgRc7P4fc/ZR6616oT8OUZNoqRJlDSJkiZR0iRqaJX7O66jfro72737yXNX3/f+tRFGTaKkSZQ0iZImUdIkanKV+1PtXV0j5lbd75sj73sb3b4dB/vO1jNqEiVNoqRJlDSJkiZRk8/QR+xbQ75qHn33qfG+q99llTsfTppESZMoaRIlTaKGnqGffNf5iJOz1HecEd89RX/VNxhGTaKkSZQ0iZImUdIkauNJcauMnBL/dPK0+ZNPzFetTNi3en/VHRo1iZImUdIkSppESZOoyX3oJ88rq5n7t9/dYz53P3cZNYmSJlHSJEqaREmTqMsnxd09823ftUZ+6+num9bnPmffO+OMmkRJkyhpEiVNoqRJ1LIZet++933PragfudaIk2fdz/2MGTofRZpESZMoaRIlTaI+ZIa+aqX3vjX2q54+n9wpP3I/I5/jbWt8FGkSJU2ipEmUNIlaNkO/u6/57ir3Eavup78vwNvW+HDSJEqaREmTKGkSNTlDv3ue26rV6SNOPjU+qbZP/8moSZQ0iZImUdIkSppEfb1er9v3AD9g1CRKmkRJkyhpEiVNoqRJlDSJkiZR0iRKmkRJk6h/ARjH387Ipjp/AAAAAElFTkSuQmCC",
+    "whatsapp_message_gu": "👑 *ચામુંડા રોયલ એનફિલ્ડ કસ્ટમ રેસ્ટો-મોડ બ્લુપ્રિન્ટ*\nનમસ્તે Kishorbhai Parmar,\nઆપના Bullet 350 Cast-Iron CI (GJ-01-AB-1982) માટે કસ્ટમ Classic Bobber Solo (સિંગલ સીટ બોબર) બ્લુપ્રિન્ટ તૈયાર છે:\n🎨 *પેઇન્ટ:* Gunmetal Grey Metallic Flake\n⚡ *પરફોર્મન્સ:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *સમયગાળો:* 14 દિવસ\n💰 *કુલ એસ્ટીમેટ:* ₹93,266.00\n📱 *ડિજિટલ બ્લુપ્રિન્ટ જુઓ:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2681\n\nચામુંડા ઓટોમોબાઇલ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "👑 *Chamunda Royal Enfield Custom Resto-Mod Blueprint*\nDear Kishorbhai Parmar,\nCustom Classic Bobber Solo blueprint for your Bullet 350 Cast-Iron CI (GJ-01-AB-1982) is ready:\n🎨 *Paint:* Gunmetal Grey Metallic Flake\n⚡ *Performance:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *Timeline:* 14 Working Days\n💰 *Total Investment:* ₹93,266.00\n📱 *View Blueprint:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2681\n\nChamunda Automobile - Royal Enfield Specialists"
+  },
+  {
+    "resto_id": "RESTO-RE-20261202-2681",
+    "blueprint_id": "RESTO-RE-20261202-2681",
+    "timestamp": "2026-12-02T23:01:21.049236",
+    "customer_name": "Kishorbhai Parmar",
+    "phone": "+91 98250 44551",
+    "bike_model": "Bullet 350 Cast-Iron CI",
+    "registration_no": "GJ-01-AB-1982",
+    "base_style": "bobber_solo",
+    "style_name": "Classic Bobber Solo (સિંગલ સીટ બોબર)",
+    "style_name_gu": "સિંગલ સીટ બોબર",
+    "custom_paint": "gunmetal_grey_metallic",
+    "paint_name": "Gunmetal Grey Metallic Flake",
+    "stage_tune": "stage_1",
+    "performance_stage": "Stage-1 Street Bolt-On Performance",
+    "tune_name": "Stage-1 Street Bolt-On Performance",
+    "bhp_gain": 3.4,
+    "torque_gain_nm": 4.2,
+    "rto_compliant": true,
+    "timeline_days": 14,
+    "parts_total": 16266.0,
+    "fabrication_cost": 34000.0,
+    "paint_cost": 20000.0,
+    "tune_cost": 14500.0,
+    "cost_breakdown": {
+      "style_labor": 34000.0,
+      "paint_finish": 20000.0,
+      "performance_tuning": 23000.0,
+      "vintage_ci_package": 0.0,
+      "bom_spares": 16266.0
+    },
+    "performance_specs": {
+      "hp_gain": "+3.4 HP",
+      "torque_gain": "+4.2 Nm",
+      "top_speed_gain": "+8-12 km/h",
+      "accel_improvement": "-0.7s (0-60 km/h)",
+      "exhaust_note_db": "82.8 dB",
+      "rto_legal_noise": true
+    },
+    "grand_total": 93266.0,
+    "bom_items": [
+      {
+        "category": "Acoustic Exhaust",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "part_number": "RAK02373/A",
+        "mrp": 473.0,
+        "qty": 1,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "category": "Air Intake & Fuel",
+        "name": "Air Filter Box Assembly",
+        "part_number": "RLY00268/B",
+        "mrp": 1108.0,
+        "qty": 1,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "category": "Ignition Electrical",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "part_number": "RAM00021/A",
+        "mrp": 185.0,
+        "qty": 1,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "category": "Chassis & Ergonomics",
+        "name": "Handcrafted Classic Bobber Solo Handlebar Assembly",
+        "part_number": "CHAM-HBAR-CUSTOM",
+        "mrp": 3800.0,
+        "qty": 1,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "category": "Upholstery & Saddle",
+        "name": "Chamunda Hand-Stitched Saddle (Classic Bobber Solo)",
+        "part_number": "CHAM-SEAT-LEATHER",
+        "mrp": 6200.0,
+        "qty": 1,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "category": "LED Lighting",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "part_number": "CHAM-LED-VINTAGE",
+        "mrp": 4500.0,
+        "qty": 1,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "bom_parts": [
+      {
+        "sku": "RAK02373/A",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "category": "Acoustic Exhaust",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "sku": "RLY00268/B",
+        "name": "Air Filter Box Assembly",
+        "category": "Air Intake & Fuel",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "sku": "RAM00021/A",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "category": "Ignition Electrical",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "sku": "CHAM-HBAR-CUSTOM",
+        "name": "Handcrafted Classic Bobber Solo Handlebar Assembly",
+        "category": "Chassis & Ergonomics",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "sku": "CHAM-SEAT-LEATHER",
+        "name": "Chamunda Hand-Stitched Saddle (Classic Bobber Solo)",
+        "category": "Upholstery & Saddle",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "sku": "CHAM-LED-VINTAGE",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "category": "LED Lighting",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "blueprint_html_file": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2681.html",
+    "blueprint_html_path": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2681.html",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAN4AAADeCAIAAADdBSngAAAFEElEQVR4nO3dy40cNwBAQa+hs5Pw1flH4quScALjAFqwaIKfN6Oq8+50S/tAgNMk++v1ev0GPb/fvgH4MWkSJU2ipEmUNImSJlHSJEqaREmTKGkSJU2ivo380B9//bn7Pv7DP39//+nPzN3h3CeP/Nbc54z8K1bdc/9vatQkSppESZMoaRIlTaKGZuhPc7PUESMzx1Uz2blPnvutkfsZmUev+sZg5OqrzP2vGjWJkiZR0iRKmkRJk6jJGfrTvqfYc1Y9I151h3Mz65NP+Uc+ecSqqxs1iZImUdIkSppESZOoZTP0u1athL87I151rZN3uI9RkyhpEiVNoqRJlDSJessZ+qpd1Xef4O+7+jvOx5+MmkRJkyhpEiVNoqRJ1LIZ+t1Z4cnT2+6e8DZi1efc/ZsaNYmSJlHSJEqaREmTqMkZ+t2TwFfNrPfZdz/7zmm/+zd9MmoSJU2ipEmUNImSJlFfr9fr9j38b3fXkNd86v+GUZMoaRIlTaKkSZQ0iRqaodfORtu38nzf1e+uch9x973zT0ZNoqRJlDSJkiZR0iTq8klx/RlxbbZ78i1yq64199cxahIlTaKkSZQ0iZImUUf3oe+bNe/b9z3yySe/Q5i7w1VrHvadkvdk1CRKmkRJkyhpEiVNooZm6KvmkidXy+87P+3kLPXk/vG5v+DTqm8MjJpESZMoaRIlTaKkSdTkPvSnu8/H5+7nadUMdMS+vfNzV19l1fcwRk2ipEmUNImSJlHSJGrZSXH79keffAvY3RX1J2f6c05+P2DUJEqaREmTKGkSJU2ilq1yH/mtz3iGPnKt2vlyd3cTeIbOR5EmUdIkSppESZOooRn6vlPXVv3Mql3wq9bq310J8LRvn8LI59iHzkeRJlHSJEqaREmTqKFV7nPuvgFt1TP0fZ9zcnf/iJP7FMzQeWPSJEqaREmTKGkStexta/ve5zXyM/ueUO97J/jTvvPnR5x8Q/oIoyZR0iRKmkRJkyhpEjW5yn3Er7MTfNW/tH/C2wj70Plw0iRKmkRJkyhpEpVb5T73Ofv2R5+cNc+prXIfYZU7b0yaREmTKGkSJU2iNq5yPzkjXrVC++RJaKuufte+7zSMmkRJkyhpEiVNoqRJ1MZV7r/O2vgRc7P4fc/ZR6616oT8OUZNoqRJlDSJkiZR0iRqaJX7O66jfro72737yXNX3/f+tRFGTaKkSZQ0iZImUdIkanKV+1PtXV0j5lbd75sj73sb3b4dB/vO1jNqEiVNoqRJlDSJkiZRk8/QR+xbQ75qHn33qfG+q99llTsfTppESZMoaRIlTaKGnqGffNf5iJOz1HecEd89RX/VNxhGTaKkSZQ0iZImUdIkauNJcauMnBL/dPK0+ZNPzFetTNi3en/VHRo1iZImUdIkSppESZOoyX3oJ88rq5n7t9/dYz53P3cZNYmSJlHSJEqaREmTqMsnxd09823ftUZ+6+num9bnPmffO+OMmkRJkyhpEiVNoqRJ1LIZet++933PragfudaIk2fdz/2MGTofRZpESZMoaRIlTaI+ZIa+aqX3vjX2q54+n9wpP3I/I5/jbWt8FGkSJU2ipEmUNIlaNkO/u6/57ir3Eavup78vwNvW+HDSJEqaREmTKGkSNTlDv3ue26rV6SNOPjU+qbZP/8moSZQ0iZImUdIkSppEfb1er9v3AD9g1CRKmkRJkyhpEiVNoqRJlDSJkiZR0iRKmkRJk6h/ARjH387Ipjp/AAAAAElFTkSuQmCC",
+    "whatsapp_message_gu": "👑 *ચામુંડા રોયલ એનફિલ્ડ કસ્ટમ રેસ્ટો-મોડ બ્લુપ્રિન્ટ*\nનમસ્તે Kishorbhai Parmar,\nઆપના Bullet 350 Cast-Iron CI (GJ-01-AB-1982) માટે કસ્ટમ Classic Bobber Solo (સિંગલ સીટ બોબર) બ્લુપ્રિન્ટ તૈયાર છે:\n🎨 *પેઇન્ટ:* Gunmetal Grey Metallic Flake\n⚡ *પરફોર્મન્સ:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *સમયગાળો:* 14 દિવસ\n💰 *કુલ એસ્ટીમેટ:* ₹93,266.00\n📱 *ડિજિટલ બ્લુપ્રિન્ટ જુઓ:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2681\n\nચામુંડા ઓટોમોબાઇલ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "👑 *Chamunda Royal Enfield Custom Resto-Mod Blueprint*\nDear Kishorbhai Parmar,\nCustom Classic Bobber Solo blueprint for your Bullet 350 Cast-Iron CI (GJ-01-AB-1982) is ready:\n🎨 *Paint:* Gunmetal Grey Metallic Flake\n⚡ *Performance:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *Timeline:* 14 Working Days\n💰 *Total Investment:* ₹93,266.00\n📱 *View Blueprint:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2681\n\nChamunda Automobile - Royal Enfield Specialists"
+  },
+  {
+    "resto_id": "RESTO-RE-20261202-2680",
+    "blueprint_id": "RESTO-RE-20261202-2680",
+    "timestamp": "2026-12-02T23:01:20.538992",
+    "customer_name": "Test Rider",
+    "phone": "+91 98250 11223",
+    "bike_model": "Classic 350 Reborn",
+    "registration_no": "GJ-01-AB-1234",
+    "base_style": "vintage_heritage_standard",
+    "style_name": "Vintage Heritage Cast-Iron Standard (વિન્ટેજ હેરીટેજ સ્ટાન્ડર્ડ)",
+    "style_name_gu": "વિન્ટેજ હેરીટેજ સ્ટાન્ડર્ડ",
+    "custom_paint": "british_racing_green",
+    "paint_name": "British Racing Green Gloss",
+    "stage_tune": "stage_1",
+    "performance_stage": "Stage-1 Street Bolt-On Performance",
+    "tune_name": "Stage-1 Street Bolt-On Performance",
+    "bhp_gain": 3.4,
+    "torque_gain_nm": 4.2,
+    "rto_compliant": true,
+    "timeline_days": 21,
+    "parts_total": 16266.0,
+    "fabrication_cost": 46000.0,
+    "paint_cost": 18000.0,
+    "tune_cost": 14500.0,
+    "cost_breakdown": {
+      "style_labor": 46000.0,
+      "paint_finish": 18000.0,
+      "performance_tuning": 23000.0,
+      "vintage_ci_package": 12500.0,
+      "bom_spares": 16266.0
+    },
+    "performance_specs": {
+      "hp_gain": "+3.4 HP",
+      "torque_gain": "+4.2 Nm",
+      "top_speed_gain": "+8-12 km/h",
+      "accel_improvement": "-0.7s (0-60 km/h)",
+      "exhaust_note_db": "82.8 dB",
+      "rto_legal_noise": true
+    },
+    "grand_total": 115766.0,
+    "bom_items": [
+      {
+        "category": "Acoustic Exhaust",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "part_number": "RAK02373/A",
+        "mrp": 473.0,
+        "qty": 1,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "category": "Air Intake & Fuel",
+        "name": "Air Filter Box Assembly",
+        "part_number": "RLY00268/B",
+        "mrp": 1108.0,
+        "qty": 1,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "category": "Ignition Electrical",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "part_number": "RAM00021/A",
+        "mrp": 185.0,
+        "qty": 1,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "category": "Chassis & Ergonomics",
+        "name": "Handcrafted Vintage Heritage Cast-Iron Standard Handlebar Assembly",
+        "part_number": "CHAM-HBAR-CUSTOM",
+        "mrp": 3800.0,
+        "qty": 1,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "category": "Upholstery & Saddle",
+        "name": "Chamunda Hand-Stitched Saddle (Vintage Heritage Cast-Iron Standard)",
+        "part_number": "CHAM-SEAT-LEATHER",
+        "mrp": 6200.0,
+        "qty": 1,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "category": "LED Lighting",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "part_number": "CHAM-LED-VINTAGE",
+        "mrp": 4500.0,
+        "qty": 1,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "bom_parts": [
+      {
+        "sku": "RAK02373/A",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "category": "Acoustic Exhaust",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "sku": "RLY00268/B",
+        "name": "Air Filter Box Assembly",
+        "category": "Air Intake & Fuel",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "sku": "RAM00021/A",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "category": "Ignition Electrical",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "sku": "CHAM-HBAR-CUSTOM",
+        "name": "Handcrafted Vintage Heritage Cast-Iron Standard Handlebar Assembly",
+        "category": "Chassis & Ergonomics",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "sku": "CHAM-SEAT-LEATHER",
+        "name": "Chamunda Hand-Stitched Saddle (Vintage Heritage Cast-Iron Standard)",
+        "category": "Upholstery & Saddle",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "sku": "CHAM-LED-VINTAGE",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "category": "LED Lighting",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "blueprint_html_file": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2680.html",
+    "blueprint_html_path": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2680.html",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAN4AAADeCAIAAADdBSngAAAE+ElEQVR4nO3dS64jNQBAURoxZhNM2f9KmLIJNvCYY9SyLH9uns4ZtjqpesmVJcdV5R9fX1+/QM+vr08A/p80iZImUdIkSppESZMoaRIlTaKkSZQ0iZImUb/N/Kff//zj9Hn8xD9//f2ff9l1PuM7j8Zjzbxq7X1m/q5d51z7TkdGTaKkSZQ0iZImUdIkamqGPlqbpc7YNUvddayb7zMzj56Zfa99Pm+/05FRkyhpEiVNoqRJlDSJWpyhj9ZmYTfXo2eOdXNde+2db6593/xOR0ZNoqRJlDSJkiZR0iRq2wz9prV567nr1Ue7fg24+XfVGDWJkiZR0iRKmkRJk6iPnKHP2DWLP+fm3fSfyKhJlDSJkiZR0iRKmkRtm6HfnCeeWzVeu1r+3BXsN59lN3o79zdqEiVNoqRJlDSJkiZRizP0t08Cn3HuXvUZ5+4fP/d31b5ToyZR0iRKmkRJkyhpEvXj6+vr9Tls0L8X+9wZ9v/2NUZNoqRJlDSJkiZR0iRqaoZ+cz365m5rM849z/zmSvfN89nVhlGTKGkSJU2ipEmUNImausr95v7ju/YE3/WLwa7r1W/umX5zz7hzn7xRkyhpEiVNoqRJlDSJWlxDH52bOb491q7z6R9r1wq+NXS+OWkSJU2ipEmUNIna9iz3t/PEXevja8eqPZVuzbnr59cYNYmSJlHSJEqaREmTqMUZ+tv11l1XcZ9b6T53Jfy56xBqT64zahIlTaKkSZQ0iZImUdvuQ5+ZJ67Nvte8ncW/3W1t5lU3V8xd5c63Ik2ipEmUNImSJlFX90Pvr2KP3u5cdnMf813P6Nv1LRs1iZImUdIkSppESZOobVe571pDn3nVml3nfPPoa+88ertnuqvc+VakSZQ0iZImUdIkaupZ7qNza98zzl2LPnr7FLi185l51YxzTxuYYdQkSppESZMoaRIlTaK2zdDP7cF9zs092mq70c28arTr9wH3ofPBpEmUNImSJlHSJOrgfugz+vuGn1sxv3kdwq6/4ubz5YyaREmTKGkSJU2ipEnUB6yh164hr+0bfu5znnHuezdqEiVNoqRJlDSJkiZR29bQR29XsW/+n9G5o49qa9+7GDWJkiZR0iRKmkRJk6irT4q7eS/2OW/nraP+zubuQ+dbkSZR0iRKmkRJk6iD96HfXH2eOZ+ZY625uYK/63zO2VWCUZMoaRIlTaKkSZQ0iZraD702s1571c3fGb7H+7y9esGoSZQ0iZImUdIkSppEfeR96KPayvvNnctqdt0FYNQkSppESZMoaRIlTaK2raHffJ+bM/1d3u4r9/au85Gr3Plg0iRKmkRJkyhpEjU1Q3+7brvrKu6b77z2id38nO2HDoukSZQ0iZImUdIkamqGPurv7v12B/Bz69q7nLvffxejJlHSJEqaREmTKGkStThDH73dcXvX/HfXvL62hv52dX7kKnc+mDSJkiZR0iRKmkRtm6HX7Hpy+9qrzj0X/eYT8sd33vUk+RlGTaKkSZQ0iZImUdIk6iNn6LtmxJ/4XPRzvwbcnOlbQ+eDSZMoaRIlTaKkSdS2GfrNO5RvPr187f/sOtbo3D34u37lsNsa35w0iZImUdIkSppEHdwPfZeb16KPak94u/ldvP0MjZpESZMoaRIlTaKkSdTUDB3uM2oSJU2ipEmUNImSJlHSJEqaREmTKGkSJU2ipEnUv4Ew8hMWHt20AAAAAElFTkSuQmCC",
+    "whatsapp_message_gu": "👑 *ચામુંડા રોયલ એનફિલ્ડ કસ્ટમ રેસ્ટો-મોડ બ્લુપ્રિન્ટ*\nનમસ્તે Test Rider,\nઆપના Classic 350 Reborn (GJ-01-AB-1234) માટે કસ્ટમ Vintage Heritage Cast-Iron Standard (વિન્ટેજ હેરીટેજ સ્ટાન્ડર્ડ) બ્લુપ્રિન્ટ તૈયાર છે:\n🎨 *પેઇન્ટ:* British Racing Green Gloss\n⚡ *પરફોર્મન્સ:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *સમયગાળો:* 21 દિવસ\n💰 *કુલ એસ્ટીમેટ:* ₹115,766.00\n📱 *ડિજિટલ બ્લુપ્રિન્ટ જુઓ:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2680\n\nચામુંડા ઓટોમોબાઇલ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "👑 *Chamunda Royal Enfield Custom Resto-Mod Blueprint*\nDear Test Rider,\nCustom Vintage Heritage Cast-Iron Standard blueprint for your Classic 350 Reborn (GJ-01-AB-1234) is ready:\n🎨 *Paint:* British Racing Green Gloss\n⚡ *Performance:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *Timeline:* 21 Working Days\n💰 *Total Investment:* ₹115,766.00\n📱 *View Blueprint:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2680\n\nChamunda Automobile - Royal Enfield Specialists"
+  },
+  {
+    "resto_id": "RESTO-RE-20261202-2680",
+    "blueprint_id": "RESTO-RE-20261202-2680",
+    "timestamp": "2026-12-02T23:01:20.104750",
+    "customer_name": "Test Rider",
+    "phone": "+91 98250 11223",
+    "bike_model": "Classic 350 Reborn",
+    "registration_no": "GJ-01-AB-1234",
+    "base_style": "desert_scrambler",
+    "style_name": "Kutch Desert Scrambler (કચ્છ ડેઝર્ટ સ્ક્રેમ્બલર)",
+    "style_name_gu": "કચ્છ ડેઝર્ટ સ્ક્રેમ્બલર",
+    "custom_paint": "british_racing_green",
+    "paint_name": "British Racing Green Gloss",
+    "stage_tune": "stage_1",
+    "performance_stage": "Stage-1 Street Bolt-On Performance",
+    "tune_name": "Stage-1 Street Bolt-On Performance",
+    "bhp_gain": 3.4,
+    "torque_gain_nm": 4.2,
+    "rto_compliant": true,
+    "timeline_days": 12,
+    "parts_total": 16266.0,
+    "fabrication_cost": 38000.0,
+    "paint_cost": 18000.0,
+    "tune_cost": 14500.0,
+    "cost_breakdown": {
+      "style_labor": 38000.0,
+      "paint_finish": 18000.0,
+      "performance_tuning": 23000.0,
+      "vintage_ci_package": 0.0,
+      "bom_spares": 16266.0
+    },
+    "performance_specs": {
+      "hp_gain": "+3.4 HP",
+      "torque_gain": "+4.2 Nm",
+      "top_speed_gain": "+8-12 km/h",
+      "accel_improvement": "-0.7s (0-60 km/h)",
+      "exhaust_note_db": "82.8 dB",
+      "rto_legal_noise": true
+    },
+    "grand_total": 95266.0,
+    "bom_items": [
+      {
+        "category": "Acoustic Exhaust",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "part_number": "RAK02373/A",
+        "mrp": 473.0,
+        "qty": 1,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "category": "Air Intake & Fuel",
+        "name": "Air Filter Box Assembly",
+        "part_number": "RLY00268/B",
+        "mrp": 1108.0,
+        "qty": 1,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "category": "Ignition Electrical",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "part_number": "RAM00021/A",
+        "mrp": 185.0,
+        "qty": 1,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "category": "Chassis & Ergonomics",
+        "name": "Handcrafted Kutch Desert Scrambler Handlebar Assembly",
+        "part_number": "CHAM-HBAR-CUSTOM",
+        "mrp": 3800.0,
+        "qty": 1,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "category": "Upholstery & Saddle",
+        "name": "Chamunda Hand-Stitched Saddle (Kutch Desert Scrambler)",
+        "part_number": "CHAM-SEAT-LEATHER",
+        "mrp": 6200.0,
+        "qty": 1,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "category": "LED Lighting",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "part_number": "CHAM-LED-VINTAGE",
+        "mrp": 4500.0,
+        "qty": 1,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "bom_parts": [
+      {
+        "sku": "RAK02373/A",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "category": "Acoustic Exhaust",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "sku": "RLY00268/B",
+        "name": "Air Filter Box Assembly",
+        "category": "Air Intake & Fuel",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "sku": "RAM00021/A",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "category": "Ignition Electrical",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "sku": "CHAM-HBAR-CUSTOM",
+        "name": "Handcrafted Kutch Desert Scrambler Handlebar Assembly",
+        "category": "Chassis & Ergonomics",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "sku": "CHAM-SEAT-LEATHER",
+        "name": "Chamunda Hand-Stitched Saddle (Kutch Desert Scrambler)",
+        "category": "Upholstery & Saddle",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "sku": "CHAM-LED-VINTAGE",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "category": "LED Lighting",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "blueprint_html_file": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2680.html",
+    "blueprint_html_path": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2680.html",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAN4AAADeCAIAAADdBSngAAAE+ElEQVR4nO3dS64jNQBAURoxZhNM2f9KmLIJNvCYY9SyLH9uns4ZtjqpesmVJcdV5R9fX1+/QM+vr08A/p80iZImUdIkSppESZMoaRIlTaKkSZQ0iZImUb/N/Kff//zj9Hn8xD9//f2ff9l1PuM7j8Zjzbxq7X1m/q5d51z7TkdGTaKkSZQ0iZImUdIkamqGPlqbpc7YNUvddayb7zMzj56Zfa99Pm+/05FRkyhpEiVNoqRJlDSJWpyhj9ZmYTfXo2eOdXNde+2db6593/xOR0ZNoqRJlDSJkiZR0iRq2wz9prV567nr1Ue7fg24+XfVGDWJkiZR0iRKmkRJk6iPnKHP2DWLP+fm3fSfyKhJlDSJkiZR0iRKmkRtm6HfnCeeWzVeu1r+3BXsN59lN3o79zdqEiVNoqRJlDSJkiZRizP0t08Cn3HuXvUZ5+4fP/d31b5ToyZR0iRKmkRJkyhpEvXj6+vr9Tls0L8X+9wZ9v/2NUZNoqRJlDSJkiZR0iRqaoZ+cz365m5rM849z/zmSvfN89nVhlGTKGkSJU2ipEmUNImausr95v7ju/YE3/WLwa7r1W/umX5zz7hzn7xRkyhpEiVNoqRJlDSJWlxDH52bOb491q7z6R9r1wq+NXS+OWkSJU2ipEmUNIna9iz3t/PEXevja8eqPZVuzbnr59cYNYmSJlHSJEqaREmTqMUZ+tv11l1XcZ9b6T53Jfy56xBqT64zahIlTaKkSZQ0iZImUdvuQ5+ZJ67Nvte8ncW/3W1t5lU3V8xd5c63Ik2ipEmUNImSJlFX90Pvr2KP3u5cdnMf813P6Nv1LRs1iZImUdIkSppESZOobVe571pDn3nVml3nfPPoa+88ertnuqvc+VakSZQ0iZImUdIkaupZ7qNza98zzl2LPnr7FLi185l51YxzTxuYYdQkSppESZMoaRIlTaK2zdDP7cF9zs092mq70c28arTr9wH3ofPBpEmUNImSJlHSJOrgfugz+vuGn1sxv3kdwq6/4ubz5YyaREmTKGkSJU2ipEnUB6yh164hr+0bfu5znnHuezdqEiVNoqRJlDSJkiZR29bQR29XsW/+n9G5o49qa9+7GDWJkiZR0iRKmkRJk6irT4q7eS/2OW/nraP+zubuQ+dbkSZR0iRKmkRJk6iD96HfXH2eOZ+ZY625uYK/63zO2VWCUZMoaRIlTaKkSZQ0iZraD702s1571c3fGb7H+7y9esGoSZQ0iZImUdIkSppEfeR96KPayvvNnctqdt0FYNQkSppESZMoaRIlTaK2raHffJ+bM/1d3u4r9/au85Gr3Plg0iRKmkRJkyhpEjU1Q3+7brvrKu6b77z2id38nO2HDoukSZQ0iZImUdIkamqGPurv7v12B/Bz69q7nLvffxejJlHSJEqaREmTKGkStThDH73dcXvX/HfXvL62hv52dX7kKnc+mDSJkiZR0iRKmkRtm6HX7Hpy+9qrzj0X/eYT8sd33vUk+RlGTaKkSZQ0iZImUdIk6iNn6LtmxJ/4XPRzvwbcnOlbQ+eDSZMoaRIlTaKkSdS2GfrNO5RvPr187f/sOtbo3D34u37lsNsa35w0iZImUdIkSppEHdwPfZeb16KPak94u/ldvP0MjZpESZMoaRIlTaKkSdTUDB3uM2oSJU2ipEmUNImSJlHSJEqaREmTKGkSJU2ipEnUv4Ew8hMWHt20AAAAAElFTkSuQmCC",
+    "whatsapp_message_gu": "👑 *ચામુંડા રોયલ એનફિલ્ડ કસ્ટમ રેસ્ટો-મોડ બ્લુપ્રિન્ટ*\nનમસ્તે Test Rider,\nઆપના Classic 350 Reborn (GJ-01-AB-1234) માટે કસ્ટમ Kutch Desert Scrambler (કચ્છ ડેઝર્ટ સ્ક્રેમ્બલર) બ્લુપ્રિન્ટ તૈયાર છે:\n🎨 *પેઇન્ટ:* British Racing Green Gloss\n⚡ *પરફોર્મન્સ:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *સમયગાળો:* 12 દિવસ\n💰 *કુલ એસ્ટીમેટ:* ₹95,266.00\n📱 *ડિજિટલ બ્લુપ્રિન્ટ જુઓ:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2680\n\nચામુંડા ઓટોમોબાઇલ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "👑 *Chamunda Royal Enfield Custom Resto-Mod Blueprint*\nDear Test Rider,\nCustom Kutch Desert Scrambler blueprint for your Classic 350 Reborn (GJ-01-AB-1234) is ready:\n🎨 *Paint:* British Racing Green Gloss\n⚡ *Performance:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *Timeline:* 12 Working Days\n💰 *Total Investment:* ₹95,266.00\n📱 *View Blueprint:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2680\n\nChamunda Automobile - Royal Enfield Specialists"
+  },
+  {
+    "resto_id": "RESTO-RE-20261202-2679",
+    "blueprint_id": "RESTO-RE-20261202-2679",
+    "timestamp": "2026-12-02T23:01:19.592229",
+    "customer_name": "Test Rider",
+    "phone": "+91 98250 11223",
+    "bike_model": "Classic 350 Reborn",
+    "registration_no": "GJ-01-AB-1234",
+    "base_style": "cafe_racer",
+    "style_name": "Urban Cafe Racer (અર્બન કેફે રેસર)",
+    "style_name_gu": "અર્બન કેફે રેસર",
+    "custom_paint": "british_racing_green",
+    "paint_name": "British Racing Green Gloss",
+    "stage_tune": "stage_1",
+    "performance_stage": "Stage-1 Street Bolt-On Performance",
+    "tune_name": "Stage-1 Street Bolt-On Performance",
+    "bhp_gain": 3.4,
+    "torque_gain_nm": 4.2,
+    "rto_compliant": true,
+    "timeline_days": 18,
+    "parts_total": 16266.0,
+    "fabrication_cost": 42000.0,
+    "paint_cost": 18000.0,
+    "tune_cost": 14500.0,
+    "cost_breakdown": {
+      "style_labor": 42000.0,
+      "paint_finish": 18000.0,
+      "performance_tuning": 23000.0,
+      "vintage_ci_package": 0.0,
+      "bom_spares": 16266.0
+    },
+    "performance_specs": {
+      "hp_gain": "+3.4 HP",
+      "torque_gain": "+4.2 Nm",
+      "top_speed_gain": "+8-12 km/h",
+      "accel_improvement": "-0.7s (0-60 km/h)",
+      "exhaust_note_db": "82.8 dB",
+      "rto_legal_noise": true
+    },
+    "grand_total": 99266.0,
+    "bom_items": [
+      {
+        "category": "Acoustic Exhaust",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "part_number": "RAK02373/A",
+        "mrp": 473.0,
+        "qty": 1,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "category": "Air Intake & Fuel",
+        "name": "Air Filter Box Assembly",
+        "part_number": "RLY00268/B",
+        "mrp": 1108.0,
+        "qty": 1,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "category": "Ignition Electrical",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "part_number": "RAM00021/A",
+        "mrp": 185.0,
+        "qty": 1,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "category": "Chassis & Ergonomics",
+        "name": "Handcrafted Urban Cafe Racer Handlebar Assembly",
+        "part_number": "CHAM-HBAR-CUSTOM",
+        "mrp": 3800.0,
+        "qty": 1,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "category": "Upholstery & Saddle",
+        "name": "Chamunda Hand-Stitched Saddle (Urban Cafe Racer)",
+        "part_number": "CHAM-SEAT-LEATHER",
+        "mrp": 6200.0,
+        "qty": 1,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "category": "LED Lighting",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "part_number": "CHAM-LED-VINTAGE",
+        "mrp": 4500.0,
+        "qty": 1,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "bom_parts": [
+      {
+        "sku": "RAK02373/A",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "category": "Acoustic Exhaust",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "sku": "RLY00268/B",
+        "name": "Air Filter Box Assembly",
+        "category": "Air Intake & Fuel",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "sku": "RAM00021/A",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "category": "Ignition Electrical",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "sku": "CHAM-HBAR-CUSTOM",
+        "name": "Handcrafted Urban Cafe Racer Handlebar Assembly",
+        "category": "Chassis & Ergonomics",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "sku": "CHAM-SEAT-LEATHER",
+        "name": "Chamunda Hand-Stitched Saddle (Urban Cafe Racer)",
+        "category": "Upholstery & Saddle",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "sku": "CHAM-LED-VINTAGE",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "category": "LED Lighting",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "blueprint_html_file": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2679.html",
+    "blueprint_html_path": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2679.html",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAN4AAADeCAIAAADdBSngAAAFGUlEQVR4nO3dza1zNRSGUT7EmCaY0n8lTGmCBkIBQWhj2T5Pwlrje3ycm1eWdvz34/V6/QQ9Pz/dAfhnokmUaBIlmkSJJlGiSZRoEiWaRIkmUaJJlGgS9cvkj379/bfT/fgXf/3x58JTkz5PWn5vZ1d/3tu52ef+d2rUJEo0iRJNokSTKNEkalShv1urUicmleOkAj1X1689NenPpI7e9YvB5O27rP1XjZpEiSZRokmUaBIlmkQtVujv1qqwXVXhuRnhcz1cq9l3tTzx7Hdq1CRKNIkSTaJEkyjRJGpbhf6Jzq1X32XtXTd7eI5RkyjRJEo0iRJNokSTqI+s0CerwZ+tSXete1/zifX4O6MmUaJJlGgSJZpEiSZR2yr0Z6vCZ2exP/FUuolnv1OjJlGiSZRoEiWaRIkmUYsV+rMnga9VzTdn3s+969w57c9+p++MmkSJJlGiSZRoEiWaRP14vV5P9+E/W5uzfnbl+Tnf+rmMmkSJJlGiSZRoEiWaRI0q9NrZaOfmx/tvnzh3BvvN092NmkSJJlGiSZRoEiWaRD18Uly/Iq5Vu7vWop/r4aSdyduNmkSJJlGiSZRoEiWaRI0q9F3VXH8W+92k5Zu/Iaz18Ob++slTE0ZNokSTKNEkSjSJEk2iRhX6zVXuN9fPrz11s0q9uX988ilu/mJg1CRKNIkSTaJEkyjRJGpxDv1czf7s/O+5dd1r/dn11OS/WvsGjZpEiSZRokmUaBIlmkQtzqHveurcyvNzLa+1s8uuOf1dn2vX7wPvjJpEiSZRokmUaBIlmkRd3Yc+cfO+73P1eO18uZu7Esyh8+VEkyjRJEo0iRJNog7uQ392Fnut5V1n2Z37FGvOneM3acccOl9FNIkSTaJEkyjRJGrbHPq72g1ou05cP/cpdtX+N29RP8eoSZRoEiWaRIkmUaJJ1I/X67Xw2LMnnK/1Z62dm27uJjj3dnPofDnRJEo0iRJNokSTqMUKfZeb9ebNG9snbu55v3k/++TtE0ZNokSTKNEkSjSJEk2itp3lfvPUtWfvKVv7m0l/brZ8c6e8OXS+imgSJZpEiSZRoknUtvvQJ09NnKuIz90L9h1r7Necq/SNmkSJJlGiSZRoEiWaRG2bQz934vrE2qlrk3Z2uXke/uTtk3ed+01jwqhJlGgSJZpEiSZRoknUaB96bef1rpbPvevc/+fczebnftOwD52vIppEiSZRokmUaBI1mkO/adct6u/O3dG2y7l73G7u7n9nHzpfRTSJEk2iRJMo0SRqcQ594twO5Vq9uaudZ9fh72KVO19ONIkSTaJEkyjRJOrh29bW9E9mu1mh77pJbde7Jsyh88FEkyjRJEo0iRJNoradFHfOezW3a378XN1686na6v1dPTRqEiWaRIkmUaJJlGgStbgP/eZ5ZWtqZ7U9u8d8rT/PMmoSJZpEiSZRokmUaBK17aS4c6ud19o5N6t+88zz2nr+m3fGGTWJEk2iRJMo0SRKNInKneW+5tx932tr7HfV/hPn1quv3Yf+ToXOVxFNokSTKNEkSjSJ+pIK/dy58TdPXXt37ia1SQ8n/Zm047Y1vopoEiWaRIkmUaJJ1LYK/dl9zedOVJu8a+LmKegTz57TPmHUJEo0iRJNokSTKNEkarFCf/Z093Orr3fNPp9beb5Lf9WBUZMo0SRKNIkSTaJEk6iPvA+d/wOjJlGiSZRoEiWaRIkmUaJJlGgSJZpEiSZRokmUaBL1NzoE6TEZ/lnjAAAAAElFTkSuQmCC",
+    "whatsapp_message_gu": "👑 *ચામુંડા રોયલ એનફિલ્ડ કસ્ટમ રેસ્ટો-મોડ બ્લુપ્રિન્ટ*\nનમસ્તે Test Rider,\nઆપના Classic 350 Reborn (GJ-01-AB-1234) માટે કસ્ટમ Urban Cafe Racer (અર્બન કેફે રેસર) બ્લુપ્રિન્ટ તૈયાર છે:\n🎨 *પેઇન્ટ:* British Racing Green Gloss\n⚡ *પરફોર્મન્સ:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *સમયગાળો:* 18 દિવસ\n💰 *કુલ એસ્ટીમેટ:* ₹99,266.00\n📱 *ડિજિટલ બ્લુપ્રિન્ટ જુઓ:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2679\n\nચામુંડા ઓટોમોબાઇલ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "👑 *Chamunda Royal Enfield Custom Resto-Mod Blueprint*\nDear Test Rider,\nCustom Urban Cafe Racer blueprint for your Classic 350 Reborn (GJ-01-AB-1234) is ready:\n🎨 *Paint:* British Racing Green Gloss\n⚡ *Performance:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *Timeline:* 18 Working Days\n💰 *Total Investment:* ₹99,266.00\n📱 *View Blueprint:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2679\n\nChamunda Automobile - Royal Enfield Specialists"
+  },
+  {
+    "resto_id": "RESTO-RE-20261202-2678",
+    "blueprint_id": "RESTO-RE-20261202-2678",
+    "timestamp": "2026-12-02T23:01:18.790319",
+    "customer_name": "Test Rider",
+    "phone": "+91 98250 11223",
+    "bike_model": "Classic 350 Reborn",
+    "registration_no": "GJ-01-AB-1234",
+    "base_style": "bobber_solo",
+    "style_name": "Classic Bobber Solo (સિંગલ સીટ બોબર)",
+    "style_name_gu": "સિંગલ સીટ બોબર",
+    "custom_paint": "british_racing_green",
+    "paint_name": "British Racing Green Gloss",
+    "stage_tune": "stage_1",
+    "performance_stage": "Stage-1 Street Bolt-On Performance",
+    "tune_name": "Stage-1 Street Bolt-On Performance",
+    "bhp_gain": 3.4,
+    "torque_gain_nm": 4.2,
+    "rto_compliant": true,
+    "timeline_days": 14,
+    "parts_total": 16266.0,
+    "fabrication_cost": 34000.0,
+    "paint_cost": 18000.0,
+    "tune_cost": 14500.0,
+    "cost_breakdown": {
+      "style_labor": 34000.0,
+      "paint_finish": 18000.0,
+      "performance_tuning": 23000.0,
+      "vintage_ci_package": 0.0,
+      "bom_spares": 16266.0
+    },
+    "performance_specs": {
+      "hp_gain": "+3.4 HP",
+      "torque_gain": "+4.2 Nm",
+      "top_speed_gain": "+8-12 km/h",
+      "accel_improvement": "-0.7s (0-60 km/h)",
+      "exhaust_note_db": "82.8 dB",
+      "rto_legal_noise": true
+    },
+    "grand_total": 91266.0,
+    "bom_items": [
+      {
+        "category": "Acoustic Exhaust",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "part_number": "RAK02373/A",
+        "mrp": 473.0,
+        "qty": 1,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "category": "Air Intake & Fuel",
+        "name": "Air Filter Box Assembly",
+        "part_number": "RLY00268/B",
+        "mrp": 1108.0,
+        "qty": 1,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "category": "Ignition Electrical",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "part_number": "RAM00021/A",
+        "mrp": 185.0,
+        "qty": 1,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "category": "Chassis & Ergonomics",
+        "name": "Handcrafted Classic Bobber Solo Handlebar Assembly",
+        "part_number": "CHAM-HBAR-CUSTOM",
+        "mrp": 3800.0,
+        "qty": 1,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "category": "Upholstery & Saddle",
+        "name": "Chamunda Hand-Stitched Saddle (Classic Bobber Solo)",
+        "part_number": "CHAM-SEAT-LEATHER",
+        "mrp": 6200.0,
+        "qty": 1,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "category": "LED Lighting",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "part_number": "CHAM-LED-VINTAGE",
+        "mrp": 4500.0,
+        "qty": 1,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "bom_parts": [
+      {
+        "sku": "RAK02373/A",
+        "name": "2D Decal 1, Fuel Tank, Se Orchid Whi, Lh",
+        "category": "Acoustic Exhaust",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Tuned acoustic chamber with removable baffle"
+      },
+      {
+        "sku": "RLY00268/B",
+        "name": "Air Filter Box Assembly",
+        "category": "Air Intake & Fuel",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High CFM cotton gauze high-performance filter"
+      },
+      {
+        "sku": "RAM00021/A",
+        "name": "Bosch Nickel UR5CC OEM Spark Plug (J-Series 350)",
+        "category": "Ignition Electrical",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Fine-wire iridium tip for cold starting and throttle crispness"
+      },
+      {
+        "sku": "CHAM-HBAR-CUSTOM",
+        "name": "Handcrafted Classic Bobber Solo Handlebar Assembly",
+        "category": "Chassis & Ergonomics",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "Heavy-wall seamless mild steel with powdercoat finish"
+      },
+      {
+        "sku": "CHAM-SEAT-LEATHER",
+        "name": "Chamunda Hand-Stitched Saddle (Classic Bobber Solo)",
+        "category": "Upholstery & Saddle",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "High-density molded foam with genuine oil-pull leather"
+      },
+      {
+        "sku": "CHAM-LED-VINTAGE",
+        "name": "Cast-Aluminium Vintage Projector LED Headlamp & Micro Indicators",
+        "category": "LED Lighting",
+        "quantity": 1,
+        "unit_price": 0,
+        "total_price": 0,
+        "notes": "IP67 waterproof warm-white retro light pattern"
+      }
+    ],
+    "blueprint_html_file": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2678.html",
+    "blueprint_html_path": "/home/alpesh/chamunda_re_enterprise/data/restomods/RESTO-RE-20261202-2678.html",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAN4AAADeCAIAAADdBSngAAAE90lEQVR4nO3dS44kNQBAQQax5hJsuf9J2HIJLtDsMRpZlj+vSxHLUXdl9dSTJZedzh9fX1+/QM+vr98A/D9pEiVNoqRJlDSJkiZR0iRKmkRJkyhpEiVNon6b+aHf//zj9Pv4iX/++vs//zK+n5mfmXnl0cy1ZtTec+0zHRk1iZImUdIkSppESZOoqRn6aG2WOmNtlro2j941S931OjN/18xfuvbpvP1MR0ZNoqRJlDSJkiZR0iRqcYY+WpuF3VyPnrnWzXXtXd9FnHPzMx0ZNYmSJlHSJEqaREmTqG0z9JvOzbVn7Jqzr62Yz7yfc6vhNxk1iZImUdIkSppESZOobzlDH51b6T7n3N74z2DUJEqaREmTKGkSJU2its3Qb84Tz911vutUurd30+/6LN7O/Y2aREmTKGkSJU2ipEnU4gz97UngM96eZ35zj33t3LxdjJpESZMoaRIlTaKkSdSPr6+v1+9hg5vPMltzbqXbfehwlTSJkiZR0iRKmkRNzdDPrdvOXGt07gT4tfczOrc7vf9+drVh1CRKmkRJkyhpEiVNoqZ2uZ9b7Z251tozwXd9Y7Brv/rNZ6bffGbcuf95oyZR0iRKmkRJkyhpEnVwl/u5O8HPzVLXfMa13p62NzJqEiVNoqRJlDSJkiZRV0+KO7cTvr9q3D9x/dz++TVGTaKkSZQ0iZImUdIk6uoa+pq3z3Eb3dwJcPPqu9jlzoeTJlHSJEqaREmTqG1r6OdWhPt3cK9da82u89xuzuvtcuejSJMoaRIlTaKkSdTiDH30duZ4ztsnl918jvmuM/p2fTth1CRKmkRJkyhpEiVNorbtcn+71/rmM8huvvLbZ6a/fYK8UZMoaRIlTaKkSZQ0iTq4y31mfndzXl/bh39zx/jM64zezuKNmkRJkyhpEiVNoqRJ1LZd7jPOrbfenO2uffNw7nT3c09+33Ut96HzUaRJlDSJkiZR0iTq4Fnua2ons92cWe96P2u/9XbP/8ioSZQ0iZImUdIkSppETa2hn1s5vbnWfG4GujZHvnkK3OjmqfXW0Pko0iRKmkRJkyhpErXtPvRRbef5rmvd3Al/7rdmvL3f36hJlDSJkiZR0iRKmkQt7nJ/e5/1ml37w2v659RZQ+ejSJMoaRIlTaKkSdTiLvdzzt1VvfYztfczY9ffNWPX9zAjoyZR0iRKmkRJkyhpEnXwpLi3J6HN+I4nrt98nXOfoDV0vjFpEiVNoqRJlDSJmpqhvz1fvfYUsHNPEn97dtwu1tD5cNIkSppESZMoaRI1tct915xr1+v0T3c/9zqj2rr/rm8wjJpESZMoaRIlTaKkSVTuPvTR27PK13YCnHtq2y79M+GNmkRJkyhpEiVNoqRJ1OLT1s6dcL7rZLZdv7X2OufWtXd5+yS1GUZNoqRJlDSJkiZR0iRqcYY+urm6OvM6N89gH9XW0Pun8Y+MmkRJkyhpEiVNoqRJ1LYZ+ls3V7FvPjdt7eozvzVj5hlta3cKzDBqEiVNoqRJlDSJkiZR33KG/h2fkrbm5rcBb59qNzJqEiVNoqRJlDSJkiZR22bo/Xnr6O1e9Jun281cfdd+fk9b48NJkyhpEiVNoqRJ1MHnoe9yc1/3qHbC283P4tw3IdbQ+cakSZQ0iZImUdIkamqGDvcZNYmSJlHSJEqaREmTKGkSJU2ipEmUNImSJlHSJOpfWBPmB7vGNQgAAAAASUVORK5CYII=",
+    "whatsapp_message_gu": "👑 *ચામુંડા રોયલ એનફિલ્ડ કસ્ટમ રેસ્ટો-મોડ બ્લુપ્રિન્ટ*\nનમસ્તે Test Rider,\nઆપના Classic 350 Reborn (GJ-01-AB-1234) માટે કસ્ટમ Classic Bobber Solo (સિંગલ સીટ બોબર) બ્લુપ્રિન્ટ તૈયાર છે:\n🎨 *પેઇન્ટ:* British Racing Green Gloss\n⚡ *પરફોર્મન્સ:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *સમયગાળો:* 14 દિવસ\n💰 *કુલ એસ્ટીમેટ:* ₹91,266.00\n📱 *ડિજિટલ બ્લુપ્રિન્ટ જુઓ:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2678\n\nચામુંડા ઓટોમોબાઇલ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "👑 *Chamunda Royal Enfield Custom Resto-Mod Blueprint*\nDear Test Rider,\nCustom Classic Bobber Solo blueprint for your Classic 350 Reborn (GJ-01-AB-1234) is ready:\n🎨 *Paint:* British Racing Green Gloss\n⚡ *Performance:* Stage-1 Street Bolt-On Performance (+3.4 BHP)\n⏱️ *Timeline:* 14 Working Days\n💰 *Total Investment:* ₹91,266.00\n📱 *View Blueprint:* http://127.0.0.1:8080/restomod/RESTO-RE-20261202-2678\n\nChamunda Automobile - Royal Enfield Specialists"
+  },
+  {
     "resto_id": "RESTO-RE-20260917-6730",
     "blueprint_id": "RESTO-RE-20260917-6730",
     "timestamp": "2026-09-17T23:08:50.649576",

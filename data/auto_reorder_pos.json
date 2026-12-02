@@ -1,5 +1,179 @@
 [
   {
+    "po_number": "AUTO-PO-20261202-2701",
+    "timestamp": "2026-12-02 11:01 PM",
+    "supplier_name": "Royal Enfield Central Spares Distribution Depot",
+    "season_profile": "Diwali & Dhanteras Festive Rush",
+    "multiplier_applied": 2.5,
+    "items": [
+      {
+        "part_number": "574050/C",
+        "name": "Genuine Oil Filter Element with O-Ring",
+        "category": "Periodic Service & Maintenance",
+        "current_stock": 14,
+        "reorder_qty": 150,
+        "cost_price": 145,
+        "total_cost": 21750
+      },
+      {
+        "part_number": "LM-15W50-4T",
+        "name": "Liqui Moly 15W-50 Street Synthetic (2.5L)",
+        "category": "Engine Oil & Lubricants",
+        "current_stock": 6,
+        "reorder_qty": 75,
+        "cost_price": 1850,
+        "total_cost": 138750
+      },
+      {
+        "part_number": "592188/B",
+        "name": "Bybre Front Disc Brake Pads Set",
+        "category": "Braking System",
+        "current_stock": 8,
+        "reorder_qty": 62,
+        "cost_price": 475,
+        "total_cost": 29450
+      },
+      {
+        "part_number": "147008/A",
+        "name": "OEM Pleated Air Filter Element",
+        "category": "Intake & Air System",
+        "current_stock": 11,
+        "reorder_qty": 50,
+        "cost_price": 260,
+        "total_cost": 13000
+      },
+      {
+        "part_number": "W16EPR-U",
+        "name": "NGK Resistor High-Performance Spark Plug",
+        "category": "Ignition & Electrical",
+        "current_stock": 18,
+        "reorder_qty": 87,
+        "cost_price": 145,
+        "total_cost": 12615
+      }
+    ],
+    "total_units": 424,
+    "total_po_valuation_inr": 215565.0,
+    "status": "Generated & Queued for Wholesale Dispatch",
+    "expected_delivery": "Within 48 Hours via Chamunda Logistics"
+  },
+  {
+    "po_number": "AUTO-PO-20261202-2700",
+    "timestamp": "2026-12-02 11:01 PM",
+    "supplier_name": "Royal Enfield Central Spares Distribution Depot",
+    "season_profile": "Diwali & Dhanteras Festive Rush",
+    "multiplier_applied": 2.5,
+    "items": [
+      {
+        "part_number": "574050/C",
+        "name": "Genuine Oil Filter Element with O-Ring",
+        "category": "Periodic Service & Maintenance",
+        "current_stock": 14,
+        "reorder_qty": 150,
+        "cost_price": 145,
+        "total_cost": 21750
+      },
+      {
+        "part_number": "LM-15W50-4T",
+        "name": "Liqui Moly 15W-50 Street Synthetic (2.5L)",
+        "category": "Engine Oil & Lubricants",
+        "current_stock": 6,
+        "reorder_qty": 75,
+        "cost_price": 1850,
+        "total_cost": 138750
+      },
+      {
+        "part_number": "592188/B",
+        "name": "Bybre Front Disc Brake Pads Set",
+        "category": "Braking System",
+        "current_stock": 8,
+        "reorder_qty": 62,
+        "cost_price": 475,
+        "total_cost": 29450
+      },
+      {
+        "part_number": "147008/A",
+        "name": "OEM Pleated Air Filter Element",
+        "category": "Intake & Air System",
+        "current_stock": 11,
+        "reorder_qty": 50,
+        "cost_price": 260,
+        "total_cost": 13000
+      },
+      {
+        "part_number": "W16EPR-U",
+        "name": "NGK Resistor High-Performance Spark Plug",
+        "category": "Ignition & Electrical",
+        "current_stock": 18,
+        "reorder_qty": 87,
+        "cost_price": 145,
+        "total_cost": 12615
+      }
+    ],
+    "total_units": 424,
+    "total_po_valuation_inr": 215565.0,
+    "status": "Generated & Queued for Wholesale Dispatch",
+    "expected_delivery": "Within 48 Hours via Chamunda Logistics"
+  },
+  {
+    "po_number": "AUTO-PO-20261202-2700",
+    "timestamp": "2026-12-02 11:01 PM",
+    "supplier_name": "Royal Enfield Central Spares Distribution Depot",
+    "season_profile": "Diwali & Dhanteras Festive Rush",
+    "multiplier_applied": 2.5,
+    "items": [
+      {
+        "part_number": "574050/C",
+        "name": "Genuine Oil Filter Element with O-Ring",
+        "category": "Periodic Service & Maintenance",
+        "current_stock": 14,
+        "reorder_qty": 150,
+        "cost_price": 145,
+        "total_cost": 21750
+      },
+      {
+        "part_number": "LM-15W50-4T",
+        "name": "Liqui Moly 15W-50 Street Synthetic (2.5L)",
+        "category": "Engine Oil & Lubricants",
+        "current_stock": 6,
+        "reorder_qty": 75,
+        "cost_price": 1850,
+        "total_cost": 138750
+      },
+      {
+        "part_number": "592188/B",
+        "name": "Bybre Front Disc Brake Pads Set",
+        "category": "Braking System",
+        "current_stock": 8,
+        "reorder_qty": 62,
+        "cost_price": 475,
+        "total_cost": 29450
+      },
+      {
+        "part_number": "147008/A",
+        "name": "OEM Pleated Air Filter Element",
+        "category": "Intake & Air System",
+        "current_stock": 11,
+        "reorder_qty": 50,
+        "cost_price": 260,
+        "total_cost": 13000
+      },
+      {
+        "part_number": "W16EPR-U",
+        "name": "NGK Resistor High-Performance Spark Plug",
+        "category": "Ignition & Electrical",
+        "current_stock": 18,
+        "reorder_qty": 87,
+        "cost_price": 145,
+        "total_cost": 12615
+      }
+    ],
+    "total_units": 424,
+    "total_po_valuation_inr": 215565.0,
+    "status": "Generated & Queued for Wholesale Dispatch",
+    "expected_delivery": "Within 48 Hours via Chamunda Logistics"
+  },
+  {
     "po_number": "AUTO-PO-20261128-9146",
     "timestamp": "2026-11-28 11:35 PM",
     "supplier_name": "Royal Enfield Central Spares Distribution Depot",

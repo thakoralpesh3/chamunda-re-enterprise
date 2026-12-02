@@ -1,5 +1,237 @@
 [
   {
+    "command_id": "CMD-20261202-230130",
+    "raw_command": "\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Hunter 350 \u0a8f\u0aa8\u0acd\u0a9c\u0abf\u0aa8 \u0ab8\u0abe\u0a89\u0aa8\u0acd\u0aa1 \u0a9f\u0ac7\u0ab8\u0acd\u0a9f\u0abf\u0a82\u0a97 \u0a95\u0ab0\u0acb",
+    "sender": "Alpesh Sir (Founder & Chairman)",
+    "priority": "High",
+    "target_agent_id": "bay_chief",
+    "target_agent_name": "Master Workshop & Bay Chief",
+    "designated_head": "Master Tech Ramesh (12+ Yrs RE Specialist)",
+    "parsed_intent": {
+      "target_agent_id": "bay_chief",
+      "confidence_score": 21,
+      "priority": "Normal",
+      "entities": {
+        "motorcycle_model": "Hunter 350"
+      }
+    },
+    "delegation_id": "DEL-20261202-230130",
+    "status": "Executed",
+    "executed_at": "2026-12-02 11:01 PM",
+    "response_gu": "\u0ab8\u0abe\u0ab9\u0ac7\u0aac, \u0aae\u0abe\u0ab8\u0acd\u0a9f\u0ab0 \u0a9f\u0ac7\u0a95 \u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88\u0a8f \u0a86\u0aaa\u0aa8\u0acb \u0ab2\u0ac7\u0a96\u0abf\u0aa4 \u0a86\u0aa6\u0ac7\u0ab6 \u0ab8\u0acd\u0ab5\u0ac0\u0a95\u0abe\u0ab0\u0ac0 \u0ab2\u0ac0\u0aa7\u0acb \u0a9b\u0ac7: \u0ab5\u0ab0\u0acd\u0a95\u0ab6\u0acb\u0aaa \u0aac\u0ac7 \u0ae7-\u0ae9 \u0aae\u0abe\u0a82 \u0a9f\u0ac7\u0a95\u0aa8\u0abf\u0a95\u0ab2 \u0a95\u0abe\u0aae\u0a97\u0ac0\u0ab0\u0ac0 \u0a85\u0aa8\u0ac7 \u0aa1\u0abe\u0aaf\u0a97\u0acd\u0aa8\u0acb\u0ab8\u0acd\u0a9f\u0abf\u0a95\u0acd\u0ab8 \u0ab6\u0ab0\u0ac2 \u0a95\u0ab0\u0ac0 \u0aa6\u0ac7\u0ab5\u0abe\u0aae\u0abe\u0a82 \u0a86\u0ab5\u0acd\u0aaf\u0abe \u0a9b\u0ac7.",
+    "response_en": "Master Tech Ramesh acknowledged: Workshop bay operations & 50-point diagnostics initiated according to your written command.",
+    "execution_details": {
+      "action": "Bay & Workshop Directive Executed",
+      "supervisor": "Master Tech Ramesh (12+ Yrs RE Specialist)",
+      "bay_allocated": "Bay 1 (J-Series Quick Bay)",
+      "technical_status": "50-Point Acoustic & Calibration Standards Applied",
+      "notes": "Directive '\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Hunter 350 \u0a8f\u0aa8\u0acd\u0a9c\u0abf\u0aa8 \u0ab8\u0abe\u0a89\u0aa8\u0acd\u0aa1 \u0a9f\u0ac7\u0ab8\u0acd\u0a9f\u0abf\u0a82\u0a97 \u0a95\u0ab0\u0acb' executed across workshop bays with zero-defect standard."
+    }
+  },
+  {
+    "command_id": "CMD-20261202-230130",
+    "raw_command": "\u0a9c\u0aaf\u0ac7\u0ab6\u0aad\u0abe\u0a88, 50 \u0ab8\u0acd\u0aaa\u0abe\u0ab0\u0acd\u0a95 \u0aaa\u0acd\u0ab2\u0a97 \u0a85\u0aa8\u0ac7 \u0aac\u0acd\u0ab0\u0ac7\u0a95 \u0aaa\u0ac7\u0aa1\u0aa8\u0acb \u0ab9\u0acb\u0ab2\u0ab8\u0ac7\u0ab2 \u0a93\u0ab0\u0acd\u0aa1\u0ab0 \u0a95\u0ab0\u0acb",
+    "sender": "Alpesh Sir (Founder & Chairman)",
+    "priority": "Normal",
+    "target_agent_id": "parts_specialist",
+    "target_agent_name": "Inventory & OEM Parts Specialist",
+    "designated_head": "Jayeshbhai Patel (Senior Spares Controller)",
+    "parsed_intent": {
+      "target_agent_id": "parts_specialist",
+      "confidence_score": 23,
+      "priority": "Normal",
+      "entities": {}
+    },
+    "delegation_id": "DEL-20261202-230130",
+    "status": "Executed",
+    "executed_at": "2026-12-02 11:01 PM",
+    "response_gu": "\u0ab8\u0abe\u0ab9\u0ac7\u0aac, \u0a9c\u0aaf\u0ac7\u0ab6\u0aad\u0abe\u0a88 \u0aaa\u0a9f\u0ac7\u0ab2\u0ac7 \u0a86\u0aaa\u0aa8\u0acb \u0ab2\u0ac7\u0a96\u0abf\u0aa4 \u0a86\u0aa6\u0ac7\u0ab6 \u0aa8\u0acb\u0a82\u0aa7\u0ac0 \u0ab2\u0ac0\u0aa7\u0acb \u0a9b\u0ac7: OEM \u0a95\u0ac7\u0a9f\u0ab2\u0acb\u0a97 \u0a85\u0aa8\u0ac7 \u0ab8\u0acd\u0a9f\u0acb\u0a95 \u0ab0\u0a9c\u0abf\u0ab8\u0acd\u0a9f\u0ab0 \u0a9a\u0a95\u0abe\u0ab8\u0ac0\u0aa8\u0ac7 \u0a9c\u0ab0\u0ac2\u0ab0\u0ac0 \u0ab8\u0acd\u0aaa\u0ac7\u0ab0\u0aaa\u0abe\u0ab0\u0acd\u0a9f\u0acd\u0ab8 \u0a8f\u0ab2\u0acb\u0a95\u0ac7\u0a9f / PO \u0aaa\u0acd\u0ab0\u0acb\u0ab8\u0ac7\u0ab8 \u0a95\u0ab0\u0ac0 \u0aa6\u0ac0\u0aa7\u0abe \u0a9b\u0ac7.",
+    "response_en": "Jayeshbhai Patel acknowledged: OEM catalog & stock register inspected; spare parts allocated / wholesale purchase order processed.",
+    "execution_details": {
+      "action": "Spares & Inventory Check Executed",
+      "controller": "Jayeshbhai Patel (Senior Spares Controller)",
+      "active_skus": 4469,
+      "stock_units": 90474,
+      "status": "OEM Catalog In Sync & Authenticity Verified",
+      "notes": "Directive '\u0a9c\u0aaf\u0ac7\u0ab6\u0aad\u0abe\u0a88, 50 \u0ab8\u0acd\u0aaa\u0abe\u0ab0\u0acd\u0a95 \u0aaa\u0acd\u0ab2\u0a97 \u0a85\u0aa8\u0ac7 \u0aac\u0acd\u0ab0\u0ac7\u0a95 \u0aaa\u0ac7\u0aa1\u0aa8\u0acb \u0ab9\u0acb\u0ab2\u0ab8\u0ac7\u0ab2 \u0a93\u0ab0\u0acd\u0aa1\u0ab0 \u0a95\u0ab0\u0acb' fulfilled. Spares allocated."
+    }
+  },
+  {
+    "command_id": "CMD-20261202-230130",
+    "raw_command": "\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Continental GT 650 \u0a8f\u0aa8\u0acd\u0a9c\u0abf\u0aa8 \u0ab8\u0abe\u0a89\u0aa8\u0acd\u0aa1 \u0a85\u0aa8\u0ac7 \u0a8f\u0a95\u0acd\u0a9d\u0acb\u0ab8\u0acd\u0a9f \u0aa5\u0aae\u0acd\u0aaa \u0aa4\u0aaa\u0abe\u0ab8\u0acb",
+    "sender": "Alpesh Sir (Founder & Chairman)",
+    "priority": "Normal",
+    "target_agent_id": "bay_chief",
+    "target_agent_name": "Master Workshop & Bay Chief",
+    "designated_head": "Master Tech Ramesh (12+ Yrs RE Specialist)",
+    "parsed_intent": {
+      "target_agent_id": "bay_chief",
+      "confidence_score": 23,
+      "priority": "Normal",
+      "entities": {
+        "motorcycle_model": "Continental GT 650"
+      }
+    },
+    "delegation_id": "DEL-20261202-230130",
+    "status": "Executed",
+    "executed_at": "2026-12-02 11:01 PM",
+    "response_gu": "\u0ab8\u0abe\u0ab9\u0ac7\u0aac, \u0aae\u0abe\u0ab8\u0acd\u0a9f\u0ab0 \u0a9f\u0ac7\u0a95 \u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88\u0a8f \u0a86\u0aaa\u0aa8\u0acb \u0ab2\u0ac7\u0a96\u0abf\u0aa4 \u0a86\u0aa6\u0ac7\u0ab6 \u0ab8\u0acd\u0ab5\u0ac0\u0a95\u0abe\u0ab0\u0ac0 \u0ab2\u0ac0\u0aa7\u0acb \u0a9b\u0ac7: \u0ab5\u0ab0\u0acd\u0a95\u0ab6\u0acb\u0aaa \u0aac\u0ac7 \u0ae7-\u0ae9 \u0aae\u0abe\u0a82 \u0a9f\u0ac7\u0a95\u0aa8\u0abf\u0a95\u0ab2 \u0a95\u0abe\u0aae\u0a97\u0ac0\u0ab0\u0ac0 \u0a85\u0aa8\u0ac7 \u0aa1\u0abe\u0aaf\u0a97\u0acd\u0aa8\u0acb\u0ab8\u0acd\u0a9f\u0abf\u0a95\u0acd\u0ab8 \u0ab6\u0ab0\u0ac2 \u0a95\u0ab0\u0ac0 \u0aa6\u0ac7\u0ab5\u0abe\u0aae\u0abe\u0a82 \u0a86\u0ab5\u0acd\u0aaf\u0abe \u0a9b\u0ac7.",
+    "response_en": "Master Tech Ramesh acknowledged: Workshop bay operations & 50-point diagnostics initiated according to your written command.",
+    "execution_details": {
+      "action": "Bay & Workshop Directive Executed",
+      "supervisor": "Master Tech Ramesh (12+ Yrs RE Specialist)",
+      "bay_allocated": "Bay 1 (J-Series Quick Bay)",
+      "technical_status": "50-Point Acoustic & Calibration Standards Applied",
+      "notes": "Directive '\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Continental GT 650 \u0a8f\u0aa8\u0acd\u0a9c\u0abf\u0aa8 \u0ab8\u0abe\u0a89\u0aa8\u0acd\u0aa1 \u0a85\u0aa8\u0ac7 \u0a8f\u0a95\u0acd\u0a9d\u0acb\u0ab8\u0acd\u0a9f \u0aa5\u0aae...' executed across workshop bays with zero-defect standard."
+    }
+  },
+  {
+    "command_id": "CMD-20261202-230129",
+    "raw_command": "\u0ab9\u0ab8\u0aae\u0ac1\u0a96\u0aad\u0abe\u0a88, \u20b93,200 \u0aa8\u0ac1\u0a82 \u0a95\u0abe\u0a89\u0aa8\u0acd\u0a9f\u0ab0 \u0aac\u0abf\u0ab2 \u0a85\u0aa8\u0ac7 UPI QR \u0a95\u0acb\u0aa1 \u0a9c\u0aa8\u0ab0\u0ac7\u0a9f \u0a95\u0ab0\u0acb",
+    "sender": "Alpesh Sir (Founder & Chairman)",
+    "priority": "Normal",
+    "target_agent_id": "accounts_controller",
+    "target_agent_name": "Billing, Accounts & Finance Controller",
+    "designated_head": "Hasmukhbhai Joshi (Financial Auditor)",
+    "parsed_intent": {
+      "target_agent_id": "accounts_controller",
+      "confidence_score": 19,
+      "priority": "Normal",
+      "entities": {
+        "amount": "3200"
+      }
+    },
+    "delegation_id": "DEL-20261202-230129",
+    "status": "Executed",
+    "executed_at": "2026-12-02 11:01 PM",
+    "response_gu": "\u0ab8\u0abe\u0ab9\u0ac7\u0aac, \u0ab9\u0ab8\u0aae\u0ac1\u0a96\u0aad\u0abe\u0a88 \u0a9c\u0acb\u0ab6\u0ac0\u0a8f \u0aac\u0abf\u0ab2\u0abf\u0a82\u0a97 & GST \u0ab0\u0a9c\u0abf\u0ab8\u0acd\u0a9f\u0ab0\u0aae\u0abe\u0a82 \u0a86\u0aa6\u0ac7\u0ab6 \u0a85\u0aae\u0ab2\u0aae\u0abe\u0a82 \u0aae\u0ac2\u0a95\u0acd\u0aaf\u0acb \u0a9b\u0ac7: \u0a8f\u0a95\u0abe\u0a89\u0aa8\u0acd\u0a9f\u0acd\u0ab8 \u0aae\u0ac7\u0ab3\u0ab5\u0aa3\u0ac1\u0a82 / \u0aa1\u0ac7\u0aac\u0ac1\u0a95 & \u0a9c\u0ac0\u0a8f\u0ab8\u0a9f\u0ac0 \u0ab0\u0abf\u0a95\u0aa8\u0acd\u0ab8\u0abf\u0ab2\u0ac7\u0ab6\u0aa8 \u0a95\u0aae\u0acd\u0aaa\u0acd\u0ab2\u0ac0\u0a9f \u0aa5\u0aaf\u0ac7\u0ab2 \u0a9b\u0ac7.",
+    "response_en": "Hasmukhbhai Joshi acknowledged: Financial ledger updated; Daybook & GST reconciliation ready.",
+    "execution_details": {
+      "action": "Financial & Billing Audit Executed",
+      "auditor": "Hasmukhbhai Joshi (Financial Auditor)",
+      "compliance": "100% GST & NPCI UPI Standards",
+      "status": "Invoice / Ledger Updated",
+      "notes": "Accounting directive '\u0ab9\u0ab8\u0aae\u0ac1\u0a96\u0aad\u0abe\u0a88, \u20b93,200 \u0aa8\u0ac1\u0a82 \u0a95\u0abe\u0a89\u0aa8\u0acd\u0a9f\u0ab0 \u0aac\u0abf\u0ab2 \u0a85\u0aa8\u0ac7 UPI QR \u0a95\u0acb\u0aa1 \u0a9c\u0aa8\u0ab0\u0ac7\u0a9f \u0a95\u0ab0\u0acb' logged into store register."
+    }
+  },
+  {
+    "command_id": "CMD-20261202-230129",
+    "raw_command": "Kabir, syndicate weekend ride video across all 5 social media channels",
+    "sender": "Aradhya (CEO)",
+    "priority": "Normal",
+    "target_agent_id": "social_growth_manager",
+    "target_agent_name": "Omnichannel Digital Brand Manager",
+    "designated_head": "Kabir Mehta (Digital Growth & Media Lead)",
+    "parsed_intent": {
+      "target_agent_id": "social_growth_manager",
+      "confidence_score": 23,
+      "priority": "Normal",
+      "entities": {}
+    },
+    "delegation_id": "DEL-20261202-230129",
+    "status": "Executed",
+    "executed_at": "2026-12-02 11:01 PM",
+    "response_gu": "\u0ab8\u0abe\u0ab9\u0ac7\u0aac, \u0a95\u0aac\u0ac0\u0ab0 \u0aae\u0ab9\u0ac7\u0aa4\u0abe\u0a8f \u0a86\u0aaa\u0aa8\u0acb \u0ab8\u0acb\u0ab6\u0abf\u0aaf\u0ab2 \u0a86\u0aa6\u0ac7\u0ab6 \u0ab8\u0acd\u0ab5\u0ac0\u0a95\u0abe\u0ab0\u0acd\u0aaf\u0acb \u0a9b\u0ac7: WhatsApp, Instagram, FB, Google Business \u0a85\u0aa8\u0ac7 YouTube \u0aa4\u0aae\u0abe\u0aae \u0aeb \u0a9a\u0ac7\u0aa8\u0ab2\u0acd\u0ab8 \u0aaa\u0ab0 \u0a95\u0aa8\u0acd\u0a9f\u0ac7\u0aa8\u0acd\u0a9f \u0ab8\u0abf\u0aa8\u0acd\u0aa1\u0abf\u0a95\u0ac7\u0a9f \u0aa5\u0a88 \u0ab0\u0ab9\u0acd\u0aaf\u0ac1\u0a82 \u0a9b\u0ac7.",
+    "response_en": "Kabir Mehta acknowledged: Omnichannel content and campaign syndicated across all 5 digital channels.",
+    "execution_details": {
+      "action": "Omnichannel Brand Directive Executed",
+      "lead": "Kabir Mehta (Digital Growth & Media Lead)",
+      "reach": "45,162+ RE Enthusiasts",
+      "channels": [
+        "WhatsApp",
+        "Instagram",
+        "Facebook",
+        "Google Business",
+        "YouTube"
+      ],
+      "notes": "Campaign / Media task 'Kabir, syndicate weekend ride video across all 5 social m...' syndicated across all 5 channels."
+    }
+  },
+  {
+    "command_id": "CMD-20261202-230129",
+    "raw_command": "Priya, confirm service slot for rider Rahul (+91 78747 19139)",
+    "sender": "Alpesh Sir (Founder & Chairman)",
+    "priority": "Normal",
+    "target_agent_id": "customer_receptionist",
+    "target_agent_name": "24/7 Front-Desk & WhatsApp Receptionist",
+    "designated_head": "Priya Sharma (Customer Experience Lead)",
+    "parsed_intent": {
+      "target_agent_id": "customer_receptionist",
+      "confidence_score": 23,
+      "priority": "Normal",
+      "entities": {}
+    },
+    "delegation_id": "DEL-20261202-230129",
+    "status": "Executed",
+    "executed_at": "2026-12-02 11:01 PM",
+    "response_gu": "\u0ab8\u0abe\u0ab9\u0ac7\u0aac, \u0aaa\u0acd\u0ab0\u0abf\u0aaf\u0abe \u0ab6\u0ab0\u0acd\u0aae\u0abe\u0a8f \u0ae8\u0aea/\u0aed \u0aa1\u0ac7\u0ab8\u0acd\u0a95 (+91 78747 19139) \u0aaa\u0ab0\u0aa5\u0ac0 \u0a86\u0aa6\u0ac7\u0ab6 \u0a85\u0aae\u0ab2\u0aae\u0abe\u0a82 \u0aae\u0ac2\u0a95\u0acd\u0aaf\u0acb \u0a9b\u0ac7: \u0a95\u0ab8\u0acd\u0a9f\u0aae\u0ab0 \u0a95\u0aae\u0acd\u0aaf\u0ac1\u0aa8\u0abf\u0a95\u0ac7\u0ab6\u0aa8 / \u0ab8\u0ab0\u0acd\u0ab5\u0abf\u0ab8 \u0ab8\u0acd\u0a9f\u0ac7\u0a9c \u0a85\u0aaa\u0aa1\u0ac7\u0a9f \u0a95\u0ab0\u0ac0 \u0aa6\u0ac0\u0aa7\u0ac1\u0a82 \u0a9b\u0ac7.",
+    "response_en": "Priya Sharma acknowledged on 24/7 Desk (+91 78747 19139): Customer service stage update / notification dispatched.",
+    "execution_details": {
+      "action": "Customer Experience Directive Executed",
+      "officer": "Priya Sharma (Customer Experience Lead)",
+      "channel": "WhatsApp Business (+91 78747 19139)",
+      "status": "Automated Response Dispatched / Booking Confirmed",
+      "notes": "Customer request 'Priya, confirm service slot for rider Rahul (+91 78747 19...' handled on 24/7 AI Desk."
+    }
+  },
+  {
+    "command_id": "CMD-20261202-230129",
+    "raw_command": "Jayeshbhai, check genuine oil filter stock and generate PO for 20W50 oil",
+    "sender": "Aradhya (CEO)",
+    "priority": "Normal",
+    "target_agent_id": "parts_specialist",
+    "target_agent_name": "Inventory & OEM Parts Specialist",
+    "designated_head": "Jayeshbhai Patel (Senior Spares Controller)",
+    "parsed_intent": {
+      "target_agent_id": "parts_specialist",
+      "confidence_score": 25,
+      "priority": "Normal",
+      "entities": {}
+    },
+    "delegation_id": "DEL-20261202-230129",
+    "status": "Executed",
+    "executed_at": "2026-12-02 11:01 PM",
+    "response_gu": "\u0ab8\u0abe\u0ab9\u0ac7\u0aac, \u0a9c\u0aaf\u0ac7\u0ab6\u0aad\u0abe\u0a88 \u0aaa\u0a9f\u0ac7\u0ab2\u0ac7 \u0a86\u0aaa\u0aa8\u0acb \u0ab2\u0ac7\u0a96\u0abf\u0aa4 \u0a86\u0aa6\u0ac7\u0ab6 \u0aa8\u0acb\u0a82\u0aa7\u0ac0 \u0ab2\u0ac0\u0aa7\u0acb \u0a9b\u0ac7: OEM \u0a95\u0ac7\u0a9f\u0ab2\u0acb\u0a97 \u0a85\u0aa8\u0ac7 \u0ab8\u0acd\u0a9f\u0acb\u0a95 \u0ab0\u0a9c\u0abf\u0ab8\u0acd\u0a9f\u0ab0 \u0a9a\u0a95\u0abe\u0ab8\u0ac0\u0aa8\u0ac7 \u0a9c\u0ab0\u0ac2\u0ab0\u0ac0 \u0ab8\u0acd\u0aaa\u0ac7\u0ab0\u0aaa\u0abe\u0ab0\u0acd\u0a9f\u0acd\u0ab8 \u0a8f\u0ab2\u0acb\u0a95\u0ac7\u0a9f / PO \u0aaa\u0acd\u0ab0\u0acb\u0ab8\u0ac7\u0ab8 \u0a95\u0ab0\u0ac0 \u0aa6\u0ac0\u0aa7\u0abe \u0a9b\u0ac7.",
+    "response_en": "Jayeshbhai Patel acknowledged: OEM catalog & stock register inspected; spare parts allocated / wholesale purchase order processed.",
+    "execution_details": {
+      "action": "Spares & Inventory Check Executed",
+      "controller": "Jayeshbhai Patel (Senior Spares Controller)",
+      "active_skus": 4469,
+      "stock_units": 90474,
+      "status": "OEM Catalog In Sync & Authenticity Verified",
+      "notes": "Directive 'Jayeshbhai, check genuine oil filter stock and generate P...' fulfilled. Spares allocated."
+    }
+  },
+  {
+    "command_id": "CMD-20261202-230129",
+    "raw_command": "\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Classic 350 \u0ab5\u0abe\u0ab2\u0acd\u0ab5 \u0a9f\u0ac7\u0aaa\u0ac7\u0a9f \u0a95\u0acd\u0ab2\u0abf\u0aaf\u0ab0\u0aa8\u0acd\u0ab8 \u0a9a\u0ac7\u0a95 \u0a95\u0ab0\u0acb",
+    "sender": "Alpesh Sir (Founder & Chairman)",
+    "priority": "High",
+    "target_agent_id": "bay_chief",
+    "target_agent_name": "Master Workshop & Bay Chief",
+    "designated_head": "Master Tech Ramesh (12+ Yrs RE Specialist)",
+    "parsed_intent": {
+      "target_agent_id": "bay_chief",
+      "confidence_score": 21,
+      "priority": "Normal",
+      "entities": {
+        "motorcycle_model": "Classic 350"
+      }
+    },
+    "delegation_id": "DEL-20261202-230129",
+    "status": "Executed",
+    "executed_at": "2026-12-02 11:01 PM",
+    "response_gu": "\u0ab8\u0abe\u0ab9\u0ac7\u0aac, \u0aae\u0abe\u0ab8\u0acd\u0a9f\u0ab0 \u0a9f\u0ac7\u0a95 \u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88\u0a8f \u0a86\u0aaa\u0aa8\u0acb \u0ab2\u0ac7\u0a96\u0abf\u0aa4 \u0a86\u0aa6\u0ac7\u0ab6 \u0ab8\u0acd\u0ab5\u0ac0\u0a95\u0abe\u0ab0\u0ac0 \u0ab2\u0ac0\u0aa7\u0acb \u0a9b\u0ac7: \u0ab5\u0ab0\u0acd\u0a95\u0ab6\u0acb\u0aaa \u0aac\u0ac7 \u0ae7-\u0ae9 \u0aae\u0abe\u0a82 \u0a9f\u0ac7\u0a95\u0aa8\u0abf\u0a95\u0ab2 \u0a95\u0abe\u0aae\u0a97\u0ac0\u0ab0\u0ac0 \u0a85\u0aa8\u0ac7 \u0aa1\u0abe\u0aaf\u0a97\u0acd\u0aa8\u0acb\u0ab8\u0acd\u0a9f\u0abf\u0a95\u0acd\u0ab8 \u0ab6\u0ab0\u0ac2 \u0a95\u0ab0\u0ac0 \u0aa6\u0ac7\u0ab5\u0abe\u0aae\u0abe\u0a82 \u0a86\u0ab5\u0acd\u0aaf\u0abe \u0a9b\u0ac7.",
+    "response_en": "Master Tech Ramesh acknowledged: Workshop bay operations & 50-point diagnostics initiated according to your written command.",
+    "execution_details": {
+      "action": "Bay & Workshop Directive Executed",
+      "supervisor": "Master Tech Ramesh (12+ Yrs RE Specialist)",
+      "bay_allocated": "Bay 1 (J-Series Quick Bay)",
+      "technical_status": "50-Point Acoustic & Calibration Standards Applied",
+      "notes": "Directive '\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Classic 350 \u0ab5\u0abe\u0ab2\u0acd\u0ab5 \u0a9f\u0ac7\u0aaa\u0ac7\u0a9f \u0a95\u0acd\u0ab2\u0abf\u0aaf\u0ab0\u0aa8\u0acd\u0ab8 \u0a9a\u0ac7\u0a95 \u0a95\u0ab0\u0acb' executed across workshop bays with zero-defect standard."
+    }
+  },
+  {
     "command_id": "CMD-20261202-230049",
     "raw_command": "\u0a9c\u0aaf\u0ac7\u0ab6\u0aad\u0abe\u0a88, \u0a93\u0a87\u0ab2 \u0aab\u0abf\u0ab2\u0acd\u0a9f\u0ab0 \u0ab8\u0acd\u0a9f\u0acb\u0a95 \u0aa4\u0aaa\u0abe\u0ab8\u0acb",
     "sender": "Alpesh Sir",

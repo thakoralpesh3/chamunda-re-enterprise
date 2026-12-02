@@ -1,5 +1,325 @@
 [
   {
+    "delegation_id": "DEL-20261202-230130",
+    "agent_id": "bay_chief",
+    "agent_name": "Master Workshop & Bay Chief",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Hunter 350 \u0a8f\u0aa8\u0acd\u0a9c\u0abf\u0aa8 \u0ab8\u0abe\u0a89\u0aa8\u0acd\u0aa1 \u0a9f\u0ac7\u0ab8\u0acd\u0a9f\u0abf\u0a82\u0a97 \u0a95\u0ab0\u0acb",
+    "task_description": "\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Hunter 350 \u0a8f\u0aa8\u0acd\u0a9c\u0abf\u0aa8 \u0ab8\u0abe\u0a89\u0aa8\u0acd\u0aa1 \u0a9f\u0ac7\u0ab8\u0acd\u0a9f\u0abf\u0a82\u0a97 \u0a95\u0ab0\u0acb",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Bay & Workshop Directive Executed",
+      "supervisor": "Master Tech Ramesh (12+ Yrs RE Specialist)",
+      "bay_allocated": "Bay 1 (J-Series Quick Bay)",
+      "technical_status": "50-Point Acoustic & Calibration Standards Applied",
+      "notes": "Directive '\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Hunter 350 \u0a8f\u0aa8\u0acd\u0a9c\u0abf\u0aa8 \u0ab8\u0abe\u0a89\u0aa8\u0acd\u0aa1 \u0a9f\u0ac7\u0ab8\u0acd\u0a9f\u0abf\u0a82\u0a97 \u0a95\u0ab0\u0acb' executed across workshop bays with zero-defect standard."
+    },
+    "result_summary": "Successfully executed by Master Tech Ramesh (12+ Yrs RE Specialist): Directive '\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Hunter 350 \u0a8f\u0aa8\u0acd\u0a9c\u0abf\u0aa8 \u0ab8\u0abe\u0a89\u0aa8\u0acd\u0aa1 \u0a9f\u0ac7\u0ab8\u0acd\u0a9f\u0abf\u0a82\u0a97 \u0a95\u0ab0\u0acb' executed across workshop bays with zero-defect standard."
+  },
+  {
+    "delegation_id": "DEL-20261202-230130",
+    "agent_id": "parts_specialist",
+    "agent_name": "Inventory & OEM Parts Specialist",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "\u0a9c\u0aaf\u0ac7\u0ab6\u0aad\u0abe\u0a88, 50 \u0ab8\u0acd\u0aaa\u0abe\u0ab0\u0acd\u0a95 \u0aaa\u0acd\u0ab2\u0a97 \u0a85\u0aa8\u0ac7 \u0aac\u0acd\u0ab0\u0ac7\u0a95 \u0aaa\u0ac7\u0aa1\u0aa8\u0acb \u0ab9\u0acb\u0ab2\u0ab8\u0ac7\u0ab2 \u0a93\u0ab0\u0acd\u0aa1\u0ab0 \u0a95\u0ab0\u0acb",
+    "task_description": "\u0a9c\u0aaf\u0ac7\u0ab6\u0aad\u0abe\u0a88, 50 \u0ab8\u0acd\u0aaa\u0abe\u0ab0\u0acd\u0a95 \u0aaa\u0acd\u0ab2\u0a97 \u0a85\u0aa8\u0ac7 \u0aac\u0acd\u0ab0\u0ac7\u0a95 \u0aaa\u0ac7\u0aa1\u0aa8\u0acb \u0ab9\u0acb\u0ab2\u0ab8\u0ac7\u0ab2 \u0a93\u0ab0\u0acd\u0aa1\u0ab0 \u0a95\u0ab0\u0acb",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Spares & Inventory Check Executed",
+      "controller": "Jayeshbhai Patel (Senior Spares Controller)",
+      "active_skus": 4469,
+      "stock_units": 90474,
+      "status": "OEM Catalog In Sync & Authenticity Verified",
+      "notes": "Directive '\u0a9c\u0aaf\u0ac7\u0ab6\u0aad\u0abe\u0a88, 50 \u0ab8\u0acd\u0aaa\u0abe\u0ab0\u0acd\u0a95 \u0aaa\u0acd\u0ab2\u0a97 \u0a85\u0aa8\u0ac7 \u0aac\u0acd\u0ab0\u0ac7\u0a95 \u0aaa\u0ac7\u0aa1\u0aa8\u0acb \u0ab9\u0acb\u0ab2\u0ab8\u0ac7\u0ab2 \u0a93\u0ab0\u0acd\u0aa1\u0ab0 \u0a95\u0ab0\u0acb' fulfilled. Spares allocated."
+    },
+    "result_summary": "Successfully executed by Jayeshbhai Patel (Senior Spares Controller): Directive '\u0a9c\u0aaf\u0ac7\u0ab6\u0aad\u0abe\u0a88, 50 \u0ab8\u0acd\u0aaa\u0abe\u0ab0\u0acd\u0a95 \u0aaa\u0acd\u0ab2\u0a97 \u0a85\u0aa8\u0ac7 \u0aac\u0acd\u0ab0\u0ac7\u0a95 \u0aaa\u0ac7\u0aa1\u0aa8\u0acb \u0ab9\u0acb\u0ab2\u0ab8\u0ac7\u0ab2 \u0a93\u0ab0\u0acd\u0aa1\u0ab0 \u0a95\u0ab0\u0acb' fulfilled. Spares allocated."
+  },
+  {
+    "delegation_id": "DEL-20261202-230130",
+    "agent_id": "bay_chief",
+    "agent_name": "Master Workshop & Bay Chief",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Continental GT 650 \u0a8f\u0aa8\u0acd\u0a9c\u0abf\u0aa8 \u0ab8\u0abe\u0a89\u0aa8\u0acd\u0aa1 \u0a85\u0aa8\u0ac7 \u0a8f\u0a95\u0acd\u0a9d\u0acb\u0ab8\u0acd\u0a9f \u0aa5\u0aae...",
+    "task_description": "\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Continental GT 650 \u0a8f\u0aa8\u0acd\u0a9c\u0abf\u0aa8 \u0ab8\u0abe\u0a89\u0aa8\u0acd\u0aa1 \u0a85\u0aa8\u0ac7 \u0a8f\u0a95\u0acd\u0a9d\u0acb\u0ab8\u0acd\u0a9f \u0aa5\u0aae\u0acd\u0aaa \u0aa4\u0aaa\u0abe\u0ab8\u0acb",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Bay & Workshop Directive Executed",
+      "supervisor": "Master Tech Ramesh (12+ Yrs RE Specialist)",
+      "bay_allocated": "Bay 1 (J-Series Quick Bay)",
+      "technical_status": "50-Point Acoustic & Calibration Standards Applied",
+      "notes": "Directive '\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Continental GT 650 \u0a8f\u0aa8\u0acd\u0a9c\u0abf\u0aa8 \u0ab8\u0abe\u0a89\u0aa8\u0acd\u0aa1 \u0a85\u0aa8\u0ac7 \u0a8f\u0a95\u0acd\u0a9d\u0acb\u0ab8\u0acd\u0a9f \u0aa5\u0aae...' executed across workshop bays with zero-defect standard."
+    },
+    "result_summary": "Successfully executed by Master Tech Ramesh (12+ Yrs RE Specialist): Directive '\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Continental GT 650 \u0a8f\u0aa8\u0acd\u0a9c\u0abf\u0aa8 \u0ab8\u0abe\u0a89\u0aa8\u0acd\u0aa1 \u0a85\u0aa8\u0ac7 \u0a8f\u0a95\u0acd\u0a9d\u0acb\u0ab8\u0acd\u0a9f \u0aa5\u0aae...' executed across workshop bays with zero-defect standard."
+  },
+  {
+    "delegation_id": "DEL-20261202-230129",
+    "agent_id": "accounts_controller",
+    "agent_name": "Billing, Accounts & Finance Controller",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "\u0ab9\u0ab8\u0aae\u0ac1\u0a96\u0aad\u0abe\u0a88, \u20b93,200 \u0aa8\u0ac1\u0a82 \u0a95\u0abe\u0a89\u0aa8\u0acd\u0a9f\u0ab0 \u0aac\u0abf\u0ab2 \u0a85\u0aa8\u0ac7 UPI QR \u0a95\u0acb\u0aa1 \u0a9c\u0aa8\u0ab0\u0ac7\u0a9f \u0a95\u0ab0\u0acb",
+    "task_description": "\u0ab9\u0ab8\u0aae\u0ac1\u0a96\u0aad\u0abe\u0a88, \u20b93,200 \u0aa8\u0ac1\u0a82 \u0a95\u0abe\u0a89\u0aa8\u0acd\u0a9f\u0ab0 \u0aac\u0abf\u0ab2 \u0a85\u0aa8\u0ac7 UPI QR \u0a95\u0acb\u0aa1 \u0a9c\u0aa8\u0ab0\u0ac7\u0a9f \u0a95\u0ab0\u0acb",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Financial & Billing Audit Executed",
+      "auditor": "Hasmukhbhai Joshi (Financial Auditor)",
+      "compliance": "100% GST & NPCI UPI Standards",
+      "status": "Invoice / Ledger Updated",
+      "notes": "Accounting directive '\u0ab9\u0ab8\u0aae\u0ac1\u0a96\u0aad\u0abe\u0a88, \u20b93,200 \u0aa8\u0ac1\u0a82 \u0a95\u0abe\u0a89\u0aa8\u0acd\u0a9f\u0ab0 \u0aac\u0abf\u0ab2 \u0a85\u0aa8\u0ac7 UPI QR \u0a95\u0acb\u0aa1 \u0a9c\u0aa8\u0ab0\u0ac7\u0a9f \u0a95\u0ab0\u0acb' logged into store register."
+    },
+    "result_summary": "Successfully executed by Hasmukhbhai Joshi (Financial Auditor): Accounting directive '\u0ab9\u0ab8\u0aae\u0ac1\u0a96\u0aad\u0abe\u0a88, \u20b93,200 \u0aa8\u0ac1\u0a82 \u0a95\u0abe\u0a89\u0aa8\u0acd\u0a9f\u0ab0 \u0aac\u0abf\u0ab2 \u0a85\u0aa8\u0ac7 UPI QR \u0a95\u0acb\u0aa1 \u0a9c\u0aa8\u0ab0\u0ac7\u0a9f \u0a95\u0ab0\u0acb' logged into store register."
+  },
+  {
+    "delegation_id": "DEL-20261202-230129",
+    "agent_id": "social_growth_manager",
+    "agent_name": "Omnichannel Digital Brand Manager",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "Kabir, syndicate weekend ride video across all 5 social m...",
+    "task_description": "Kabir, syndicate weekend ride video across all 5 social media channels",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Omnichannel Brand Directive Executed",
+      "lead": "Kabir Mehta (Digital Growth & Media Lead)",
+      "reach": "45,162+ RE Enthusiasts",
+      "channels": [
+        "WhatsApp",
+        "Instagram",
+        "Facebook",
+        "Google Business",
+        "YouTube"
+      ],
+      "notes": "Campaign / Media task 'Kabir, syndicate weekend ride video across all 5 social m...' syndicated across all 5 channels."
+    },
+    "result_summary": "Successfully executed by Kabir Mehta (Digital Growth & Media Lead): Campaign / Media task 'Kabir, syndicate weekend ride video across all 5 social m...' syndicated across all 5 channels."
+  },
+  {
+    "delegation_id": "DEL-20261202-230129",
+    "agent_id": "customer_receptionist",
+    "agent_name": "24/7 Front-Desk & WhatsApp Receptionist",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "Priya, confirm service slot for rider Rahul (+91 78747 19...",
+    "task_description": "Priya, confirm service slot for rider Rahul (+91 78747 19139)",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Customer Experience Directive Executed",
+      "officer": "Priya Sharma (Customer Experience Lead)",
+      "channel": "WhatsApp Business (+91 78747 19139)",
+      "status": "Automated Response Dispatched / Booking Confirmed",
+      "notes": "Customer request 'Priya, confirm service slot for rider Rahul (+91 78747 19...' handled on 24/7 AI Desk."
+    },
+    "result_summary": "Successfully executed by Priya Sharma (Customer Experience Lead): Customer request 'Priya, confirm service slot for rider Rahul (+91 78747 19...' handled on 24/7 AI Desk."
+  },
+  {
+    "delegation_id": "DEL-20261202-230129",
+    "agent_id": "parts_specialist",
+    "agent_name": "Inventory & OEM Parts Specialist",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "Jayeshbhai, check genuine oil filter stock and generate P...",
+    "task_description": "Jayeshbhai, check genuine oil filter stock and generate PO for 20W50 oil",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Spares & Inventory Check Executed",
+      "controller": "Jayeshbhai Patel (Senior Spares Controller)",
+      "active_skus": 4469,
+      "stock_units": 90474,
+      "status": "OEM Catalog In Sync & Authenticity Verified",
+      "notes": "Directive 'Jayeshbhai, check genuine oil filter stock and generate P...' fulfilled. Spares allocated."
+    },
+    "result_summary": "Successfully executed by Jayeshbhai Patel (Senior Spares Controller): Directive 'Jayeshbhai, check genuine oil filter stock and generate P...' fulfilled. Spares allocated."
+  },
+  {
+    "delegation_id": "DEL-20261202-230129",
+    "agent_id": "bay_chief",
+    "agent_name": "Master Workshop & Bay Chief",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Classic 350 \u0ab5\u0abe\u0ab2\u0acd\u0ab5 \u0a9f\u0ac7\u0aaa\u0ac7\u0a9f \u0a95\u0acd\u0ab2\u0abf\u0aaf\u0ab0\u0aa8\u0acd\u0ab8 \u0a9a\u0ac7\u0a95 \u0a95\u0ab0\u0acb",
+    "task_description": "\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Classic 350 \u0ab5\u0abe\u0ab2\u0acd\u0ab5 \u0a9f\u0ac7\u0aaa\u0ac7\u0a9f \u0a95\u0acd\u0ab2\u0abf\u0aaf\u0ab0\u0aa8\u0acd\u0ab8 \u0a9a\u0ac7\u0a95 \u0a95\u0ab0\u0acb",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Bay & Workshop Directive Executed",
+      "supervisor": "Master Tech Ramesh (12+ Yrs RE Specialist)",
+      "bay_allocated": "Bay 1 (J-Series Quick Bay)",
+      "technical_status": "50-Point Acoustic & Calibration Standards Applied",
+      "notes": "Directive '\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Classic 350 \u0ab5\u0abe\u0ab2\u0acd\u0ab5 \u0a9f\u0ac7\u0aaa\u0ac7\u0a9f \u0a95\u0acd\u0ab2\u0abf\u0aaf\u0ab0\u0aa8\u0acd\u0ab8 \u0a9a\u0ac7\u0a95 \u0a95\u0ab0\u0acb' executed across workshop bays with zero-defect standard."
+    },
+    "result_summary": "Successfully executed by Master Tech Ramesh (12+ Yrs RE Specialist): Directive '\u0ab0\u0aae\u0ac7\u0ab6\u0aad\u0abe\u0a88, Classic 350 \u0ab5\u0abe\u0ab2\u0acd\u0ab5 \u0a9f\u0ac7\u0aaa\u0ac7\u0a9f \u0a95\u0acd\u0ab2\u0abf\u0aaf\u0ab0\u0aa8\u0acd\u0ab8 \u0a9a\u0ac7\u0a95 \u0a95\u0ab0\u0acb' executed across workshop bays with zero-defect standard."
+  },
+  {
+    "delegation_id": "DEL-20261202-230125",
+    "agent_id": "parts_specialist",
+    "agent_name": "Inventory & OEM Parts Specialist",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "Wholesale PO for NGK Spark Plugs",
+    "task_description": "Reorder 50 units of genuine spark plugs.",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Spares & Inventory Check Executed",
+      "controller": "Jayeshbhai Patel (Senior Spares Controller)",
+      "active_skus": 4469,
+      "stock_units": 90474,
+      "status": "OEM Catalog In Sync & Authenticity Verified",
+      "notes": "Directive 'Wholesale PO for NGK Spark Plugs' fulfilled. Spares allocated."
+    },
+    "result_summary": "Successfully executed by Jayeshbhai Patel (Senior Spares Controller): Directive 'Wholesale PO for NGK Spark Plugs' fulfilled. Spares allocated."
+  },
+  {
+    "delegation_id": "DEL-20261202-230125",
+    "agent_id": "bay_chief",
+    "agent_name": "Master Workshop & Bay Chief",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "Inspect exhaust acoustic thump on Continental GT 650",
+    "task_description": "Inspect exhaust acoustic thump on Continental GT 650",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Bay & Workshop Directive Executed",
+      "supervisor": "Master Tech Ramesh (12+ Yrs RE Specialist)",
+      "bay_allocated": "Bay 1 (J-Series Quick Bay)",
+      "technical_status": "50-Point Acoustic & Calibration Standards Applied",
+      "notes": "Directive 'Inspect exhaust acoustic thump on Continental GT 650' executed across workshop bays with zero-defect standard."
+    },
+    "result_summary": "Successfully executed by Master Tech Ramesh (12+ Yrs RE Specialist): Directive 'Inspect exhaust acoustic thump on Continental GT 650' executed across workshop bays with zero-defect standard."
+  },
+  {
+    "delegation_id": "DEL-20261202-230125",
+    "agent_id": "bay_chief",
+    "agent_name": "Master Workshop & Bay Chief",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "Audit 50-point inspection quality standards",
+    "task_description": "Audit 50-point inspection quality standards",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Bay & Workshop Directive Executed",
+      "supervisor": "Master Tech Ramesh (12+ Yrs RE Specialist)",
+      "bay_allocated": "Bay 1 (J-Series Quick Bay)",
+      "technical_status": "50-Point Acoustic & Calibration Standards Applied",
+      "notes": "Directive 'Audit 50-point inspection quality standards' executed across workshop bays with zero-defect standard."
+    },
+    "result_summary": "Successfully executed by Master Tech Ramesh (12+ Yrs RE Specialist): Directive 'Audit 50-point inspection quality standards' executed across workshop bays with zero-defect standard."
+  },
+  {
+    "delegation_id": "DEL-20261202-230124",
+    "agent_id": "accounts_controller",
+    "agent_name": "Billing, Accounts & Finance Controller",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "Daily Counter UPI Reconciliation",
+    "task_description": "Reconcile daily POS transactions and QR invoices with bank settlement.",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Financial & Billing Audit Executed",
+      "auditor": "Hasmukhbhai Joshi (Financial Auditor)",
+      "compliance": "100% GST & NPCI UPI Standards",
+      "status": "Invoice / Ledger Updated",
+      "notes": "Accounting directive 'Daily Counter UPI Reconciliation' logged into store register."
+    },
+    "result_summary": "Successfully executed by Hasmukhbhai Joshi (Financial Auditor): Accounting directive 'Daily Counter UPI Reconciliation' logged into store register."
+  },
+  {
+    "delegation_id": "DEL-20261202-230124",
+    "agent_id": "social_growth_manager",
+    "agent_name": "Omnichannel Digital Brand Manager",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "Launch Thump Tuning Reel & YouTube Short",
+    "task_description": "Syndicate video across all 5 channels with +91 78747 19139 CTA.",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Omnichannel Brand Directive Executed",
+      "lead": "Kabir Mehta (Digital Growth & Media Lead)",
+      "reach": "45,162+ RE Enthusiasts",
+      "channels": [
+        "WhatsApp",
+        "Instagram",
+        "Facebook",
+        "Google Business",
+        "YouTube"
+      ],
+      "notes": "Campaign / Media task 'Launch Thump Tuning Reel & YouTube Short' syndicated across all 5 channels."
+    },
+    "result_summary": "Successfully executed by Kabir Mehta (Digital Growth & Media Lead): Campaign / Media task 'Launch Thump Tuning Reel & YouTube Short' syndicated across all 5 channels."
+  },
+  {
+    "delegation_id": "DEL-20261202-230124",
+    "agent_id": "customer_receptionist",
+    "agent_name": "24/7 Front-Desk & WhatsApp Receptionist",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "Confirm Advance Service Bay Slot",
+    "task_description": "Reserve Bay 1 for GJ-01-RE-2026 and dispatch WhatsApp confirmation.",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Customer Experience Directive Executed",
+      "officer": "Priya Sharma (Customer Experience Lead)",
+      "channel": "WhatsApp Business (+91 78747 19139)",
+      "status": "Automated Response Dispatched / Booking Confirmed",
+      "notes": "Customer request 'Confirm Advance Service Bay Slot' handled on 24/7 AI Desk."
+    },
+    "result_summary": "Successfully executed by Priya Sharma (Customer Experience Lead): Customer request 'Confirm Advance Service Bay Slot' handled on 24/7 AI Desk."
+  },
+  {
+    "delegation_id": "DEL-20261202-230124",
+    "agent_id": "parts_specialist",
+    "agent_name": "Inventory & OEM Parts Specialist",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "Audit Genuine Oil Filter Stock",
+    "task_description": "Check shelf stock of Genuine Element Filter and Motul 15W-50 barrels.",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Spares & Inventory Check Executed",
+      "controller": "Jayeshbhai Patel (Senior Spares Controller)",
+      "active_skus": 4469,
+      "stock_units": 90474,
+      "status": "OEM Catalog In Sync & Authenticity Verified",
+      "notes": "Directive 'Audit Genuine Oil Filter Stock' fulfilled. Spares allocated."
+    },
+    "result_summary": "Successfully executed by Jayeshbhai Patel (Senior Spares Controller): Directive 'Audit Genuine Oil Filter Stock' fulfilled. Spares allocated."
+  },
+  {
+    "delegation_id": "DEL-20261202-230123",
+    "agent_id": "bay_chief",
+    "agent_name": "Master Workshop & Bay Chief",
+    "delegated_by": "Aradhya (Chief Executive Officer)",
+    "task_title": "Classic 350 Valve Tappet Calibration",
+    "task_description": "Verify intake 0.08 mm, exhaust 0.18 mm clearances on Hunter 350.",
+    "status": "Completed",
+    "delegated_at": "2026-12-02 11:01 PM",
+    "completed_at": "2026-12-02 11:01 PM",
+    "execution_details": {
+      "action": "Bay & Workshop Directive Executed",
+      "supervisor": "Master Tech Ramesh (12+ Yrs RE Specialist)",
+      "bay_allocated": "Bay 1 (J-Series Quick Bay)",
+      "technical_status": "50-Point Acoustic & Calibration Standards Applied",
+      "notes": "Directive 'Classic 350 Valve Tappet Calibration' executed across workshop bays with zero-defect standard."
+    },
+    "result_summary": "Successfully executed by Master Tech Ramesh (12+ Yrs RE Specialist): Directive 'Classic 350 Valve Tappet Calibration' executed across workshop bays with zero-defect standard."
+  },
+  {
     "delegation_id": "DEL-20261202-230049",
     "agent_id": "parts_specialist",
     "agent_name": "Inventory & OEM Parts Specialist",
@@ -9536,326 +9856,6 @@
     "status": "Completed",
     "delegated_at": "2026-09-11 11:20 PM",
     "completed_at": "2026-09-11 11:20 PM",
-    "execution_details": {
-      "action": "Financial & Billing Audit Executed",
-      "auditor": "Hasmukhbhai Joshi (Financial Auditor)",
-      "compliance": "100% GST & NPCI UPI Standards",
-      "status": "Invoice / Ledger Updated",
-      "notes": "Accounting directive 'Daily Counter UPI Reconciliation' logged into store register."
-    },
-    "result_summary": "Successfully executed by Hasmukhbhai Joshi (Financial Auditor): Accounting directive 'Daily Counter UPI Reconciliation' logged into store register."
-  },
-  {
-    "delegation_id": "DEL-20260911-232047",
-    "agent_id": "social_growth_manager",
-    "agent_name": "Omnichannel Digital Brand Manager",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Launch Thump Tuning Reel & YouTube Short",
-    "task_description": "Syndicate video across all 5 channels with +91 78747 19139 CTA.",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:20 PM",
-    "completed_at": "2026-09-11 11:20 PM",
-    "execution_details": {
-      "action": "Omnichannel Brand Directive Executed",
-      "lead": "Kabir Mehta (Digital Growth & Media Lead)",
-      "reach": "45,162+ RE Enthusiasts",
-      "channels": [
-        "WhatsApp",
-        "Instagram",
-        "Facebook",
-        "Google Business",
-        "YouTube"
-      ],
-      "notes": "Campaign / Media task 'Launch Thump Tuning Reel & YouTube Short' syndicated across all 5 channels."
-    },
-    "result_summary": "Successfully executed by Kabir Mehta (Digital Growth & Media Lead): Campaign / Media task 'Launch Thump Tuning Reel & YouTube Short' syndicated across all 5 channels."
-  },
-  {
-    "delegation_id": "DEL-20260911-232047",
-    "agent_id": "customer_receptionist",
-    "agent_name": "24/7 Front-Desk & WhatsApp Receptionist",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Confirm Advance Service Bay Slot",
-    "task_description": "Reserve Bay 1 for GJ-01-RE-2026 and dispatch WhatsApp confirmation.",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:20 PM",
-    "completed_at": "2026-09-11 11:20 PM",
-    "execution_details": {
-      "action": "Customer Experience Directive Executed",
-      "officer": "Priya Sharma (Customer Experience Lead)",
-      "channel": "WhatsApp Business (+91 78747 19139)",
-      "status": "Automated Response Dispatched / Booking Confirmed",
-      "notes": "Customer request 'Confirm Advance Service Bay Slot' handled on 24/7 AI Desk."
-    },
-    "result_summary": "Successfully executed by Priya Sharma (Customer Experience Lead): Customer request 'Confirm Advance Service Bay Slot' handled on 24/7 AI Desk."
-  },
-  {
-    "delegation_id": "DEL-20260911-232047",
-    "agent_id": "parts_specialist",
-    "agent_name": "Inventory & OEM Parts Specialist",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Audit Genuine Oil Filter Stock",
-    "task_description": "Check shelf stock of Genuine Element Filter and Motul 15W-50 barrels.",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:20 PM",
-    "completed_at": "2026-09-11 11:20 PM",
-    "execution_details": {
-      "action": "Spares & Inventory Check Executed",
-      "controller": "Jayeshbhai Patel (Senior Spares Controller)",
-      "active_skus": 4469,
-      "stock_units": 90474,
-      "status": "OEM Catalog In Sync & Authenticity Verified",
-      "notes": "Directive 'Audit Genuine Oil Filter Stock' fulfilled. Spares allocated."
-    },
-    "result_summary": "Successfully executed by Jayeshbhai Patel (Senior Spares Controller): Directive 'Audit Genuine Oil Filter Stock' fulfilled. Spares allocated."
-  },
-  {
-    "delegation_id": "DEL-20260911-232047",
-    "agent_id": "bay_chief",
-    "agent_name": "Master Workshop & Bay Chief",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Classic 350 Valve Tappet Calibration",
-    "task_description": "Verify intake 0.08 mm, exhaust 0.18 mm clearances on Hunter 350.",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:20 PM",
-    "completed_at": "2026-09-11 11:20 PM",
-    "execution_details": {
-      "action": "Bay & Workshop Directive Executed",
-      "supervisor": "Master Tech Ramesh (12+ Yrs RE Specialist)",
-      "bay_allocated": "Bay 1 (J-Series Quick Bay)",
-      "technical_status": "50-Point Acoustic & Calibration Standards Applied",
-      "notes": "Directive 'Classic 350 Valve Tappet Calibration' executed across workshop bays with zero-defect standard."
-    },
-    "result_summary": "Successfully executed by Master Tech Ramesh (12+ Yrs RE Specialist): Directive 'Classic 350 Valve Tappet Calibration' executed across workshop bays with zero-defect standard."
-  },
-  {
-    "delegation_id": "DEL-20260911-232006",
-    "agent_id": "parts_specialist",
-    "agent_name": "Inventory & OEM Parts Specialist",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Wholesale PO for NGK Spark Plugs",
-    "task_description": "Reorder 50 units of genuine spark plugs.",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:20 PM",
-    "completed_at": "2026-09-11 11:20 PM",
-    "execution_details": {
-      "action": "Spares & Inventory Check Executed",
-      "controller": "Jayeshbhai Patel (Senior Spares Controller)",
-      "active_skus": 4469,
-      "stock_units": 90474,
-      "status": "OEM Catalog In Sync & Authenticity Verified",
-      "notes": "Directive 'Wholesale PO for NGK Spark Plugs' fulfilled. Spares allocated."
-    },
-    "result_summary": "Successfully executed by Jayeshbhai Patel (Senior Spares Controller): Directive 'Wholesale PO for NGK Spark Plugs' fulfilled. Spares allocated."
-  },
-  {
-    "delegation_id": "DEL-20260911-232005",
-    "agent_id": "bay_chief",
-    "agent_name": "Master Workshop & Bay Chief",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Inspect exhaust acoustic thump on Continental GT 650",
-    "task_description": "Inspect exhaust acoustic thump on Continental GT 650",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:20 PM",
-    "completed_at": "2026-09-11 11:20 PM",
-    "execution_details": {
-      "action": "Bay & Workshop Directive Executed",
-      "supervisor": "Master Tech Ramesh (12+ Yrs RE Specialist)",
-      "bay_allocated": "Bay 1 (J-Series Quick Bay)",
-      "technical_status": "50-Point Acoustic & Calibration Standards Applied",
-      "notes": "Directive 'Inspect exhaust acoustic thump on Continental GT 650' executed across workshop bays with zero-defect standard."
-    },
-    "result_summary": "Successfully executed by Master Tech Ramesh (12+ Yrs RE Specialist): Directive 'Inspect exhaust acoustic thump on Continental GT 650' executed across workshop bays with zero-defect standard."
-  },
-  {
-    "delegation_id": "DEL-20260911-232005",
-    "agent_id": "bay_chief",
-    "agent_name": "Master Workshop & Bay Chief",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Audit 50-point inspection quality standards",
-    "task_description": "Audit 50-point inspection quality standards",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:20 PM",
-    "completed_at": "2026-09-11 11:20 PM",
-    "execution_details": {
-      "action": "Bay & Workshop Directive Executed",
-      "supervisor": "Master Tech Ramesh (12+ Yrs RE Specialist)",
-      "bay_allocated": "Bay 1 (J-Series Quick Bay)",
-      "technical_status": "50-Point Acoustic & Calibration Standards Applied",
-      "notes": "Directive 'Audit 50-point inspection quality standards' executed across workshop bays with zero-defect standard."
-    },
-    "result_summary": "Successfully executed by Master Tech Ramesh (12+ Yrs RE Specialist): Directive 'Audit 50-point inspection quality standards' executed across workshop bays with zero-defect standard."
-  },
-  {
-    "delegation_id": "DEL-20260911-232004",
-    "agent_id": "accounts_controller",
-    "agent_name": "Billing, Accounts & Finance Controller",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Daily Counter UPI Reconciliation",
-    "task_description": "Reconcile daily POS transactions and QR invoices with bank settlement.",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:20 PM",
-    "completed_at": "2026-09-11 11:20 PM",
-    "execution_details": {
-      "action": "Financial & Billing Audit Executed",
-      "auditor": "Hasmukhbhai Joshi (Financial Auditor)",
-      "compliance": "100% GST & NPCI UPI Standards",
-      "status": "Invoice / Ledger Updated",
-      "notes": "Accounting directive 'Daily Counter UPI Reconciliation' logged into store register."
-    },
-    "result_summary": "Successfully executed by Hasmukhbhai Joshi (Financial Auditor): Accounting directive 'Daily Counter UPI Reconciliation' logged into store register."
-  },
-  {
-    "delegation_id": "DEL-20260911-232004",
-    "agent_id": "social_growth_manager",
-    "agent_name": "Omnichannel Digital Brand Manager",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Launch Thump Tuning Reel & YouTube Short",
-    "task_description": "Syndicate video across all 5 channels with +91 78747 19139 CTA.",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:20 PM",
-    "completed_at": "2026-09-11 11:20 PM",
-    "execution_details": {
-      "action": "Omnichannel Brand Directive Executed",
-      "lead": "Kabir Mehta (Digital Growth & Media Lead)",
-      "reach": "45,162+ RE Enthusiasts",
-      "channels": [
-        "WhatsApp",
-        "Instagram",
-        "Facebook",
-        "Google Business",
-        "YouTube"
-      ],
-      "notes": "Campaign / Media task 'Launch Thump Tuning Reel & YouTube Short' syndicated across all 5 channels."
-    },
-    "result_summary": "Successfully executed by Kabir Mehta (Digital Growth & Media Lead): Campaign / Media task 'Launch Thump Tuning Reel & YouTube Short' syndicated across all 5 channels."
-  },
-  {
-    "delegation_id": "DEL-20260911-232004",
-    "agent_id": "customer_receptionist",
-    "agent_name": "24/7 Front-Desk & WhatsApp Receptionist",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Confirm Advance Service Bay Slot",
-    "task_description": "Reserve Bay 1 for GJ-01-RE-2026 and dispatch WhatsApp confirmation.",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:20 PM",
-    "completed_at": "2026-09-11 11:20 PM",
-    "execution_details": {
-      "action": "Customer Experience Directive Executed",
-      "officer": "Priya Sharma (Customer Experience Lead)",
-      "channel": "WhatsApp Business (+91 78747 19139)",
-      "status": "Automated Response Dispatched / Booking Confirmed",
-      "notes": "Customer request 'Confirm Advance Service Bay Slot' handled on 24/7 AI Desk."
-    },
-    "result_summary": "Successfully executed by Priya Sharma (Customer Experience Lead): Customer request 'Confirm Advance Service Bay Slot' handled on 24/7 AI Desk."
-  },
-  {
-    "delegation_id": "DEL-20260911-232004",
-    "agent_id": "parts_specialist",
-    "agent_name": "Inventory & OEM Parts Specialist",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Audit Genuine Oil Filter Stock",
-    "task_description": "Check shelf stock of Genuine Element Filter and Motul 15W-50 barrels.",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:20 PM",
-    "completed_at": "2026-09-11 11:20 PM",
-    "execution_details": {
-      "action": "Spares & Inventory Check Executed",
-      "controller": "Jayeshbhai Patel (Senior Spares Controller)",
-      "active_skus": 4469,
-      "stock_units": 90474,
-      "status": "OEM Catalog In Sync & Authenticity Verified",
-      "notes": "Directive 'Audit Genuine Oil Filter Stock' fulfilled. Spares allocated."
-    },
-    "result_summary": "Successfully executed by Jayeshbhai Patel (Senior Spares Controller): Directive 'Audit Genuine Oil Filter Stock' fulfilled. Spares allocated."
-  },
-  {
-    "delegation_id": "DEL-20260911-232004",
-    "agent_id": "bay_chief",
-    "agent_name": "Master Workshop & Bay Chief",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Classic 350 Valve Tappet Calibration",
-    "task_description": "Verify intake 0.08 mm, exhaust 0.18 mm clearances on Hunter 350.",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:20 PM",
-    "completed_at": "2026-09-11 11:20 PM",
-    "execution_details": {
-      "action": "Bay & Workshop Directive Executed",
-      "supervisor": "Master Tech Ramesh (12+ Yrs RE Specialist)",
-      "bay_allocated": "Bay 1 (J-Series Quick Bay)",
-      "technical_status": "50-Point Acoustic & Calibration Standards Applied",
-      "notes": "Directive 'Classic 350 Valve Tappet Calibration' executed across workshop bays with zero-defect standard."
-    },
-    "result_summary": "Successfully executed by Master Tech Ramesh (12+ Yrs RE Specialist): Directive 'Classic 350 Valve Tappet Calibration' executed across workshop bays with zero-defect standard."
-  },
-  {
-    "delegation_id": "DEL-20260911-231923",
-    "agent_id": "parts_specialist",
-    "agent_name": "Inventory & OEM Parts Specialist",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Wholesale PO for NGK Spark Plugs",
-    "task_description": "Reorder 50 units of genuine spark plugs.",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:19 PM",
-    "completed_at": "2026-09-11 11:19 PM",
-    "execution_details": {
-      "action": "Spares & Inventory Check Executed",
-      "controller": "Jayeshbhai Patel (Senior Spares Controller)",
-      "active_skus": 4469,
-      "stock_units": 90474,
-      "status": "OEM Catalog In Sync & Authenticity Verified",
-      "notes": "Directive 'Wholesale PO for NGK Spark Plugs' fulfilled. Spares allocated."
-    },
-    "result_summary": "Successfully executed by Jayeshbhai Patel (Senior Spares Controller): Directive 'Wholesale PO for NGK Spark Plugs' fulfilled. Spares allocated."
-  },
-  {
-    "delegation_id": "DEL-20260911-231922",
-    "agent_id": "bay_chief",
-    "agent_name": "Master Workshop & Bay Chief",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Inspect exhaust acoustic thump on Continental GT 650",
-    "task_description": "Inspect exhaust acoustic thump on Continental GT 650",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:19 PM",
-    "completed_at": "2026-09-11 11:19 PM",
-    "execution_details": {
-      "action": "Bay & Workshop Directive Executed",
-      "supervisor": "Master Tech Ramesh (12+ Yrs RE Specialist)",
-      "bay_allocated": "Bay 1 (J-Series Quick Bay)",
-      "technical_status": "50-Point Acoustic & Calibration Standards Applied",
-      "notes": "Directive 'Inspect exhaust acoustic thump on Continental GT 650' executed across workshop bays with zero-defect standard."
-    },
-    "result_summary": "Successfully executed by Master Tech Ramesh (12+ Yrs RE Specialist): Directive 'Inspect exhaust acoustic thump on Continental GT 650' executed across workshop bays with zero-defect standard."
-  },
-  {
-    "delegation_id": "DEL-20260911-231922",
-    "agent_id": "bay_chief",
-    "agent_name": "Master Workshop & Bay Chief",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Audit 50-point inspection quality standards",
-    "task_description": "Audit 50-point inspection quality standards",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:19 PM",
-    "completed_at": "2026-09-11 11:19 PM",
-    "execution_details": {
-      "action": "Bay & Workshop Directive Executed",
-      "supervisor": "Master Tech Ramesh (12+ Yrs RE Specialist)",
-      "bay_allocated": "Bay 1 (J-Series Quick Bay)",
-      "technical_status": "50-Point Acoustic & Calibration Standards Applied",
-      "notes": "Directive 'Audit 50-point inspection quality standards' executed across workshop bays with zero-defect standard."
-    },
-    "result_summary": "Successfully executed by Master Tech Ramesh (12+ Yrs RE Specialist): Directive 'Audit 50-point inspection quality standards' executed across workshop bays with zero-defect standard."
-  },
-  {
-    "delegation_id": "DEL-20260911-231919",
-    "agent_id": "accounts_controller",
-    "agent_name": "Billing, Accounts & Finance Controller",
-    "delegated_by": "Aradhya (Chief Executive Officer)",
-    "task_title": "Daily Counter UPI Reconciliation",
-    "task_description": "Reconcile daily POS transactions and QR invoices with bank settlement.",
-    "status": "Completed",
-    "delegated_at": "2026-09-11 11:19 PM",
-    "completed_at": "2026-09-11 11:19 PM",
     "execution_details": {
       "action": "Financial & Billing Audit Executed",
       "auditor": "Hasmukhbhai Joshi (Financial Auditor)",

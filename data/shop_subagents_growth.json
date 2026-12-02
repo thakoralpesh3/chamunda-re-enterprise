@@ -5,9 +5,9 @@
     "designated_head": "Master Tech Ramesh (12+ Yrs RE Specialist)",
     "level": 5,
     "title": "Autonomous Master Authority",
-    "xp": 3580,
+    "xp": 3780,
     "xp_to_next_level": 1500,
-    "issues_resolved_autonomously": 84,
+    "issues_resolved_autonomously": 88,
     "autonomous_healing_rate": "99.4%",
     "learned_capabilities": [
       "Acoustic Decompressor Tappet Calibration for J-Series",
@@ -17,6 +17,42 @@
       "Autonomous Test Skill: Advanced Twin-Cylinder Exhaust Tuning"
     ],
     "incident_history": [
+      {
+        "incident_id": "INC-BAY_-20261202-230134",
+        "timestamp": "2026-12-02 11:01 PM",
+        "issue": "Tappet valve noise simulation",
+        "root_cause": "Exhaust rocker arm clearance expanded beyond 0.18 mm tolerance due to thermal expansion.",
+        "applied_solution": "Micrometer calibration applied; hydraulic lifter bled; tappet gap set to intake 0.08 mm, exhaust 0.18 mm. Sound normalized <82 dB.",
+        "new_skill_unlocked": "Precision Hydraulic Rocker Arm Calibration",
+        "xp_awarded": 50
+      },
+      {
+        "incident_id": "INC-BAY_-20261202-230134",
+        "timestamp": "2026-12-02 11:01 PM",
+        "issue": "Exhaust thump noise exceeded 88 dB threshold on Hunter 350",
+        "root_cause": "Exhaust rocker arm clearance expanded beyond 0.18 mm tolerance due to thermal expansion.",
+        "applied_solution": "Micrometer calibration applied; hydraulic lifter bled; tappet gap set to intake 0.08 mm, exhaust 0.18 mm. Sound normalized <82 dB.",
+        "new_skill_unlocked": "Precision Hydraulic Rocker Arm Calibration",
+        "xp_awarded": 50
+      },
+      {
+        "incident_id": "INC-20261202230133",
+        "timestamp": "2026-12-02 11:01 PM",
+        "issue": "Test exhaust rumble anomaly",
+        "root_cause": "Diagnosed and neutralized autonomously",
+        "applied_solution": "Recalibrated test dual-channel manifold",
+        "new_skill_unlocked": "Autonomous Test Skill: Advanced Twin-Cylinder Exhaust Tuning",
+        "xp_awarded": 50
+      },
+      {
+        "incident_id": "INC-BAY_-20261202-230133",
+        "timestamp": "2026-12-02 11:01 PM",
+        "issue": "Abnormal valve tappet tick noise at 2800 RPM on Classic 350",
+        "root_cause": "Exhaust rocker arm clearance expanded beyond 0.18 mm tolerance due to thermal expansion.",
+        "applied_solution": "Micrometer calibration applied; hydraulic lifter bled; tappet gap set to intake 0.08 mm, exhaust 0.18 mm. Sound normalized <82 dB.",
+        "new_skill_unlocked": "Precision Hydraulic Rocker Arm Calibration",
+        "xp_awarded": 50
+      },
       {
         "incident_id": "INC-BAY_-20261202-230048",
         "timestamp": "2026-12-02 11:00 PM",
@@ -574,9 +610,9 @@
     "designated_head": "Jayeshbhai Patel (Senior Spares Controller)",
     "level": 5,
     "title": "Autonomous Master Authority",
-    "xp": 1690,
+    "xp": 1790,
     "xp_to_next_level": 1500,
-    "issues_resolved_autonomously": 42,
+    "issues_resolved_autonomously": 44,
     "autonomous_healing_rate": "98.9%",
     "learned_capabilities": [
       "Cross-Brand OEM Spark Plug Substitution Matrix",
@@ -586,6 +622,24 @@
       "Automated 3D Hologram & GS1 Quarantine Protocol"
     ],
     "incident_history": [
+      {
+        "incident_id": "INC-PART-20261202-230134",
+        "timestamp": "2026-12-02 11:01 PM",
+        "issue": "Counterfeit barcode scan detected on shipment batch #RE-990",
+        "root_cause": "Supplier batch #RE-889 failed 3D hologram reflection test and 13-digit GS1 barcode verification.",
+        "applied_solution": "Batch quarantined immediately; vendor RMA return issued; supplier flagged in procurement ledger.",
+        "new_skill_unlocked": "Automated 3D Hologram & GS1 Quarantine Protocol",
+        "xp_awarded": 50
+      },
+      {
+        "incident_id": "INC-PART-20261202-230133",
+        "timestamp": "2026-12-02 11:01 PM",
+        "issue": "Out of stock warning for NGK BPR6ES spark plug",
+        "root_cause": "Primary distributor shipment delayed; inventory buffer fell below critical 5-unit threshold.",
+        "applied_solution": "Triggered automated secondary OEM supplier PO; allocated cross-brand verified substitute for walk-in counter.",
+        "new_skill_unlocked": "Automated Dual-Vendor Rapid PO Failover",
+        "xp_awarded": 50
+      },
       {
         "incident_id": "INC-PART-20260917-230854",
         "timestamp": "2026-09-17 11:08 PM",
@@ -810,9 +864,9 @@
     "designated_head": "Priya Sharma (Customer Experience Lead)",
     "level": 5,
     "title": "Autonomous Master Authority",
-    "xp": 1760,
+    "xp": 1860,
     "xp_to_next_level": 1500,
-    "issues_resolved_autonomously": 54,
+    "issues_resolved_autonomously": 56,
     "autonomous_healing_rate": "99.8%",
     "learned_capabilities": [
       "Dead-Zone Highway Breakdown SMS/IVR Fallback",
@@ -821,6 +875,24 @@
       "Low-Bandwidth Highway SOS Telemetry Relay"
     ],
     "incident_history": [
+      {
+        "incident_id": "INC-CUST-20261202-230134",
+        "timestamp": "2026-12-02 11:01 PM",
+        "issue": "Highway breakdown SOS signal near Mehsana",
+        "root_cause": "Rider stranded in low network dead-zone with intermittent mobile connectivity.",
+        "applied_solution": "Engaged low-bandwidth emergency SMS telemetry relay; dispatched Chamunda mobile roadside patrol van with GPS coords.",
+        "new_skill_unlocked": "Low-Bandwidth Highway SOS Telemetry Relay",
+        "xp_awarded": 50
+      },
+      {
+        "incident_id": "INC-CUST-20261202-230133",
+        "timestamp": "2026-12-02 11:01 PM",
+        "issue": "Stranded rider breakdown SOS on highway near Mehsana",
+        "root_cause": "Rider stranded in low network dead-zone with intermittent mobile connectivity.",
+        "applied_solution": "Engaged low-bandwidth emergency SMS telemetry relay; dispatched Chamunda mobile roadside patrol van with GPS coords.",
+        "new_skill_unlocked": "Low-Bandwidth Highway SOS Telemetry Relay",
+        "xp_awarded": 50
+      },
       {
         "incident_id": "INC-CUST-20260917-230854",
         "timestamp": "2026-09-17 11:08 PM",
@@ -1045,9 +1117,9 @@
     "designated_head": "Kabir Mehta (Digital Growth & Media Lead)",
     "level": 5,
     "title": "Autonomous Master Authority",
-    "xp": 1120,
+    "xp": 1170,
     "xp_to_next_level": 1500,
-    "issues_resolved_autonomously": 28,
+    "issues_resolved_autonomously": 29,
     "autonomous_healing_rate": "98.5%",
     "learned_capabilities": [
       "Bilingual 5-Star Recovery Protocol for Negative Google Reviews",
@@ -1056,6 +1128,15 @@
       "Strategic Google Business Reputation Defense"
     ],
     "incident_history": [
+      {
+        "incident_id": "INC-SOCI-20261202-230133",
+        "timestamp": "2026-12-02 11:01 PM",
+        "issue": "Negative 1-star Google Business review on parts delivery",
+        "root_cause": "Customer left critical 1-star review regarding perceived pricing on custom chrome crash guard.",
+        "applied_solution": "Synthesized respectful bilingual owner response explaining 100% OEM tensile strength warranty & transparent bill; invited customer for free safety check.",
+        "new_skill_unlocked": "Strategic Google Business Reputation Defense",
+        "xp_awarded": 50
+      },
       {
         "incident_id": "INC-SOCI-20260917-230853",
         "timestamp": "2026-09-17 11:08 PM",
@@ -1181,9 +1262,9 @@
     "designated_head": "Hasmukhbhai Joshi (Financial Auditor)",
     "level": 5,
     "title": "Autonomous Master Authority",
-    "xp": 1160,
+    "xp": 1210,
     "xp_to_next_level": 1500,
-    "issues_resolved_autonomously": 34,
+    "issues_resolved_autonomously": 35,
     "autonomous_healing_rate": "100.0%",
     "learned_capabilities": [
       "NPCI Bank Gateway RRN Query for Failed Counter UPI QR",
@@ -1192,6 +1273,15 @@
       "Direct NPCI RRN Gateway Verification"
     ],
     "incident_history": [
+      {
+        "incident_id": "INC-ACCO-20261202-230133",
+        "timestamp": "2026-12-02 11:01 PM",
+        "issue": "Counter POS dynamic UPI QR transaction timeout",
+        "root_cause": "Bank switch latency caused 60-second delay in NPCI payment settlement callback.",
+        "applied_solution": "Queried banking switch API with 12-digit RRN; payment verified and marked cleared in POS; invoice receipt issued.",
+        "new_skill_unlocked": "Direct NPCI RRN Gateway Verification",
+        "xp_awarded": 50
+      },
       {
         "incident_id": "INC-ACCO-20260917-230853",
         "timestamp": "2026-09-17 11:08 PM",

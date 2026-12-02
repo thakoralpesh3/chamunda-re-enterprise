@@ -1,5 +1,1298 @@
 [
   {
+    "cert_id": "CERT-RE-20261202-2675",
+    "timestamp": "2026-12-02T23:01:15.542757",
+    "customer_name": "Narendra Soni",
+    "phone": "+91 98250 77889",
+    "bike_model": "Interceptor 650",
+    "registration_no": "GJ-01-NS-6500",
+    "manufacturing_year": 2023,
+    "odometer_km": 8000,
+    "total_score": 95.0,
+    "certification_tier": "PLATINUM CERTIFIED",
+    "certification_tier_gu": "પ્લેટિનમ સર્ટિફાઇડ (શોરૂમ કન્ડિશન)",
+    "badge_color": "#D4AF37",
+    "warranty_qualified": true,
+    "warranty_shield": "🛡️ 3-Month / 3,000 KM Engine & Gearbox Comprehensive Warranty Included",
+    "fair_market_valuation": {
+      "bike_model": "Interceptor 650",
+      "manufacturing_year": 2023,
+      "age_years": 3,
+      "odometer_km": 8000,
+      "condition_score": 95.0,
+      "original_ex_showroom_est": 330000,
+      "fair_market_value_inr": 299400,
+      "recommended_buyer_price_inr": 287400,
+      "recommended_seller_asking_inr": 314400,
+      "gujarat_market_demand": "STEADY (Touring Segment)"
+    },
+    "categories": [
+      {
+        "name": "Engine, Transmission & Clutch",
+        "name_gu": "એન્જિન, ટ્રાન્સમિશન અને ક્લચ મિકેનિક્સ",
+        "max_pts": 25,
+        "earned_pts": 24,
+        "checks": [
+          {
+            "item": "Cold Start Compression & Crank Dwell",
+            "status": "Optimal",
+            "pts": 5
+          },
+          {
+            "item": "Tappet / Rocker Valve Lash Clearance",
+            "status": "Optimal (0.08 / 0.18 mm)",
+            "pts": 5
+          },
+          {
+            "item": "Cam Timing Chain & Auto-Tensioner",
+            "status": "Clean (No Slack)",
+            "pts": 5
+          },
+          {
+            "item": "Clutch Friction Plate Grip & Release",
+            "status": "Optimal",
+            "pts": 4
+          },
+          {
+            "item": "Gearbox Shift Drum & Neutral Finder",
+            "status": "Smooth",
+            "pts": 3
+          },
+          {
+            "item": "Exhaust Smoke (Oil Burning / Rich Mixture)",
+            "status": "Zero Blue/Black Smoke",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Chassis, Frame & Suspension",
+        "name_gu": "ચેસિસ, ફ્રેમ એલાઇનમેન્ટ અને સસ્પેન્શન",
+        "max_pts": 20,
+        "earned_pts": 19,
+        "checks": [
+          {
+            "item": "Main Frame Geometric Alignment & Headstock",
+            "status": "100% True (No Accident Distortion)",
+            "pts": 5
+          },
+          {
+            "item": "Front Fork Stanchions, Bushes & Oil Seals",
+            "status": "Zero Leakage / Smooth Travel",
+            "pts": 4
+          },
+          {
+            "item": "Rear Dual Gas Shock Damping & Preload",
+            "status": "Firm Rebound",
+            "pts": 4
+          },
+          {
+            "item": "Swingarm Needle Bearing & Pivot Bush Play",
+            "status": "Zero Lateral Play",
+            "pts": 4
+          },
+          {
+            "item": "Handlebar & Triple Tree Clamps Straightness",
+            "status": "Factory True",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Acoustic Harmonics & Exhaust Thump",
+        "name_gu": "એકોસ્ટિક સાઉન્ડ હાર્મોનિક્સ અને થમ્પ ગુણવત્તા",
+        "max_pts": 15,
+        "earned_pts": 15,
+        "checks": [
+          {
+            "item": "Sub-Bass Resonance (30 - 90 Hz Cadence)",
+            "status": "Rich (52.0 Hz)",
+            "pts": 5
+          },
+          {
+            "item": "High-Frequency Mechanical Clatter Filter",
+            "status": "Within Factory Limit",
+            "pts": 5
+          },
+          {
+            "item": "RTO Decibel Compliance Check",
+            "status": "79.4 dB (Legal <85 dB)",
+            "pts": 5
+          }
+        ]
+      },
+      {
+        "name": "Brakes, ABS Modulator & Wheels",
+        "name_gu": "બ્રેકિંગ સિસ્ટમ, ડ્યુઅલ ABS અને વ્હીલ્સ",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Front & Rear Disc Rotor Thickness & Runout",
+            "status": "Above Min 4.5mm Spec",
+            "pts": 4
+          },
+          {
+            "item": "Brake Caliper Pistons & Fluid Purity (DOT 4)",
+            "status": "Optimal Pressure",
+            "pts": 4
+          },
+          {
+            "item": "Dual-Channel ABS Sensor Pulse Test",
+            "status": "Pass (Zero Fault Codes)",
+            "pts": 4
+          },
+          {
+            "item": "Spoke Tension / Alloy Wheel Radial Trueness",
+            "status": "True (<1.0mm runout)",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Electricals, Battery & Sensors",
+        "name_gu": "ઇલેક્ટ્રિકલ સિસ્ટમ, બેટરી લોડ અને સેન્સર્સ",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Battery Cold Cranking Voltage (100A Load Test)",
+            "status": "Strong (>10.2V Under Load)",
+            "pts": 4
+          },
+          {
+            "item": "Magneto / Alternator Stator Charging Output",
+            "status": "14.2V @ 3,000 RPM",
+            "pts": 4
+          },
+          {
+            "item": "Spark Plug Gap & HT Ignition Dwell Time",
+            "status": "Optimal 0.75 mm",
+            "pts": 4
+          },
+          {
+            "item": "ECU Error Log Scan (OBD Diagnostic Scan)",
+            "status": "Zero Active DTCs",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Aesthetics, Paint & Odometer Audit",
+        "name_gu": "કલર/પેઇન્ટ ફિનિશ અને ઓડોમીટર જેન્યુઇનિટી",
+        "max_pts": 10,
+        "earned_pts": 9,
+        "checks": [
+          {
+            "item": "Original Fuel Tank & Mudguard Clearcoat",
+            "status": "Original Royal Enfield Paint",
+            "pts": 3
+          },
+          {
+            "item": "Chrome Pitting & Aluminum Oxidation Check",
+            "status": "Minimal / Showroom Gloss",
+            "pts": 3
+          },
+          {
+            "item": "Odometer Tampering & Hardware Wear Analysis",
+            "status": "Very Low (Wear Consistent with Odometer)",
+            "pts": 4
+          }
+        ]
+      }
+    ],
+    "recommended_spares": [],
+    "cert_html_file": "/home/alpesh/chamunda_re_enterprise/data/inspections/CERT-RE-20261202-2675.html",
+    "qr_verification_url": "http://127.0.0.1:8080/certification/CERT-RE-20261202-2675",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAAC5CAIAAAD7zwkLAAAEc0lEQVR4nO3dMW4kNxAFUK/heC/h1Pc/yaa+xF5Azhx0wPkFVpEt4L1U6ume0QdRQxXJH19fX39A4M/bD8C3ISukZIWUrJCSFVKyQkpWSMkKKVkh9df6xz//+fvMc/z+9e+ZGz3eUem+62vXn9X6Rjuv3Gj9kMYVUrJCSlZIyQqpD7XtQ2MFuq7XStVcqWxc26lPd6rXkmN/hQfjCilZISUrpGSFVK22fWisQHeu3XmM0oRpqT4tvfLOh3Psr2BcISUrpGSFlKyQ2qptj9mZTt3R2LEwd+0xxhVSskJKVkjJCqmX1ralKdG5wrBUU5dmZm911O4wrpCSFVKyQkpWSG3VtremF0uFYWONWXq/xz6cYzcyrpCSFVKyQkpWSNVq22PTizvNqo2Nrrfuu3Zrkte4QkpWSMkKKVkh9eOdZzeU5k93fvklna3vfKoH4wopWSElK6RkhdSH2vZYK+tO/+mtXRTWN9pZS7Y2937XjCukZIWUrJCSFVIfehLmThxo7F1tnORtvPZh59pbxeyDcYWUrJCSFVKyQqo2b1vykmO7Gidbb81i71zb+A3DuEJKVkjJCilZIdU5b9v4UnM7EjRuqrBzo7mOhbmVZsYVUrJCSlZIyQqp2lqyubrpJf22JXNL2uZWx+18hzCukJIVUrJCSlZIdZ7d0Liv1bHttY69VKPGT6P0y8YVUrJCSlZIyQqpzrMb5uYiS4+x88rHpmJLz7w2t0rtwbhCSlZIyQopWSG11ZPQuH1Bya1/6O9onMad2zXCvC09ZIWUrJCSFVK1edvG3Qwa97ctmfuXfeM6tLW5Lw1rxhVSskJKVkjJCqnOc8mO1VyN08eNjj2GeVveTlZIyQopWSE1uJZsPVG7vvbh2BKvnUbXxvaGY7PYJcYVUrJCSlZIyQqpwT3Abi2IOraxbGOHRuOqvDXnknGCrJCSFVKyQqp2Ltl3/O//se3E1o+xdqxhw/62nCArpGSFlKyQqvUkvKRp9NjmBqX7zn0PmOt2KDGukJIVUrJCSlZIbe2TsFPNHTtkd+3YRrpzeyw4l4zXkRVSskJKVkgN9iQcm9Y8Nm+71rjr7vqVG68tvZRxhZSskJIVUrJCqlbbPhxbLba+71yf760J4kaNJbZxhZSskJIVUrJC6kNPQmNxt1MINzYDNNaYczuTNX5Wje/XuEJKVkjJCilZIfWhtr219cFO6bdT3B3rbL21luxBvy0jZIWUrJCSFVKdZ+6W3Noqd26TgZ29HW4do+tcMkbICilZISUrpLbOJTu24mtuz9bGFW5zT1UyN8lrXCElK6RkhZSskOo8c3fOXA9pqSA9dsJC40s1fi0wrpCSFVKyQkpWSH2P2rZUoM1NXJbmbedqzFLzQ+mna8YVUrJCSlZIyQqprdr21sayO72rL9mLq/TTY+cErxlXSMkKKVkhJSukrp25W7pR4/EED41TwHOtu6Vr5wph4wopWSElK6RkhdSHsxvgf8YVUrJCSlZIyQopWSElK6RkhZSskJIVUv8BvOj8eexChGoAAAAASUVORK5CYII=",
+    "whatsapp_message_gu": "🏍️ *ચામુંડા સર્ટીફાઇડ પ્રી-ઓન્ડ રોયલ એનફિલ્ડ રિપોર્ટ* 📜\n\nનમસ્તે શ્રી Narendra Soni જી!\nઆપની રોયલ એનફિલ્ડ *Interceptor 650* (`GJ-01-NS-6500`) નું ૧૦૦-પોઇન્ટ ડિજિટલ ઇન્સ્પેક્શન પૂર્ણ થયું છે.\n\n🎖️ *ઓવરઓલ સ્કોર:* *95.0 / 100*\n🏅 *પ્રમાણીકરણ ગ્રેડ:* *પ્લેટિનમ સર્ટિફાઇડ (શોરૂમ કન્ડિશન)*\n💰 *વાજબી બજાર કિંમત (Fair Valuation):* *₹299,400*\n🛡️ *વોરંટી શીલ્ડ:* 🛡️ 3-Month / 3,000 KM Engine & Gearbox Comprehensive Warranty Included\n\n📱 *ડિજિટલ સર્ટિફિકેટ ઓનલાઇન ચકાસો:* http://127.0.0.1:8080/certification/CERT-RE-20261202-2675\n\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "🏍️ *Chamunda Certified Pre-Owned Royal Enfield Report* 📜\n\nNamaste Narendra Soni ji!\n100-Point Digital Quality Inspection completed for your *Interceptor 650* (`GJ-01-NS-6500`).\n\n🎖️ *Inspection Score:* *95.0 / 100*\n🏅 *Certification Tier:* *PLATINUM CERTIFIED*\n💰 *Fair Market Valuation:* *₹299,400*\n🛡️ *Warranty Status:* 🛡️ 3-Month / 3,000 KM Engine & Gearbox Comprehensive Warranty Included\n\n📱 *Verify Certificate Online:* http://127.0.0.1:8080/certification/CERT-RE-20261202-2675\n\nChamunda Automobile Parts & Service - Royal Enfield Specialists"
+  },
+  {
+    "cert_id": "CERT-RE-20261202-2675",
+    "timestamp": "2026-12-02T23:01:15.293232",
+    "customer_name": "Ramesh Patel (Client)",
+    "phone": "+91 98250 12345",
+    "bike_model": "Classic 350",
+    "registration_no": "GJ-01-RE-2022",
+    "manufacturing_year": 2022,
+    "odometer_km": 18500,
+    "total_score": 93.0,
+    "certification_tier": "PLATINUM CERTIFIED",
+    "certification_tier_gu": "પ્લેટિનમ સર્ટિફાઇડ (શોરૂમ કન્ડિશન)",
+    "badge_color": "#D4AF37",
+    "warranty_qualified": true,
+    "warranty_shield": "🛡️ 3-Month / 3,000 KM Engine & Gearbox Comprehensive Warranty Included",
+    "fair_market_valuation": {
+      "bike_model": "Classic 350",
+      "manufacturing_year": 2022,
+      "age_years": 4,
+      "odometer_km": 18500,
+      "condition_score": 93.0,
+      "original_ex_showroom_est": 220000,
+      "fair_market_value_inr": 186400,
+      "recommended_buyer_price_inr": 178900,
+      "recommended_seller_asking_inr": 195700,
+      "gujarat_market_demand": "HIGH (Strong Resale Value)"
+    },
+    "categories": [
+      {
+        "name": "Engine, Transmission & Clutch",
+        "name_gu": "એન્જિન, ટ્રાન્સમિશન અને ક્લચ મિકેનિક્સ",
+        "max_pts": 25,
+        "earned_pts": 23,
+        "checks": [
+          {
+            "item": "Cold Start Compression & Crank Dwell",
+            "status": "Optimal",
+            "pts": 5
+          },
+          {
+            "item": "Tappet / Rocker Valve Lash Clearance",
+            "status": "Optimal (0.08 / 0.18 mm)",
+            "pts": 5
+          },
+          {
+            "item": "Cam Timing Chain & Auto-Tensioner",
+            "status": "Clean (No Slack)",
+            "pts": 5
+          },
+          {
+            "item": "Clutch Friction Plate Grip & Release",
+            "status": "Optimal",
+            "pts": 4
+          },
+          {
+            "item": "Gearbox Shift Drum & Neutral Finder",
+            "status": "Smooth",
+            "pts": 3
+          },
+          {
+            "item": "Exhaust Smoke (Oil Burning / Rich Mixture)",
+            "status": "Zero Blue/Black Smoke",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Chassis, Frame & Suspension",
+        "name_gu": "ચેસિસ, ફ્રેમ એલાઇનમેન્ટ અને સસ્પેન્શન",
+        "max_pts": 20,
+        "earned_pts": 19,
+        "checks": [
+          {
+            "item": "Main Frame Geometric Alignment & Headstock",
+            "status": "100% True (No Accident Distortion)",
+            "pts": 5
+          },
+          {
+            "item": "Front Fork Stanchions, Bushes & Oil Seals",
+            "status": "Zero Leakage / Smooth Travel",
+            "pts": 4
+          },
+          {
+            "item": "Rear Dual Gas Shock Damping & Preload",
+            "status": "Firm Rebound",
+            "pts": 4
+          },
+          {
+            "item": "Swingarm Needle Bearing & Pivot Bush Play",
+            "status": "Zero Lateral Play",
+            "pts": 4
+          },
+          {
+            "item": "Handlebar & Triple Tree Clamps Straightness",
+            "status": "Factory True",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Acoustic Harmonics & Exhaust Thump",
+        "name_gu": "એકોસ્ટિક સાઉન્ડ હાર્મોનિક્સ અને થમ્પ ગુણવત્તા",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Sub-Bass Resonance (30 - 90 Hz Cadence)",
+            "status": "Rich (52.0 Hz)",
+            "pts": 5
+          },
+          {
+            "item": "High-Frequency Mechanical Clatter Filter",
+            "status": "Within Factory Limit",
+            "pts": 5
+          },
+          {
+            "item": "RTO Decibel Compliance Check",
+            "status": "79.5 dB (Legal <85 dB)",
+            "pts": 5
+          }
+        ]
+      },
+      {
+        "name": "Brakes, ABS Modulator & Wheels",
+        "name_gu": "બ્રેકિંગ સિસ્ટમ, ડ્યુઅલ ABS અને વ્હીલ્સ",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Front & Rear Disc Rotor Thickness & Runout",
+            "status": "Above Min 4.5mm Spec",
+            "pts": 4
+          },
+          {
+            "item": "Brake Caliper Pistons & Fluid Purity (DOT 4)",
+            "status": "Optimal Pressure",
+            "pts": 4
+          },
+          {
+            "item": "Dual-Channel ABS Sensor Pulse Test",
+            "status": "Pass (Zero Fault Codes)",
+            "pts": 4
+          },
+          {
+            "item": "Spoke Tension / Alloy Wheel Radial Trueness",
+            "status": "True (<1.0mm runout)",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Electricals, Battery & Sensors",
+        "name_gu": "ઇલેક્ટ્રિકલ સિસ્ટમ, બેટરી લોડ અને સેન્સર્સ",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Battery Cold Cranking Voltage (100A Load Test)",
+            "status": "Strong (>10.2V Under Load)",
+            "pts": 4
+          },
+          {
+            "item": "Magneto / Alternator Stator Charging Output",
+            "status": "14.2V @ 3,000 RPM",
+            "pts": 4
+          },
+          {
+            "item": "Spark Plug Gap & HT Ignition Dwell Time",
+            "status": "Optimal 0.75 mm",
+            "pts": 4
+          },
+          {
+            "item": "ECU Error Log Scan (OBD Diagnostic Scan)",
+            "status": "Zero Active DTCs",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Aesthetics, Paint & Odometer Audit",
+        "name_gu": "કલર/પેઇન્ટ ફિનિશ અને ઓડોમીટર જેન્યુઇનિટી",
+        "max_pts": 10,
+        "earned_pts": 9,
+        "checks": [
+          {
+            "item": "Original Fuel Tank & Mudguard Clearcoat",
+            "status": "Original Royal Enfield Paint",
+            "pts": 3
+          },
+          {
+            "item": "Chrome Pitting & Aluminum Oxidation Check",
+            "status": "Minimal / Showroom Gloss",
+            "pts": 3
+          },
+          {
+            "item": "Odometer Tampering & Hardware Wear Analysis",
+            "status": "Very Low (Wear Consistent with Odometer)",
+            "pts": 4
+          }
+        ]
+      }
+    ],
+    "recommended_spares": [],
+    "cert_html_file": "/home/alpesh/chamunda_re_enterprise/data/inspections/CERT-RE-20261202-2675.html",
+    "qr_verification_url": "http://127.0.0.1:8080/certification/CERT-RE-20261202-2675",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAAC5CAIAAAD7zwkLAAAEc0lEQVR4nO3dMW4kNxAFUK/heC/h1Pc/yaa+xF5Azhx0wPkFVpEt4L1U6ume0QdRQxXJH19fX39A4M/bD8C3ISukZIWUrJCSFVKyQkpWSMkKKVkh9df6xz//+fvMc/z+9e+ZGz3eUem+62vXn9X6Rjuv3Gj9kMYVUrJCSlZIyQqpD7XtQ2MFuq7XStVcqWxc26lPd6rXkmN/hQfjCilZISUrpGSFVK22fWisQHeu3XmM0oRpqT4tvfLOh3Psr2BcISUrpGSFlKyQ2qptj9mZTt3R2LEwd+0xxhVSskJKVkjJCqmX1ralKdG5wrBUU5dmZm911O4wrpCSFVKyQkpWSG3VtremF0uFYWONWXq/xz6cYzcyrpCSFVKyQkpWSNVq22PTizvNqo2Nrrfuu3Zrkte4QkpWSMkKKVkh9eOdZzeU5k93fvklna3vfKoH4wopWSElK6RkhdSH2vZYK+tO/+mtXRTWN9pZS7Y2937XjCukZIWUrJCSFVIfehLmThxo7F1tnORtvPZh59pbxeyDcYWUrJCSFVKyQqo2b1vykmO7Gidbb81i71zb+A3DuEJKVkjJCilZIdU5b9v4UnM7EjRuqrBzo7mOhbmVZsYVUrJCSlZIyQqp2lqyubrpJf22JXNL2uZWx+18hzCukJIVUrJCSlZIdZ7d0Liv1bHttY69VKPGT6P0y8YVUrJCSlZIyQqpzrMb5uYiS4+x88rHpmJLz7w2t0rtwbhCSlZIyQopWSG11ZPQuH1Bya1/6O9onMad2zXCvC09ZIWUrJCSFVK1edvG3Qwa97ctmfuXfeM6tLW5Lw1rxhVSskJKVkjJCqnOc8mO1VyN08eNjj2GeVveTlZIyQopWSE1uJZsPVG7vvbh2BKvnUbXxvaGY7PYJcYVUrJCSlZIyQqpwT3Abi2IOraxbGOHRuOqvDXnknGCrJCSFVKyQqp2Ltl3/O//se3E1o+xdqxhw/62nCArpGSFlKyQqvUkvKRp9NjmBqX7zn0PmOt2KDGukJIVUrJCSlZIbe2TsFPNHTtkd+3YRrpzeyw4l4zXkRVSskJKVkgN9iQcm9Y8Nm+71rjr7vqVG68tvZRxhZSskJIVUrJCqlbbPhxbLba+71yf760J4kaNJbZxhZSskJIVUrJC6kNPQmNxt1MINzYDNNaYczuTNX5Wje/XuEJKVkjJCilZIfWhtr219cFO6bdT3B3rbL21luxBvy0jZIWUrJCSFVKdZ+6W3Noqd26TgZ29HW4do+tcMkbICilZISUrpLbOJTu24mtuz9bGFW5zT1UyN8lrXCElK6RkhZSskOo8c3fOXA9pqSA9dsJC40s1fi0wrpCSFVKyQkpWSH2P2rZUoM1NXJbmbedqzFLzQ+mna8YVUrJCSlZIyQqprdr21sayO72rL9mLq/TTY+cErxlXSMkKKVkhJSukrp25W7pR4/EED41TwHOtu6Vr5wph4wopWSElK6RkhdSHsxvgf8YVUrJCSlZIyQopWSElK6RkhZSskJIVUv8BvOj8eexChGoAAAAASUVORK5CYII=",
+    "whatsapp_message_gu": "🏍️ *ચામુંડા સર્ટીફાઇડ પ્રી-ઓન્ડ રોયલ એનફિલ્ડ રિપોર્ટ* 📜\n\nનમસ્તે શ્રી Ramesh Patel (Client) જી!\nઆપની રોયલ એનફિલ્ડ *Classic 350* (`GJ-01-RE-2022`) નું ૧૦૦-પોઇન્ટ ડિજિટલ ઇન્સ્પેક્શન પૂર્ણ થયું છે.\n\n🎖️ *ઓવરઓલ સ્કોર:* *93.0 / 100*\n🏅 *પ્રમાણીકરણ ગ્રેડ:* *પ્લેટિનમ સર્ટિફાઇડ (શોરૂમ કન્ડિશન)*\n💰 *વાજબી બજાર કિંમત (Fair Valuation):* *₹186,400*\n🛡️ *વોરંટી શીલ્ડ:* 🛡️ 3-Month / 3,000 KM Engine & Gearbox Comprehensive Warranty Included\n\n📱 *ડિજિટલ સર્ટિફિકેટ ઓનલાઇન ચકાસો:* http://127.0.0.1:8080/certification/CERT-RE-20261202-2675\n\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "🏍️ *Chamunda Certified Pre-Owned Royal Enfield Report* 📜\n\nNamaste Ramesh Patel (Client) ji!\n100-Point Digital Quality Inspection completed for your *Classic 350* (`GJ-01-RE-2022`).\n\n🎖️ *Inspection Score:* *93.0 / 100*\n🏅 *Certification Tier:* *PLATINUM CERTIFIED*\n💰 *Fair Market Valuation:* *₹186,400*\n🛡️ *Warranty Status:* 🛡️ 3-Month / 3,000 KM Engine & Gearbox Comprehensive Warranty Included\n\n📱 *Verify Certificate Online:* http://127.0.0.1:8080/certification/CERT-RE-20261202-2675\n\nChamunda Automobile Parts & Service - Royal Enfield Specialists"
+  },
+  {
+    "cert_id": "CERT-RE-20261202-2674",
+    "timestamp": "2026-12-02T23:01:14.934637",
+    "customer_name": "Harshad Mehta",
+    "phone": "+91 98250 55667",
+    "bike_model": "Meteor 350",
+    "registration_no": "GJ-01-HM-3500",
+    "manufacturing_year": 2021,
+    "odometer_km": 25000,
+    "total_score": 90.0,
+    "certification_tier": "PLATINUM CERTIFIED",
+    "certification_tier_gu": "પ્લેટિનમ સર્ટિફાઇડ (શોરૂમ કન્ડિશન)",
+    "badge_color": "#D4AF37",
+    "warranty_qualified": true,
+    "warranty_shield": "🛡️ 3-Month / 3,000 KM Engine & Gearbox Comprehensive Warranty Included",
+    "fair_market_valuation": {
+      "bike_model": "Meteor 350",
+      "manufacturing_year": 2021,
+      "age_years": 5,
+      "odometer_km": 25000,
+      "condition_score": 90.0,
+      "original_ex_showroom_est": 235000,
+      "fair_market_value_inr": 183400,
+      "recommended_buyer_price_inr": 176100,
+      "recommended_seller_asking_inr": 192600,
+      "gujarat_market_demand": "STEADY (Touring Segment)"
+    },
+    "categories": [
+      {
+        "name": "Engine, Transmission & Clutch",
+        "name_gu": "એન્જિન, ટ્રાન્સમિશન અને ક્લચ મિકેનિક્સ",
+        "max_pts": 25,
+        "earned_pts": 23,
+        "checks": [
+          {
+            "item": "Cold Start Compression & Crank Dwell",
+            "status": "Optimal",
+            "pts": 5
+          },
+          {
+            "item": "Tappet / Rocker Valve Lash Clearance",
+            "status": "Optimal (0.08 / 0.18 mm)",
+            "pts": 5
+          },
+          {
+            "item": "Cam Timing Chain & Auto-Tensioner",
+            "status": "Clean (No Slack)",
+            "pts": 5
+          },
+          {
+            "item": "Clutch Friction Plate Grip & Release",
+            "status": "Optimal",
+            "pts": 4
+          },
+          {
+            "item": "Gearbox Shift Drum & Neutral Finder",
+            "status": "Smooth",
+            "pts": 3
+          },
+          {
+            "item": "Exhaust Smoke (Oil Burning / Rich Mixture)",
+            "status": "Zero Blue/Black Smoke",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Chassis, Frame & Suspension",
+        "name_gu": "ચેસિસ, ફ્રેમ એલાઇનમેન્ટ અને સસ્પેન્શન",
+        "max_pts": 20,
+        "earned_pts": 18,
+        "checks": [
+          {
+            "item": "Main Frame Geometric Alignment & Headstock",
+            "status": "100% True (No Accident Distortion)",
+            "pts": 5
+          },
+          {
+            "item": "Front Fork Stanchions, Bushes & Oil Seals",
+            "status": "Zero Leakage / Smooth Travel",
+            "pts": 4
+          },
+          {
+            "item": "Rear Dual Gas Shock Damping & Preload",
+            "status": "Firm Rebound",
+            "pts": 4
+          },
+          {
+            "item": "Swingarm Needle Bearing & Pivot Bush Play",
+            "status": "Zero Lateral Play",
+            "pts": 4
+          },
+          {
+            "item": "Handlebar & Triple Tree Clamps Straightness",
+            "status": "Factory True",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Acoustic Harmonics & Exhaust Thump",
+        "name_gu": "એકોસ્ટિક સાઉન્ડ હાર્મોનિક્સ અને થમ્પ ગુણવત્તા",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Sub-Bass Resonance (30 - 90 Hz Cadence)",
+            "status": "Rich (52.0 Hz)",
+            "pts": 5
+          },
+          {
+            "item": "High-Frequency Mechanical Clatter Filter",
+            "status": "Within Factory Limit",
+            "pts": 5
+          },
+          {
+            "item": "RTO Decibel Compliance Check",
+            "status": "79.4 dB (Legal <85 dB)",
+            "pts": 5
+          }
+        ]
+      },
+      {
+        "name": "Brakes, ABS Modulator & Wheels",
+        "name_gu": "બ્રેકિંગ સિસ્ટમ, ડ્યુઅલ ABS અને વ્હીલ્સ",
+        "max_pts": 15,
+        "earned_pts": 14,
+        "checks": [
+          {
+            "item": "Front & Rear Disc Rotor Thickness & Runout",
+            "status": "Above Min 4.5mm Spec",
+            "pts": 4
+          },
+          {
+            "item": "Brake Caliper Pistons & Fluid Purity (DOT 4)",
+            "status": "Optimal Pressure",
+            "pts": 4
+          },
+          {
+            "item": "Dual-Channel ABS Sensor Pulse Test",
+            "status": "Pass (Zero Fault Codes)",
+            "pts": 4
+          },
+          {
+            "item": "Spoke Tension / Alloy Wheel Radial Trueness",
+            "status": "True (<1.0mm runout)",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Electricals, Battery & Sensors",
+        "name_gu": "ઇલેક્ટ્રિકલ સિસ્ટમ, બેટરી લોડ અને સેન્સર્સ",
+        "max_pts": 15,
+        "earned_pts": 13,
+        "checks": [
+          {
+            "item": "Battery Cold Cranking Voltage (100A Load Test)",
+            "status": "Strong (>10.2V Under Load)",
+            "pts": 4
+          },
+          {
+            "item": "Magneto / Alternator Stator Charging Output",
+            "status": "14.2V @ 3,000 RPM",
+            "pts": 4
+          },
+          {
+            "item": "Spark Plug Gap & HT Ignition Dwell Time",
+            "status": "Optimal 0.75 mm",
+            "pts": 4
+          },
+          {
+            "item": "ECU Error Log Scan (OBD Diagnostic Scan)",
+            "status": "Zero Active DTCs",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Aesthetics, Paint & Odometer Audit",
+        "name_gu": "કલર/પેઇન્ટ ફિનિશ અને ઓડોમીટર જેન્યુઇનિટી",
+        "max_pts": 10,
+        "earned_pts": 8,
+        "checks": [
+          {
+            "item": "Original Fuel Tank & Mudguard Clearcoat",
+            "status": "Original Royal Enfield Paint",
+            "pts": 3
+          },
+          {
+            "item": "Chrome Pitting & Aluminum Oxidation Check",
+            "status": "Minimal / Showroom Gloss",
+            "pts": 3
+          },
+          {
+            "item": "Odometer Tampering & Hardware Wear Analysis",
+            "status": "Very Low (Wear Consistent with Odometer)",
+            "pts": 4
+          }
+        ]
+      }
+    ],
+    "recommended_spares": [
+      {
+        "part_id": "RE-OEM-KAB00612-A",
+        "name": "Brake Pad Assembly",
+        "part_number": "KAB00612/A",
+        "mrp": 3003
+      },
+      {
+        "part_id": "RE-OEM-KAB00635-A",
+        "name": "Brake Pad Assembly",
+        "part_number": "KAB00635/A",
+        "mrp": 3097
+      }
+    ],
+    "cert_html_file": "/home/alpesh/chamunda_re_enterprise/data/inspections/CERT-RE-20261202-2674.html",
+    "qr_verification_url": "http://127.0.0.1:8080/certification/CERT-RE-20261202-2674",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAAC5CAIAAAD7zwkLAAAEYklEQVR4nO3dMXIkNwwFUK/L8V7Cqe9/kk19ib2AnDOgPgoEu8f1Xjqa7pb0iwVBHPDH19fXHxD48+kH4GPICilZISUrpGSFlKyQkhVSskJKVkj9tX/55z9/33mO37/+zb94/1TLpZYv3t+o8/3u7/vUpTr3XVhXSMkKKVkhJSukvqltF6UKdK9Ur5WK2YP37dyodKnSUz31W7CukJIVUrJCSlZI1WrbxVxF1unMlh5j39VdXi21gDv3LblWF1tXSMkKKVkhJSukWrXtUzqFYamYvdYhnbvvQdYVUrJCSlZIyQqpz6htS+3U/Xs7fdv9lffm9vleY10hJSukZIWUrJBq1bbX2otzjdr9Fy/e2U699lTWFVKyQkpWSMkKqVpt+1R7sdNs/YhXS576LVhXSMkKKVkhJSukvqlt//edylLJOdcv3nvJb8G6QkpWSMkKKVkhVZtvOzd3tbQr9uB7967txi09Roc5CdwgK6RkhZSskPpx8Mzdd/5Tfm6Kwv5GT/1ZMHewhXWFlKyQkhVSskLqm9r2qQLt4GN0rtz54pJrU80WpRtZV0jJCilZISUrpE5+lmyugXiwBdxpLh/sNT816qHDukJKVkjJCilZIXXvzN1Oz/dga7JTJs+VjZ3PsB38juxJ4AxZISUrpGSFVG2/7Uv++z93Iu/+Uou5n8Y7r2xdISUrpGSFlKyQeuxcsoN9271rjdqDpX1nx0KJ/baMkBVSskJKVkidPJesU751uo0Htwoc3BW76HST57ZzlFhXSMkKKVkhJSuk7u23XXTK1Wv7Xg/2i0uvdsx9Ss26QkpWSMkKKVkh1Tq7YXGtmpvrrnZenRuQtnftRAnrCilZISUrpGSFVOvshmvTbxdzI8FK9z3onR8eW1hXSMkKKVkhJSukTvZt9w7OHJir5vaXmjtabe6c4IW+LTfICilZISUrpGrnki2emhV77eCDdx4MXLrvwR63dYWUrJCSFVKyQuqxGWBPjea6NqJ3zsE/C3yWjBGyQkpWSMkKqXtzEjqTq/aPcW0G2NyxbHPj0xb6ttwgK6RkhZSskKrtSbhWVc39Y73zVKVLlcwVpAe3RlhXSMkKKVkhJSukWrXt3lxdXDJXRB/81NbB1vPcTgnrCilZISUrpGSFVGsG2JynOpVzzeWD9z34GPunWlhXSMkKKVkhJSukajPA5pR2th7cFXtts+pLzs1d2G/LCFkhJSukZIXUR565W7pyqag8WDV3Pg9WutQ11hVSskJKVkjJCqnWDLCnRrh2ytXSlUuXeuq0tP17D/7YrSukZIWUrJCSFVKPzbed06lPr/Vt5yrfzsfh7LflDFkhJSukZIXUR9a2c6NyO+99qlE7dxDywrpCSlZIyQopWSE1OANs752TEF4y+mDx1N6PhXWFlKyQkhVSskKq1re9NjahtDdg7qmuHU6xmDuNwrlk3CArpGSFlKyQeul8W17IukJKVkjJCilZISUrpGSFlKyQkhVSskLqP2VvBr2Y9t4bAAAAAElFTkSuQmCC",
+    "whatsapp_message_gu": "🏍️ *ચામુંડા સર્ટીફાઇડ પ્રી-ઓન્ડ રોયલ એનફિલ્ડ રિપોર્ટ* 📜\n\nનમસ્તે શ્રી Harshad Mehta જી!\nઆપની રોયલ એનફિલ્ડ *Meteor 350* (`GJ-01-HM-3500`) નું ૧૦૦-પોઇન્ટ ડિજિટલ ઇન્સ્પેક્શન પૂર્ણ થયું છે.\n\n🎖️ *ઓવરઓલ સ્કોર:* *90.0 / 100*\n🏅 *પ્રમાણીકરણ ગ્રેડ:* *પ્લેટિનમ સર્ટિફાઇડ (શોરૂમ કન્ડિશન)*\n💰 *વાજબી બજાર કિંમત (Fair Valuation):* *₹183,400*\n🛡️ *વોરંટી શીલ્ડ:* 🛡️ 3-Month / 3,000 KM Engine & Gearbox Comprehensive Warranty Included\n\n📱 *ડિજિટલ સર્ટિફિકેટ ઓનલાઇન ચકાસો:* http://127.0.0.1:8080/certification/CERT-RE-20261202-2674\n\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "🏍️ *Chamunda Certified Pre-Owned Royal Enfield Report* 📜\n\nNamaste Harshad Mehta ji!\n100-Point Digital Quality Inspection completed for your *Meteor 350* (`GJ-01-HM-3500`).\n\n🎖️ *Inspection Score:* *90.0 / 100*\n🏅 *Certification Tier:* *PLATINUM CERTIFIED*\n💰 *Fair Market Valuation:* *₹183,400*\n🛡️ *Warranty Status:* 🛡️ 3-Month / 3,000 KM Engine & Gearbox Comprehensive Warranty Included\n\n📱 *Verify Certificate Online:* http://127.0.0.1:8080/certification/CERT-RE-20261202-2674\n\nChamunda Automobile Parts & Service - Royal Enfield Specialists"
+  },
+  {
+    "cert_id": "CERT-RE-20261202-2674",
+    "timestamp": "2026-12-02T23:01:14.616931",
+    "customer_name": "Test Fail Case",
+    "phone": "+91 98000 00000",
+    "bike_model": "Bullet 350",
+    "registration_no": "GJ-01-XX-0000",
+    "manufacturing_year": 2016,
+    "odometer_km": 85000,
+    "total_score": 50.0,
+    "certification_tier": "REPAIR REQUIRED (NOT CERTIFIED)",
+    "certification_tier_gu": "રિપેરિંગ જરૂરી (પ્રમાણિત નથી)",
+    "badge_color": "#ef4444",
+    "warranty_qualified": false,
+    "warranty_shield": "Inspection Failed: Critical mechanical repairs required prior to certification",
+    "fair_market_valuation": {
+      "bike_model": "Bullet 350",
+      "manufacturing_year": 2016,
+      "age_years": 10,
+      "odometer_km": 85000,
+      "condition_score": 50.0,
+      "original_ex_showroom_est": 195000,
+      "fair_market_value_inr": 56600,
+      "recommended_buyer_price_inr": 54300,
+      "recommended_seller_asking_inr": 59400,
+      "gujarat_market_demand": "STEADY (Touring Segment)"
+    },
+    "categories": [
+      {
+        "name": "Engine, Transmission & Clutch",
+        "name_gu": "એન્જિન, ટ્રાન્સમિશન અને ક્લચ મિકેનિક્સ",
+        "max_pts": 25,
+        "earned_pts": 12,
+        "checks": [
+          {
+            "item": "Cold Start Compression & Crank Dwell",
+            "status": "Optimal",
+            "pts": 5
+          },
+          {
+            "item": "Tappet / Rocker Valve Lash Clearance",
+            "status": "Optimal (0.08 / 0.18 mm)",
+            "pts": 5
+          },
+          {
+            "item": "Cam Timing Chain & Auto-Tensioner",
+            "status": "Clean (No Slack)",
+            "pts": 5
+          },
+          {
+            "item": "Clutch Friction Plate Grip & Release",
+            "status": "Optimal",
+            "pts": 4
+          },
+          {
+            "item": "Gearbox Shift Drum & Neutral Finder",
+            "status": "Smooth",
+            "pts": 3
+          },
+          {
+            "item": "Exhaust Smoke (Oil Burning / Rich Mixture)",
+            "status": "Zero Blue/Black Smoke",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Chassis, Frame & Suspension",
+        "name_gu": "ચેસિસ, ફ્રેમ એલાઇનમેન્ટ અને સસ્પેન્શન",
+        "max_pts": 20,
+        "earned_pts": 10,
+        "checks": [
+          {
+            "item": "Main Frame Geometric Alignment & Headstock",
+            "status": "100% True (No Accident Distortion)",
+            "pts": 5
+          },
+          {
+            "item": "Front Fork Stanchions, Bushes & Oil Seals",
+            "status": "Zero Leakage / Smooth Travel",
+            "pts": 4
+          },
+          {
+            "item": "Rear Dual Gas Shock Damping & Preload",
+            "status": "Firm Rebound",
+            "pts": 4
+          },
+          {
+            "item": "Swingarm Needle Bearing & Pivot Bush Play",
+            "status": "Zero Lateral Play",
+            "pts": 4
+          },
+          {
+            "item": "Handlebar & Triple Tree Clamps Straightness",
+            "status": "Factory True",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Acoustic Harmonics & Exhaust Thump",
+        "name_gu": "એકોસ્ટિક સાઉન્ડ હાર્મોનિક્સ અને થમ્પ ગુણવત્તા",
+        "max_pts": 15,
+        "earned_pts": 8,
+        "checks": [
+          {
+            "item": "Sub-Bass Resonance (30 - 90 Hz Cadence)",
+            "status": "Rich (52.0 Hz)",
+            "pts": 5
+          },
+          {
+            "item": "High-Frequency Mechanical Clatter Filter",
+            "status": "Within Factory Limit",
+            "pts": 5
+          },
+          {
+            "item": "RTO Decibel Compliance Check",
+            "status": "79.6 dB (Legal <85 dB)",
+            "pts": 5
+          }
+        ]
+      },
+      {
+        "name": "Brakes, ABS Modulator & Wheels",
+        "name_gu": "બ્રેકિંગ સિસ્ટમ, ડ્યુઅલ ABS અને વ્હીલ્સ",
+        "max_pts": 15,
+        "earned_pts": 7,
+        "checks": [
+          {
+            "item": "Front & Rear Disc Rotor Thickness & Runout",
+            "status": "Above Min 4.5mm Spec",
+            "pts": 4
+          },
+          {
+            "item": "Brake Caliper Pistons & Fluid Purity (DOT 4)",
+            "status": "Optimal Pressure",
+            "pts": 4
+          },
+          {
+            "item": "Dual-Channel ABS Sensor Pulse Test",
+            "status": "Pass (Zero Fault Codes)",
+            "pts": 4
+          },
+          {
+            "item": "Spoke Tension / Alloy Wheel Radial Trueness",
+            "status": "True (<1.0mm runout)",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Electricals, Battery & Sensors",
+        "name_gu": "ઇલેક્ટ્રિકલ સિસ્ટમ, બેટરી લોડ અને સેન્સર્સ",
+        "max_pts": 15,
+        "earned_pts": 8,
+        "checks": [
+          {
+            "item": "Battery Cold Cranking Voltage (100A Load Test)",
+            "status": "Strong (>10.2V Under Load)",
+            "pts": 4
+          },
+          {
+            "item": "Magneto / Alternator Stator Charging Output",
+            "status": "14.2V @ 3,000 RPM",
+            "pts": 4
+          },
+          {
+            "item": "Spark Plug Gap & HT Ignition Dwell Time",
+            "status": "Optimal 0.75 mm",
+            "pts": 4
+          },
+          {
+            "item": "ECU Error Log Scan (OBD Diagnostic Scan)",
+            "status": "Zero Active DTCs",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Aesthetics, Paint & Odometer Audit",
+        "name_gu": "કલર/પેઇન્ટ ફિનિશ અને ઓડોમીટર જેન્યુઇનિટી",
+        "max_pts": 10,
+        "earned_pts": 5,
+        "checks": [
+          {
+            "item": "Original Fuel Tank & Mudguard Clearcoat",
+            "status": "Original Royal Enfield Paint",
+            "pts": 3
+          },
+          {
+            "item": "Chrome Pitting & Aluminum Oxidation Check",
+            "status": "Minimal / Showroom Gloss",
+            "pts": 3
+          },
+          {
+            "item": "Odometer Tampering & Hardware Wear Analysis",
+            "status": "Very Low (Wear Consistent with Odometer)",
+            "pts": 4
+          }
+        ]
+      }
+    ],
+    "recommended_spares": [
+      {
+        "part_id": "RE-OEM-KAB00612-A",
+        "name": "Brake Pad Assembly",
+        "part_number": "KAB00612/A",
+        "mrp": 3003
+      },
+      {
+        "part_id": "RE-OEM-KAB00635-A",
+        "name": "Brake Pad Assembly",
+        "part_number": "KAB00635/A",
+        "mrp": 3097
+      }
+    ],
+    "cert_html_file": "/home/alpesh/chamunda_re_enterprise/data/inspections/CERT-RE-20261202-2674.html",
+    "qr_verification_url": "http://127.0.0.1:8080/certification/CERT-RE-20261202-2674",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAAC5CAIAAAD7zwkLAAAEYklEQVR4nO3dMXIkNwwFUK/L8V7Cqe9/kk19ib2AnDOgPgoEu8f1Xjqa7pb0iwVBHPDH19fXHxD48+kH4GPICilZISUrpGSFlKyQkhVSskJKVkj9tX/55z9/33mO37/+zb94/1TLpZYv3t+o8/3u7/vUpTr3XVhXSMkKKVkhJSukvqltF6UKdK9Ur5WK2YP37dyodKnSUz31W7CukJIVUrJCSlZI1WrbxVxF1unMlh5j39VdXi21gDv3LblWF1tXSMkKKVkhJSukWrXtUzqFYamYvdYhnbvvQdYVUrJCSlZIyQqpz6htS+3U/Xs7fdv9lffm9vleY10hJSukZIWUrJBq1bbX2otzjdr9Fy/e2U699lTWFVKyQkpWSMkKqVpt+1R7sdNs/YhXS576LVhXSMkKKVkhJSukvqlt//edylLJOdcv3nvJb8G6QkpWSMkKKVkhVZtvOzd3tbQr9uB7967txi09Roc5CdwgK6RkhZSskPpx8Mzdd/5Tfm6Kwv5GT/1ZMHewhXWFlKyQkhVSskLqm9r2qQLt4GN0rtz54pJrU80WpRtZV0jJCilZISUrpE5+lmyugXiwBdxpLh/sNT816qHDukJKVkjJCilZIXXvzN1Oz/dga7JTJs+VjZ3PsB38juxJ4AxZISUrpGSFVG2/7Uv++z93Iu/+Uou5n8Y7r2xdISUrpGSFlKyQeuxcsoN9271rjdqDpX1nx0KJ/baMkBVSskJKVkidPJesU751uo0Htwoc3BW76HST57ZzlFhXSMkKKVkhJSuk7u23XXTK1Wv7Xg/2i0uvdsx9Ss26QkpWSMkKKVkh1Tq7YXGtmpvrrnZenRuQtnftRAnrCilZISUrpGSFVOvshmvTbxdzI8FK9z3onR8eW1hXSMkKKVkhJSukTvZt9w7OHJir5vaXmjtabe6c4IW+LTfICilZISUrpGrnki2emhV77eCDdx4MXLrvwR63dYWUrJCSFVKyQuqxGWBPjea6NqJ3zsE/C3yWjBGyQkpWSMkKqXtzEjqTq/aPcW0G2NyxbHPj0xb6ttwgK6RkhZSskKrtSbhWVc39Y73zVKVLlcwVpAe3RlhXSMkKKVkhJSukWrXt3lxdXDJXRB/81NbB1vPcTgnrCilZISUrpGSFVGsG2JynOpVzzeWD9z34GPunWlhXSMkKKVkhJSukajPA5pR2th7cFXtts+pLzs1d2G/LCFkhJSukZIXUR565W7pyqag8WDV3Pg9WutQ11hVSskJKVkjJCqnWDLCnRrh2ytXSlUuXeuq0tP17D/7YrSukZIWUrJCSFVKPzbed06lPr/Vt5yrfzsfh7LflDFkhJSukZIXUR9a2c6NyO+99qlE7dxDywrpCSlZIyQopWSE1OANs752TEF4y+mDx1N6PhXWFlKyQkhVSskKq1re9NjahtDdg7qmuHU6xmDuNwrlk3CArpGSFlKyQeul8W17IukJKVkjJCilZISUrpGSFlKyQkhVSskLqP2VvBr2Y9t4bAAAAAElFTkSuQmCC",
+    "whatsapp_message_gu": "🏍️ *ચામુંડા સર્ટીફાઇડ પ્રી-ઓન્ડ રોયલ એનફિલ્ડ રિપોર્ટ* 📜\n\nનમસ્તે શ્રી Test Fail Case જી!\nઆપની રોયલ એનફિલ્ડ *Bullet 350* (`GJ-01-XX-0000`) નું ૧૦૦-પોઇન્ટ ડિજિટલ ઇન્સ્પેક્શન પૂર્ણ થયું છે.\n\n🎖️ *ઓવરઓલ સ્કોર:* *50.0 / 100*\n🏅 *પ્રમાણીકરણ ગ્રેડ:* *રિપેરિંગ જરૂરી (પ્રમાણિત નથી)*\n💰 *વાજબી બજાર કિંમત (Fair Valuation):* *₹56,600*\n🛡️ *વોરંટી શીલ્ડ:* Inspection Failed: Critical mechanical repairs required prior to certification\n\n📱 *ડિજિટલ સર્ટિફિકેટ ઓનલાઇન ચકાસો:* http://127.0.0.1:8080/certification/CERT-RE-20261202-2674\n\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "🏍️ *Chamunda Certified Pre-Owned Royal Enfield Report* 📜\n\nNamaste Test Fail Case ji!\n100-Point Digital Quality Inspection completed for your *Bullet 350* (`GJ-01-XX-0000`).\n\n🎖️ *Inspection Score:* *50.0 / 100*\n🏅 *Certification Tier:* *REPAIR REQUIRED (NOT CERTIFIED)*\n💰 *Fair Market Valuation:* *₹56,600*\n🛡️ *Warranty Status:* Inspection Failed: Critical mechanical repairs required prior to certification\n\n📱 *Verify Certificate Online:* http://127.0.0.1:8080/certification/CERT-RE-20261202-2674\n\nChamunda Automobile Parts & Service - Royal Enfield Specialists"
+  },
+  {
+    "cert_id": "CERT-RE-20261202-2674",
+    "timestamp": "2026-12-02T23:01:14.253039",
+    "customer_name": "Kishore Solanki",
+    "phone": "+91 98251 22334",
+    "bike_model": "Hunter 350",
+    "registration_no": "GJ-01-KS-3500",
+    "manufacturing_year": 2022,
+    "odometer_km": 22000,
+    "total_score": 84.0,
+    "certification_tier": "GOLD CERTIFIED",
+    "certification_tier_gu": "ગોલ્ડ સર્ટિફાઇડ (ઉચ્ચ ગુણવત્તા)",
+    "badge_color": "#10b981",
+    "warranty_qualified": true,
+    "warranty_shield": "🛡️ 1-Month / 1,000 KM Engine Health Protection Shield Included",
+    "fair_market_valuation": {
+      "bike_model": "Hunter 350",
+      "manufacturing_year": 2022,
+      "age_years": 4,
+      "odometer_km": 22000,
+      "condition_score": 84.0,
+      "original_ex_showroom_est": 170000,
+      "fair_market_value_inr": 132900,
+      "recommended_buyer_price_inr": 127600,
+      "recommended_seller_asking_inr": 139500,
+      "gujarat_market_demand": "HIGH (Strong Resale Value)"
+    },
+    "categories": [
+      {
+        "name": "Engine, Transmission & Clutch",
+        "name_gu": "એન્જિન, ટ્રાન્સમિશન અને ક્લચ મિકેનિક્સ",
+        "max_pts": 25,
+        "earned_pts": 21,
+        "checks": [
+          {
+            "item": "Cold Start Compression & Crank Dwell",
+            "status": "Optimal",
+            "pts": 5
+          },
+          {
+            "item": "Tappet / Rocker Valve Lash Clearance",
+            "status": "Optimal (0.08 / 0.18 mm)",
+            "pts": 5
+          },
+          {
+            "item": "Cam Timing Chain & Auto-Tensioner",
+            "status": "Clean (No Slack)",
+            "pts": 5
+          },
+          {
+            "item": "Clutch Friction Plate Grip & Release",
+            "status": "Optimal",
+            "pts": 4
+          },
+          {
+            "item": "Gearbox Shift Drum & Neutral Finder",
+            "status": "Smooth",
+            "pts": 3
+          },
+          {
+            "item": "Exhaust Smoke (Oil Burning / Rich Mixture)",
+            "status": "Zero Blue/Black Smoke",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Chassis, Frame & Suspension",
+        "name_gu": "ચેસિસ, ફ્રેમ એલાઇનમેન્ટ અને સસ્પેન્શન",
+        "max_pts": 20,
+        "earned_pts": 17,
+        "checks": [
+          {
+            "item": "Main Frame Geometric Alignment & Headstock",
+            "status": "100% True (No Accident Distortion)",
+            "pts": 5
+          },
+          {
+            "item": "Front Fork Stanchions, Bushes & Oil Seals",
+            "status": "Zero Leakage / Smooth Travel",
+            "pts": 4
+          },
+          {
+            "item": "Rear Dual Gas Shock Damping & Preload",
+            "status": "Firm Rebound",
+            "pts": 4
+          },
+          {
+            "item": "Swingarm Needle Bearing & Pivot Bush Play",
+            "status": "Zero Lateral Play",
+            "pts": 4
+          },
+          {
+            "item": "Handlebar & Triple Tree Clamps Straightness",
+            "status": "Factory True",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Acoustic Harmonics & Exhaust Thump",
+        "name_gu": "એકોસ્ટિક સાઉન્ડ હાર્મોનિક્સ અને થમ્પ ગુણવત્તા",
+        "max_pts": 15,
+        "earned_pts": 13,
+        "checks": [
+          {
+            "item": "Sub-Bass Resonance (30 - 90 Hz Cadence)",
+            "status": "Rich (52.0 Hz)",
+            "pts": 5
+          },
+          {
+            "item": "High-Frequency Mechanical Clatter Filter",
+            "status": "Within Factory Limit",
+            "pts": 5
+          },
+          {
+            "item": "RTO Decibel Compliance Check",
+            "status": "79.5 dB (Legal <85 dB)",
+            "pts": 5
+          }
+        ]
+      },
+      {
+        "name": "Brakes, ABS Modulator & Wheels",
+        "name_gu": "બ્રેકિંગ સિસ્ટમ, ડ્યુઅલ ABS અને વ્હીલ્સ",
+        "max_pts": 15,
+        "earned_pts": 12,
+        "checks": [
+          {
+            "item": "Front & Rear Disc Rotor Thickness & Runout",
+            "status": "Above Min 4.5mm Spec",
+            "pts": 4
+          },
+          {
+            "item": "Brake Caliper Pistons & Fluid Purity (DOT 4)",
+            "status": "Optimal Pressure",
+            "pts": 4
+          },
+          {
+            "item": "Dual-Channel ABS Sensor Pulse Test",
+            "status": "Pass (Zero Fault Codes)",
+            "pts": 4
+          },
+          {
+            "item": "Spoke Tension / Alloy Wheel Radial Trueness",
+            "status": "True (<1.0mm runout)",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Electricals, Battery & Sensors",
+        "name_gu": "ઇલેક્ટ્રિકલ સિસ્ટમ, બેટરી લોડ અને સેન્સર્સ",
+        "max_pts": 15,
+        "earned_pts": 13,
+        "checks": [
+          {
+            "item": "Battery Cold Cranking Voltage (100A Load Test)",
+            "status": "Strong (>10.2V Under Load)",
+            "pts": 4
+          },
+          {
+            "item": "Magneto / Alternator Stator Charging Output",
+            "status": "14.2V @ 3,000 RPM",
+            "pts": 4
+          },
+          {
+            "item": "Spark Plug Gap & HT Ignition Dwell Time",
+            "status": "Optimal 0.75 mm",
+            "pts": 4
+          },
+          {
+            "item": "ECU Error Log Scan (OBD Diagnostic Scan)",
+            "status": "Zero Active DTCs",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Aesthetics, Paint & Odometer Audit",
+        "name_gu": "કલર/પેઇન્ટ ફિનિશ અને ઓડોમીટર જેન્યુઇનિટી",
+        "max_pts": 10,
+        "earned_pts": 8,
+        "checks": [
+          {
+            "item": "Original Fuel Tank & Mudguard Clearcoat",
+            "status": "Original Royal Enfield Paint",
+            "pts": 3
+          },
+          {
+            "item": "Chrome Pitting & Aluminum Oxidation Check",
+            "status": "Minimal / Showroom Gloss",
+            "pts": 3
+          },
+          {
+            "item": "Odometer Tampering & Hardware Wear Analysis",
+            "status": "Very Low (Wear Consistent with Odometer)",
+            "pts": 4
+          }
+        ]
+      }
+    ],
+    "recommended_spares": [
+      {
+        "part_id": "RE-OEM-RLQ00276-A",
+        "name": "Cap-Oil Filter - Gloss (Or) Satin Black",
+        "part_number": "RLQ00276/A",
+        "mrp": 224
+      },
+      {
+        "part_id": "RE-OEM-RLQ00112-F",
+        "name": "Cover Oil Filter",
+        "part_number": "RLQ00112/F",
+        "mrp": 244
+      }
+    ],
+    "cert_html_file": "/home/alpesh/chamunda_re_enterprise/data/inspections/CERT-RE-20261202-2674.html",
+    "qr_verification_url": "http://127.0.0.1:8080/certification/CERT-RE-20261202-2674",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAAC5CAIAAAD7zwkLAAAEYklEQVR4nO3dMXIkNwwFUK/L8V7Cqe9/kk19ib2AnDOgPgoEu8f1Xjqa7pb0iwVBHPDH19fXHxD48+kH4GPICilZISUrpGSFlKyQkhVSskJKVkj9tX/55z9/33mO37/+zb94/1TLpZYv3t+o8/3u7/vUpTr3XVhXSMkKKVkhJSukvqltF6UKdK9Ur5WK2YP37dyodKnSUz31W7CukJIVUrJCSlZI1WrbxVxF1unMlh5j39VdXi21gDv3LblWF1tXSMkKKVkhJSukWrXtUzqFYamYvdYhnbvvQdYVUrJCSlZIyQqpz6htS+3U/Xs7fdv9lffm9vleY10hJSukZIWUrJBq1bbX2otzjdr9Fy/e2U699lTWFVKyQkpWSMkKqVpt+1R7sdNs/YhXS576LVhXSMkKKVkhJSukvqlt//edylLJOdcv3nvJb8G6QkpWSMkKKVkhVZtvOzd3tbQr9uB7967txi09Roc5CdwgK6RkhZSskPpx8Mzdd/5Tfm6Kwv5GT/1ZMHewhXWFlKyQkhVSskLqm9r2qQLt4GN0rtz54pJrU80WpRtZV0jJCilZISUrpE5+lmyugXiwBdxpLh/sNT816qHDukJKVkjJCilZIXXvzN1Oz/dga7JTJs+VjZ3PsB38juxJ4AxZISUrpGSFVG2/7Uv++z93Iu/+Uou5n8Y7r2xdISUrpGSFlKyQeuxcsoN9271rjdqDpX1nx0KJ/baMkBVSskJKVkidPJesU751uo0Htwoc3BW76HST57ZzlFhXSMkKKVkhJSuk7u23XXTK1Wv7Xg/2i0uvdsx9Ss26QkpWSMkKKVkh1Tq7YXGtmpvrrnZenRuQtnftRAnrCilZISUrpGSFVOvshmvTbxdzI8FK9z3onR8eW1hXSMkKKVkhJSukTvZt9w7OHJir5vaXmjtabe6c4IW+LTfICilZISUrpGrnki2emhV77eCDdx4MXLrvwR63dYWUrJCSFVKyQuqxGWBPjea6NqJ3zsE/C3yWjBGyQkpWSMkKqXtzEjqTq/aPcW0G2NyxbHPj0xb6ttwgK6RkhZSskKrtSbhWVc39Y73zVKVLlcwVpAe3RlhXSMkKKVkhJSukWrXt3lxdXDJXRB/81NbB1vPcTgnrCilZISUrpGSFVGsG2JynOpVzzeWD9z34GPunWlhXSMkKKVkhJSukajPA5pR2th7cFXtts+pLzs1d2G/LCFkhJSukZIXUR565W7pyqag8WDV3Pg9WutQ11hVSskJKVkjJCqnWDLCnRrh2ytXSlUuXeuq0tP17D/7YrSukZIWUrJCSFVKPzbed06lPr/Vt5yrfzsfh7LflDFkhJSukZIXUR9a2c6NyO+99qlE7dxDywrpCSlZIyQopWSE1OANs752TEF4y+mDx1N6PhXWFlKyQkhVSskKq1re9NjahtDdg7qmuHU6xmDuNwrlk3CArpGSFlKyQeul8W17IukJKVkjJCilZISUrpGSFlKyQkhVSskLqP2VvBr2Y9t4bAAAAAElFTkSuQmCC",
+    "whatsapp_message_gu": "🏍️ *ચામુંડા સર્ટીફાઇડ પ્રી-ઓન્ડ રોયલ એનફિલ્ડ રિપોર્ટ* 📜\n\nનમસ્તે શ્રી Kishore Solanki જી!\nઆપની રોયલ એનફિલ્ડ *Hunter 350* (`GJ-01-KS-3500`) નું ૧૦૦-પોઇન્ટ ડિજિટલ ઇન્સ્પેક્શન પૂર્ણ થયું છે.\n\n🎖️ *ઓવરઓલ સ્કોર:* *84.0 / 100*\n🏅 *પ્રમાણીકરણ ગ્રેડ:* *ગોલ્ડ સર્ટિફાઇડ (ઉચ્ચ ગુણવત્તા)*\n💰 *વાજબી બજાર કિંમત (Fair Valuation):* *₹132,900*\n🛡️ *વોરંટી શીલ્ડ:* 🛡️ 1-Month / 1,000 KM Engine Health Protection Shield Included\n\n📱 *ડિજિટલ સર્ટિફિકેટ ઓનલાઇન ચકાસો:* http://127.0.0.1:8080/certification/CERT-RE-20261202-2674\n\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "🏍️ *Chamunda Certified Pre-Owned Royal Enfield Report* 📜\n\nNamaste Kishore Solanki ji!\n100-Point Digital Quality Inspection completed for your *Hunter 350* (`GJ-01-KS-3500`).\n\n🎖️ *Inspection Score:* *84.0 / 100*\n🏅 *Certification Tier:* *GOLD CERTIFIED*\n💰 *Fair Market Valuation:* *₹132,900*\n🛡️ *Warranty Status:* 🛡️ 1-Month / 1,000 KM Engine Health Protection Shield Included\n\n📱 *Verify Certificate Online:* http://127.0.0.1:8080/certification/CERT-RE-20261202-2674\n\nChamunda Automobile Parts & Service - Royal Enfield Specialists"
+  },
+  {
+    "cert_id": "CERT-RE-20261202-2673",
+    "timestamp": "2026-12-02T23:01:13.555341",
+    "customer_name": "Vikram Rathod",
+    "phone": "+91 98250 99887",
+    "bike_model": "Classic 350",
+    "registration_no": "GJ-01-VR-1901",
+    "manufacturing_year": 2023,
+    "odometer_km": 9500,
+    "total_score": 100.0,
+    "certification_tier": "PLATINUM CERTIFIED",
+    "certification_tier_gu": "પ્લેટિનમ સર્ટિફાઇડ (શોરૂમ કન્ડિશન)",
+    "badge_color": "#D4AF37",
+    "warranty_qualified": true,
+    "warranty_shield": "🛡️ 3-Month / 3,000 KM Engine & Gearbox Comprehensive Warranty Included",
+    "fair_market_valuation": {
+      "bike_model": "Classic 350",
+      "manufacturing_year": 2023,
+      "age_years": 3,
+      "odometer_km": 9500,
+      "condition_score": 100.0,
+      "original_ex_showroom_est": 220000,
+      "fair_market_value_inr": 210100,
+      "recommended_buyer_price_inr": 201700,
+      "recommended_seller_asking_inr": 220600,
+      "gujarat_market_demand": "HIGH (Strong Resale Value)"
+    },
+    "categories": [
+      {
+        "name": "Engine, Transmission & Clutch",
+        "name_gu": "એન્જિન, ટ્રાન્સમિશન અને ક્લચ મિકેનિક્સ",
+        "max_pts": 25,
+        "earned_pts": 25,
+        "checks": [
+          {
+            "item": "Cold Start Compression & Crank Dwell",
+            "status": "Optimal",
+            "pts": 5
+          },
+          {
+            "item": "Tappet / Rocker Valve Lash Clearance",
+            "status": "Optimal (0.08 / 0.18 mm)",
+            "pts": 5
+          },
+          {
+            "item": "Cam Timing Chain & Auto-Tensioner",
+            "status": "Clean (No Slack)",
+            "pts": 5
+          },
+          {
+            "item": "Clutch Friction Plate Grip & Release",
+            "status": "Optimal",
+            "pts": 4
+          },
+          {
+            "item": "Gearbox Shift Drum & Neutral Finder",
+            "status": "Smooth",
+            "pts": 3
+          },
+          {
+            "item": "Exhaust Smoke (Oil Burning / Rich Mixture)",
+            "status": "Zero Blue/Black Smoke",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Chassis, Frame & Suspension",
+        "name_gu": "ચેસિસ, ફ્રેમ એલાઇનમેન્ટ અને સસ્પેન્શન",
+        "max_pts": 20,
+        "earned_pts": 20,
+        "checks": [
+          {
+            "item": "Main Frame Geometric Alignment & Headstock",
+            "status": "100% True (No Accident Distortion)",
+            "pts": 5
+          },
+          {
+            "item": "Front Fork Stanchions, Bushes & Oil Seals",
+            "status": "Zero Leakage / Smooth Travel",
+            "pts": 4
+          },
+          {
+            "item": "Rear Dual Gas Shock Damping & Preload",
+            "status": "Firm Rebound",
+            "pts": 4
+          },
+          {
+            "item": "Swingarm Needle Bearing & Pivot Bush Play",
+            "status": "Zero Lateral Play",
+            "pts": 4
+          },
+          {
+            "item": "Handlebar & Triple Tree Clamps Straightness",
+            "status": "Factory True",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Acoustic Harmonics & Exhaust Thump",
+        "name_gu": "એકોસ્ટિક સાઉન્ડ હાર્મોનિક્સ અને થમ્પ ગુણવત્તા",
+        "max_pts": 15,
+        "earned_pts": 15,
+        "checks": [
+          {
+            "item": "Sub-Bass Resonance (30 - 90 Hz Cadence)",
+            "status": "Rich (52.0 Hz)",
+            "pts": 5
+          },
+          {
+            "item": "High-Frequency Mechanical Clatter Filter",
+            "status": "Within Factory Limit",
+            "pts": 5
+          },
+          {
+            "item": "RTO Decibel Compliance Check",
+            "status": "79.6 dB (Legal <85 dB)",
+            "pts": 5
+          }
+        ]
+      },
+      {
+        "name": "Brakes, ABS Modulator & Wheels",
+        "name_gu": "બ્રેકિંગ સિસ્ટમ, ડ્યુઅલ ABS અને વ્હીલ્સ",
+        "max_pts": 15,
+        "earned_pts": 15,
+        "checks": [
+          {
+            "item": "Front & Rear Disc Rotor Thickness & Runout",
+            "status": "Above Min 4.5mm Spec",
+            "pts": 4
+          },
+          {
+            "item": "Brake Caliper Pistons & Fluid Purity (DOT 4)",
+            "status": "Optimal Pressure",
+            "pts": 4
+          },
+          {
+            "item": "Dual-Channel ABS Sensor Pulse Test",
+            "status": "Pass (Zero Fault Codes)",
+            "pts": 4
+          },
+          {
+            "item": "Spoke Tension / Alloy Wheel Radial Trueness",
+            "status": "True (<1.0mm runout)",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Electricals, Battery & Sensors",
+        "name_gu": "ઇલેક્ટ્રિકલ સિસ્ટમ, બેટરી લોડ અને સેન્સર્સ",
+        "max_pts": 15,
+        "earned_pts": 15,
+        "checks": [
+          {
+            "item": "Battery Cold Cranking Voltage (100A Load Test)",
+            "status": "Strong (>10.2V Under Load)",
+            "pts": 4
+          },
+          {
+            "item": "Magneto / Alternator Stator Charging Output",
+            "status": "14.2V @ 3,000 RPM",
+            "pts": 4
+          },
+          {
+            "item": "Spark Plug Gap & HT Ignition Dwell Time",
+            "status": "Optimal 0.75 mm",
+            "pts": 4
+          },
+          {
+            "item": "ECU Error Log Scan (OBD Diagnostic Scan)",
+            "status": "Zero Active DTCs",
+            "pts": 3
+          }
+        ]
+      },
+      {
+        "name": "Aesthetics, Paint & Odometer Audit",
+        "name_gu": "કલર/પેઇન્ટ ફિનિશ અને ઓડોમીટર જેન્યુઇનિટી",
+        "max_pts": 10,
+        "earned_pts": 10,
+        "checks": [
+          {
+            "item": "Original Fuel Tank & Mudguard Clearcoat",
+            "status": "Original Royal Enfield Paint",
+            "pts": 3
+          },
+          {
+            "item": "Chrome Pitting & Aluminum Oxidation Check",
+            "status": "Minimal / Showroom Gloss",
+            "pts": 3
+          },
+          {
+            "item": "Odometer Tampering & Hardware Wear Analysis",
+            "status": "Very Low (Wear Consistent with Odometer)",
+            "pts": 4
+          }
+        ]
+      }
+    ],
+    "recommended_spares": [],
+    "cert_html_file": "/home/alpesh/chamunda_re_enterprise/data/inspections/CERT-RE-20261202-2673.html",
+    "qr_verification_url": "http://127.0.0.1:8080/certification/CERT-RE-20261202-2673",
+    "qr_code_base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAAC5CAIAAAD7zwkLAAAEUUlEQVR4nO3dMW4eOQwG0CTYOpdIm/ufJO1eIhfwNltNIX8CSY0MvNc6/mccfyAIWaK+f3x8fIPAj7dfgC9DVkjJCilZISUrpGSFlKyQkhVSskLqn/WXf/7+deY9/v75d/Hc9VcrH/VQ+Xm3XvLYR1We+6CukJIVUrJCSlZIfdLbPqx7ny1b/dpWq9vYCVY67ko/vvVWFVv/V+oKKVkhJSukZIXUXm/7sNUZVdq3re51rvWrrAhXHrT1vWuVl1RXSMkKKVkhJSukSr3tnEq/1tiQVr56bCPBMeoKKVkhJSukZIXUpb3t3Arp1nO3VDb2zv1EjdQVUrJCSlZIyQqpUm97rCPbanUri60PjX/un2tmj/0W1BVSskJKVkjJCqm93vbY39kb95/OnQdrXFw+NsyhQl0hJSukZIWUrJD6fufdDcdOizW+hj0J8D9ZISUrpGSF1N5828Y5s2tz+14rP1HlNR6Oreo2jiJTV0jJCilZISUrpDr3277VvW6ZG0V2rIk+1uo+qCukZIWUrJCSFVKdcxKO7V2dW9W95E6zrU+eWz1/UFdIyQopWSElK6T29tvOXfm19dw7e8y5o2Vrx+alqSukZIWUrJCSFVJf487duftrj22wbbwzotHWW6krpGSFlKyQkhVSn6zbHlupXDu2jtm45tv43GOfvKaukJIVUrJCSlZIDa7bXnJvbuWtHr7EpK658WnqCilZISUrpGSF1Ce9beMRr8qB/bm117e65mN7IRqpK6RkhZSskJIVUqX5tlsa98w2zjponKfVOJHgrZm8a+oKKVkhJSukZIVU6c7dSp94bN220glWWvu5f7zF3Q28QFZIyQopWSHVOQPs2GrjJdO2Gs2tYjtLxgtkhZSskJIVUoNzEtYuOfvfqLE/rZgbHKyukJIVUrJCSlZI7a3brs2t6jauCF/SU8+N9936qC3qCilZISUrpGSFVOdZssY/nTceWlu/RsXcuIZGlV/Kg7pCSlZIyQopWSFVWrdt3Og6t4X2kpm8FccmIeht6SErpGSFlKyQGpyTsNY4J2GuTV5/VKXlnGtX53p5dYWUrJCSFVKyQmrvLNmxPbPr19gyt1Pire23a3PbG9QVUrJCSlZIyQqpzrNkjeYG2h67+KBxUXtt7uzcg7pCSlZIyQopWSG1d5ZsTuOAgsYrJBoPYlU0nugzJ4ETZIWUrJCSFVJ7+23fOh9Vee4lO1vfmtjr7gZeICukZIWUrJDa620f5vrTuZ2tc8Mcth60dXauUWWdWl0hJSukZIWUrJAq9bZz5jbJNu5YqPzjLY3Tfitvpa6QkhVSskJKVkhd2ts+vHWL11tXnFVeY/299ttygqyQkhVSskKq1Nseu02rMv127vawS3byHlvFVldIyQopWSElK6T25tvOmZuYdWf3WnnuW8fS1BVSskJKVkjJCqlL59tyIXWFlKyQkhVSskJKVkjJCilZISUrpGSF1H+Pa/ozlyOa/gAAAABJRU5ErkJggg==",
+    "whatsapp_message_gu": "🏍️ *ચામુંડા સર્ટીફાઇડ પ્રી-ઓન્ડ રોયલ એનફિલ્ડ રિપોર્ટ* 📜\n\nનમસ્તે શ્રી Vikram Rathod જી!\nઆપની રોયલ એનફિલ્ડ *Classic 350* (`GJ-01-VR-1901`) નું ૧૦૦-પોઇન્ટ ડિજિટલ ઇન્સ્પેક્શન પૂર્ણ થયું છે.\n\n🎖️ *ઓવરઓલ સ્કોર:* *100.0 / 100*\n🏅 *પ્રમાણીકરણ ગ્રેડ:* *પ્લેટિનમ સર્ટિફાઇડ (શોરૂમ કન્ડિશન)*\n💰 *વાજબી બજાર કિંમત (Fair Valuation):* *₹210,100*\n🛡️ *વોરંટી શીલ્ડ:* 🛡️ 3-Month / 3,000 KM Engine & Gearbox Comprehensive Warranty Included\n\n📱 *ડિજિટલ સર્ટિફિકેટ ઓનલાઇન ચકાસો:* http://127.0.0.1:8080/certification/CERT-RE-20261202-2673\n\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસ - રોયલ એનફિલ્ડ સ્પેશિયાલિસ્ટ્સ",
+    "whatsapp_message_en": "🏍️ *Chamunda Certified Pre-Owned Royal Enfield Report* 📜\n\nNamaste Vikram Rathod ji!\n100-Point Digital Quality Inspection completed for your *Classic 350* (`GJ-01-VR-1901`).\n\n🎖️ *Inspection Score:* *100.0 / 100*\n🏅 *Certification Tier:* *PLATINUM CERTIFIED*\n💰 *Fair Market Valuation:* *₹210,100*\n🛡️ *Warranty Status:* 🛡️ 3-Month / 3,000 KM Engine & Gearbox Comprehensive Warranty Included\n\n📱 *Verify Certificate Online:* http://127.0.0.1:8080/certification/CERT-RE-20261202-2673\n\nChamunda Automobile Parts & Service - Royal Enfield Specialists"
+  },
+  {
     "cert_id": "CERT-RE-20260917-6726",
     "timestamp": "2026-09-17T23:08:46.201315",
     "customer_name": "Narendra Soni",

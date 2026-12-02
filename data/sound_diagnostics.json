@@ -1,5 +1,219 @@
 [
   {
+    "diagnostic_id": "DIAG-RE-20261202-8203CF",
+    "timestamp": "2026-12-02 23:01:39",
+    "bike_model": "Hunter 350",
+    "audio_source": "Simulated Test",
+    "audio_file": "/home/alpesh/chamunda_re_enterprise/data/recordings/sim_tappet_valve_noise_20261202_230139.wav",
+    "duration_sec": 3.0,
+    "estimated_db": 81.7,
+    "dominant_freq_hz": 17.3,
+    "health_score": 47.7,
+    "health_status": "ATTENTION REQUIRED (\u0ab8\u0ab0\u0acd\u0ab5\u0abf\u0ab8 / \u0ab0\u0abf\u0aaa\u0ac7\u0ab0 \u0a9c\u0ab0\u0ac2\u0ab0\u0ac0)",
+    "status_color": "#ef4444",
+    "summary_gu": "\u0a8f\u0aa8\u0acd\u0a9c\u0abf\u0aa8\u0aae\u0abe\u0a82 1 \u0a96\u0abe\u0aae\u0ac0\u0a93 \u0a93\u0ab3\u0a96\u0ab5\u0abe\u0aae\u0abe\u0a82 \u0a86\u0ab5\u0ac0 \u0a9b\u0ac7. \u0a96\u0abe\u0ab8 \u0a95\u0ab0\u0ac0\u0aa8\u0ac7 \u0a9f\u0ac7\u0aaa\u0ac7\u0a9f \u0a85\u0aa8\u0ac7 \u0ab5\u0abe\u0ab2\u0acd\u0ab5 \u0a95\u0acd\u0ab2\u0abf\u0aaf\u0ab0\u0aa8\u0acd\u0ab8 \u0a96\u0abe\u0aae\u0ac0 (\u0aae\u0ac7\u0a9f\u0abe\u0ab2\u0abf\u0a95 \u0a9f\u0ac0\u0a95\u0ac0\u0a82\u0a97 \u0a85\u0ab5\u0abe\u0a9c) \u0aaa\u0ab0 \u0aa4\u0abe\u0aa4\u0acd\u0a95\u0abe\u0ab2\u0abf\u0a95 \u0aa7\u0acd\u0aaf\u0abe\u0aa8 \u0a86\u0aaa\u0ab5\u0abe\u0aa8\u0ac0 \u0a9c\u0ab0\u0ac2\u0ab0 \u0a9b\u0ac7.",
+    "anomalies_detected": [
+      {
+        "fault_key": "tappet_valve_noise",
+        "fault_id": "FLT-TAPPET-01",
+        "title": "Excessive Tappet / Valve Clearance Clatter",
+        "title_gu": "\u0a9f\u0ac7\u0aaa\u0ac7\u0a9f \u0a85\u0aa8\u0ac7 \u0ab5\u0abe\u0ab2\u0acd\u0ab5 \u0a95\u0acd\u0ab2\u0abf\u0aaf\u0ab0\u0aa8\u0acd\u0ab8 \u0a96\u0abe\u0aae\u0ac0 (\u0aae\u0ac7\u0a9f\u0abe\u0ab2\u0abf\u0a95 \u0a9f\u0ac0\u0a95\u0ac0\u0a82\u0a97 \u0a85\u0ab5\u0abe\u0a9c)",
+        "confidence_pct": 98.5,
+        "ratio": 207.0,
+        "severity": "Moderate (\u0aae\u0aa7\u0acd\u0aaf\u0aae)",
+        "root_cause": "Inlet/exhaust valve lash exceeds factory tolerance, or auto-decompressor spring slack.",
+        "recommended_action": "Calibrate valve clearances with feeler gauge to OEM specs when engine is cold (<35\u00b0C). Inspect rocker arm pads and replace head cover gasket.",
+        "search_keywords": [
+          "tappet",
+          "valve",
+          "rocker",
+          "gasket head cover",
+          "o-ring"
+        ],
+        "category_filter": "Engine & Transmission"
+      }
+    ],
+    "parts_recommendations": [
+      {
+        "fault_title": "Excessive Tappet / Valve Clearance Clatter",
+        "fault_title_gu": "\u0a9f\u0ac7\u0aaa\u0ac7\u0a9f \u0a85\u0aa8\u0ac7 \u0ab5\u0abe\u0ab2\u0acd\u0ab5 \u0a95\u0acd\u0ab2\u0abf\u0aaf\u0ab0\u0aa8\u0acd\u0ab8 \u0a96\u0abe\u0aae\u0ac0 (\u0aae\u0ac7\u0a9f\u0abe\u0ab2\u0abf\u0a95 \u0a9f\u0ac0\u0a95\u0ac0\u0a82\u0a97 \u0a85\u0ab5\u0abe\u0a9c)",
+        "severity": "Moderate (\u0aae\u0aa7\u0acd\u0aaf\u0aae)",
+        "action": "Calibrate valve clearances with feeler gauge to OEM specs when engine is cold (<35\u00b0C). Inspect rocker arm pads and replace head cover gasket.",
+        "matched_oem_parts": [
+          {
+            "part_number": "MOT-7100-15W50",
+            "name": "Motul 15W-50 7100 4T Fully Synthetic Engine Oil (2.5L Can)",
+            "category": "Periodic Service & Maintenance",
+            "mrp": 2450,
+            "cost_price": 1850,
+            "stock": 39,
+            "bin_location": "Bay 1-Oil Storage",
+            "models": [
+              "Classic 350",
+              "Hunter 350",
+              "Meteor 350",
+              "Bullet 350",
+              "Interceptor 650",
+              "GT 650",
+              "Himalayan 411/450"
+            ]
+          },
+          {
+            "part_number": "RAM00012/C",
+            "name": "Camshaft Silent Timing Chain (J-Series 350)",
+            "category": "Engine & Transmission",
+            "mrp": 950,
+            "cost_price": 680,
+            "stock": 22,
+            "bin_location": "Rack B-07",
+            "models": [
+              "Classic 350 (Reborn)",
+              "Hunter 350",
+              "Meteor 350",
+              "Bullet 350"
+            ]
+          },
+          {
+            "part_number": "RAM00099/KIT",
+            "name": "Complete Engine Decarb & Gasket Overhaul Kit",
+            "category": "Engine & Transmission",
+            "mrp": 1850,
+            "cost_price": 1280,
+            "stock": 34,
+            "bin_location": "Rack B-11",
+            "models": [
+              "Classic 350",
+              "Hunter 350",
+              "Meteor 350",
+              "Bullet 350"
+            ]
+          },
+          {
+            "part_number": "RAM00030/SET",
+            "name": "Engine Overhead Valve Set (Intake & Exhaust Pair)",
+            "category": "Engine & Transmission",
+            "mrp": 1150,
+            "cost_price": 810,
+            "stock": 11,
+            "bin_location": "Rack B-09",
+            "models": [
+              "Classic 350",
+              "Hunter 350",
+              "Meteor 350"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostic_id": "DIAG-RE-20261202-8203CF",
+    "timestamp": "2026-12-02 23:01:39",
+    "bike_model": "Hunter 350",
+    "audio_source": "Simulated Test",
+    "audio_file": "/home/alpesh/chamunda_re_enterprise/data/recordings/sim_tappet_valve_noise_20261202_230139.wav",
+    "duration_sec": 3.0,
+    "estimated_db": 81.7,
+    "dominant_freq_hz": 17.3,
+    "health_score": 47.7,
+    "health_status": "ATTENTION REQUIRED (\u0ab8\u0ab0\u0acd\u0ab5\u0abf\u0ab8 / \u0ab0\u0abf\u0aaa\u0ac7\u0ab0 \u0a9c\u0ab0\u0ac2\u0ab0\u0ac0)",
+    "status_color": "#ef4444",
+    "summary_gu": "\u0a8f\u0aa8\u0acd\u0a9c\u0abf\u0aa8\u0aae\u0abe\u0a82 1 \u0a96\u0abe\u0aae\u0ac0\u0a93 \u0a93\u0ab3\u0a96\u0ab5\u0abe\u0aae\u0abe\u0a82 \u0a86\u0ab5\u0ac0 \u0a9b\u0ac7. \u0a96\u0abe\u0ab8 \u0a95\u0ab0\u0ac0\u0aa8\u0ac7 \u0a9f\u0ac7\u0aaa\u0ac7\u0a9f \u0a85\u0aa8\u0ac7 \u0ab5\u0abe\u0ab2\u0acd\u0ab5 \u0a95\u0acd\u0ab2\u0abf\u0aaf\u0ab0\u0aa8\u0acd\u0ab8 \u0a96\u0abe\u0aae\u0ac0 (\u0aae\u0ac7\u0a9f\u0abe\u0ab2\u0abf\u0a95 \u0a9f\u0ac0\u0a95\u0ac0\u0a82\u0a97 \u0a85\u0ab5\u0abe\u0a9c) \u0aaa\u0ab0 \u0aa4\u0abe\u0aa4\u0acd\u0a95\u0abe\u0ab2\u0abf\u0a95 \u0aa7\u0acd\u0aaf\u0abe\u0aa8 \u0a86\u0aaa\u0ab5\u0abe\u0aa8\u0ac0 \u0a9c\u0ab0\u0ac2\u0ab0 \u0a9b\u0ac7.",
+    "anomalies_detected": [
+      {
+        "fault_key": "tappet_valve_noise",
+        "fault_id": "FLT-TAPPET-01",
+        "title": "Excessive Tappet / Valve Clearance Clatter",
+        "title_gu": "\u0a9f\u0ac7\u0aaa\u0ac7\u0a9f \u0a85\u0aa8\u0ac7 \u0ab5\u0abe\u0ab2\u0acd\u0ab5 \u0a95\u0acd\u0ab2\u0abf\u0aaf\u0ab0\u0aa8\u0acd\u0ab8 \u0a96\u0abe\u0aae\u0ac0 (\u0aae\u0ac7\u0a9f\u0abe\u0ab2\u0abf\u0a95 \u0a9f\u0ac0\u0a95\u0ac0\u0a82\u0a97 \u0a85\u0ab5\u0abe\u0a9c)",
+        "confidence_pct": 98.5,
+        "ratio": 205.52,
+        "severity": "Moderate (\u0aae\u0aa7\u0acd\u0aaf\u0aae)",
+        "root_cause": "Inlet/exhaust valve lash exceeds factory tolerance, or auto-decompressor spring slack.",
+        "recommended_action": "Calibrate valve clearances with feeler gauge to OEM specs when engine is cold (<35\u00b0C). Inspect rocker arm pads and replace head cover gasket.",
+        "search_keywords": [
+          "tappet",
+          "valve",
+          "rocker",
+          "gasket head cover",
+          "o-ring"
+        ],
+        "category_filter": "Engine & Transmission"
+      }
+    ],
+    "parts_recommendations": [
+      {
+        "fault_title": "Excessive Tappet / Valve Clearance Clatter",
+        "fault_title_gu": "\u0a9f\u0ac7\u0aaa\u0ac7\u0a9f \u0a85\u0aa8\u0ac7 \u0ab5\u0abe\u0ab2\u0acd\u0ab5 \u0a95\u0acd\u0ab2\u0abf\u0aaf\u0ab0\u0aa8\u0acd\u0ab8 \u0a96\u0abe\u0aae\u0ac0 (\u0aae\u0ac7\u0a9f\u0abe\u0ab2\u0abf\u0a95 \u0a9f\u0ac0\u0a95\u0ac0\u0a82\u0a97 \u0a85\u0ab5\u0abe\u0a9c)",
+        "severity": "Moderate (\u0aae\u0aa7\u0acd\u0aaf\u0aae)",
+        "action": "Calibrate valve clearances with feeler gauge to OEM specs when engine is cold (<35\u00b0C). Inspect rocker arm pads and replace head cover gasket.",
+        "matched_oem_parts": [
+          {
+            "part_number": "MOT-7100-15W50",
+            "name": "Motul 15W-50 7100 4T Fully Synthetic Engine Oil (2.5L Can)",
+            "category": "Periodic Service & Maintenance",
+            "mrp": 2450,
+            "cost_price": 1850,
+            "stock": 39,
+            "bin_location": "Bay 1-Oil Storage",
+            "models": [
+              "Classic 350",
+              "Hunter 350",
+              "Meteor 350",
+              "Bullet 350",
+              "Interceptor 650",
+              "GT 650",
+              "Himalayan 411/450"
+            ]
+          },
+          {
+            "part_number": "RAM00012/C",
+            "name": "Camshaft Silent Timing Chain (J-Series 350)",
+            "category": "Engine & Transmission",
+            "mrp": 950,
+            "cost_price": 680,
+            "stock": 22,
+            "bin_location": "Rack B-07",
+            "models": [
+              "Classic 350 (Reborn)",
+              "Hunter 350",
+              "Meteor 350",
+              "Bullet 350"
+            ]
+          },
+          {
+            "part_number": "RAM00099/KIT",
+            "name": "Complete Engine Decarb & Gasket Overhaul Kit",
+            "category": "Engine & Transmission",
+            "mrp": 1850,
+            "cost_price": 1280,
+            "stock": 34,
+            "bin_location": "Rack B-11",
+            "models": [
+              "Classic 350",
+              "Hunter 350",
+              "Meteor 350",
+              "Bullet 350"
+            ]
+          },
+          {
+            "part_number": "RAM00030/SET",
+            "name": "Engine Overhead Valve Set (Intake & Exhaust Pair)",
+            "category": "Engine & Transmission",
+            "mrp": 1150,
+            "cost_price": 810,
+            "stock": 11,
+            "bin_location": "Rack B-09",
+            "models": [
+              "Classic 350",
+              "Hunter 350",
+              "Meteor 350"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "diagnostic_id": "DIAG-RE-20260917-914730",
     "timestamp": "2026-09-17 23:09:04",
     "bike_model": "Hunter 350",

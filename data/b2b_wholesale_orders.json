@@ -1,5 +1,133 @@
 [
   {
+    "order_id": "B2B-20261202-2708",
+    "garage_id": "GAR-PATAN-001",
+    "garage_name": "Siddheshwar Bullet Works",
+    "city": "Patan",
+    "tier": "Gold",
+    "discount_pct": 20.0,
+    "items": [
+      {
+        "part_number": "574050/C",
+        "name": "Royal Enfield Genuine Part",
+        "quantity": 5,
+        "mrp": 210.0,
+        "unit_rate": 168.0,
+        "total_rate": 840.0
+      }
+    ],
+    "mrp_total_inr": 1050.0,
+    "discount_amount_inr": 210.0,
+    "subtotal_inr": 840.0,
+    "gst_amount_inr": 151.2,
+    "net_payable_inr": 991.2,
+    "payment_mode": "Credit",
+    "order_status": "Dispatched to Warehouse Bay for Packing",
+    "delivery_route": "Route 1: North Highway Corridor",
+    "created_at": "2026-12-02 11:01 PM",
+    "tracking_code": "CHAM-B2B-TRK-4708",
+    "qr_code_b64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFHUlEQVR4nO3dS24QMRBFUYIYs1XWwlZZAGFID7hSlaqe3Uj3DEN/nPDktvz9+Pz8/CL9y9fbBdB7GQ4hwyFkOIQMh5DhEDIcQt/oH77/+L3+sl8//2bx+fytn9/yLA+ZlD/9+1L5rTmEDIeQ4RDCNsdT5ZtKut9IetfWd5eeT8+svLdyb+X3qjyzcm9F5fnWHEKGQ8hwCJXaHE9b38JKH0bX1jO7z+n2zZBJmRNtFGsOIcMhZDiE2m2OLZPvdKXvods+ICfHcSbtrYR3lUavYjiEDIfQtTZHd8yi++3vjpVUfr7VNtpqD6XdL4Fey3AIGQ6hdpsj8S2sfIMTYyX0roR0GyLxfGsOIcMhZDiESm2OxPd4a31Ket7G1pyMrZ/TuxKsOYQMh5DhEPq4tSdYYm7mZB7l5BvfbYtUOLaiVzMcQoZDCNsc3e/61refytC9t/KcivS7EmthJv93T9YcQoZDyHAI4djKpJ3R7SdIrD251RcyGQfp/n3SbSlrDiHDIWQ4hOL7kG59p7vXbK2nJZO2y9bfofLzyf+jNYeQ4RAyHEKlsRUy+a5XTOZvUhkmv9cbxo+2+mkq11tzCBkOIcMhFF8rm5ibudVu6D6z8nyyVebEfFVizSFkOIQMh1Bp3Uqib2Brn/LE2W+Jc0wmfSeJfeIrz7HmEDIcQoZDqL1WNr1fBd3bldgD49Y1t+bMWnMIGQ4hwyG0Np9j4m17V6T7KirvTYwBdVlzCBkOIcMh1N6fg655OjnOkuh3eUrMG62Up3tvpQzOIdUawyFkOITWxlYS55Ml9iF9Ss9RTbTJuibPseYQMhxChkNotD9H95rEnhknxxq21ox0y7y1ZrjLmkPIcAgZDqHIfI5b6zJOrn9Jjzed5NiK2gyHkOEQGp3xlt7Tgu6lMpzcN6xStkoZbrVF3PtcI4ZDyHAIlcZW0uMRt8Y7ttoZW2tVKj+f6PYnWXMIGQ4hwyHU3oeUTM5DqVxfuebk2Stb+2Ek9t7Y6hOy5hAyHEKGQ6h0ruzT5HtPz6H3JvonJirnqKXX/U76VOzn0BrDIWQ4hEr9HCf3Ek3PwUz0E3TbH5V3kcQeJMSaQ8hwCBkOodH+HE8nv4WJe7f24+q+t3I9vTexZ9qTNYeQ4RAyHEKj/Tm2vnmT/oCtsZiTc2a7tvZydR9SrTEcQoZDaLRWtmtrfCFxFlr3mkk5J9c8pctvzSFkOIQMh1B73cobzk9J77leKU+lHfC2+aT2c2iN4RAyHEKjOaQVt84WoTKcPLtka/5senyKWHMIGQ4hwyE0Ole2YmttS7rtcnLOxNbanHR/jzWHkOEQMhxCkXUrJ89M2dqf4w1zPyvPedpan+zYitoMh5DhECq1ORL7cCT6Bkh6je7WOtuTe525D6lGDIeQ4RA6um7l6dZajMozE22RSRvi1pxTaw4hwyFkOIRG+3N0/S/rSuj6k30Pb9hHxJpDyHAIGQ6h0rqVxFoSev7WmWfde7f2OyfpuRfdez1vRSOGQ8hwCI325yCJ88Yqz0/0o2yd5zLpL5n0r0zmwVhzCBkOIcMhtHaWfVflO7rV59EtQ3qvs8o1k/4bYj+H1hgOIcMhdK3NQRJrX9PzMCrjNd12Q2IdUPeZ1hxChkPIcAi12xxb4xcnxyC21rKSyZredD9N5V3EmkPIcAgZDqH23udbuusy0vuipsc+umV7Otln82TNIWQ4hAyH0LX9OfR+1hxChkPIcAgZDiHDIWQ4hAyH0B9TKcUokykjJwAAAABJRU5ErkJggg==",
+    "notes": ""
+  },
+  {
+    "order_id": "B2B-20261202-2708",
+    "garage_id": "GAR-VISN-003",
+    "garage_name": "Mahadev RE Clinic",
+    "city": "Visnagar",
+    "tier": "Platinum",
+    "discount_pct": 25.0,
+    "items": [
+      {
+        "part_number": "574050/C",
+        "name": "Genuine Oil Filter Element",
+        "quantity": 5,
+        "mrp": 210.0,
+        "unit_rate": 157.5,
+        "total_rate": 787.5
+      }
+    ],
+    "mrp_total_inr": 1050.0,
+    "discount_amount_inr": 262.5,
+    "subtotal_inr": 787.5,
+    "gst_amount_inr": 141.75,
+    "net_payable_inr": 929.25,
+    "payment_mode": "Credit",
+    "order_status": "Dispatched to Warehouse Bay for Packing",
+    "delivery_route": "Route 2: East Industrial Loop",
+    "created_at": "2026-12-02 11:01 PM",
+    "tracking_code": "CHAM-B2B-TRK-4708",
+    "qr_code_b64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFM0lEQVR4nO3dQXLQMBBEUUKx5qqchavmAIStFvlVMzXTshf/LYMtm9AlC0saf3x9ff2QvvPz6RvQexkOIcMhZDiEDIeQ4RAyHEK/6A9+//m3frHPv99n8bzWeQz9nM5N3FvlWnTPlfa3jp+ga9lzCBkOIcMhhGOOU+V5TLrPSDq++2ymc7t/l+44g35Ox0x+t+l/F3sOIcMhZDiESmOOU+VZlXiOVp7r3Xa699B9B1M5t3LdisS/iz2HkOEQMhxC7TFHQuV5fJo8s7vXmowzutLtdz1/B3otwyFkOIReMebYmr+gNidrRCZzN5PxzRu86270KoZDyHAItcccW8/FyfuMyvGJscJkDHTaWk/aPabLnkPIcAgZDqHSmCOxV+KUeJZXxh/peZOt9zEk/e9izyFkOIQMh9DHG2qCTcYTdAy1P9kTu3Vvk/ZvsucQMhxChkMIxxyTdQ+T9RkViXcSibEC2Rp/pNec2nMIGQ4hwyG0toZ0q35GxVb9rm77N/fodudiKrrn2nMIGQ4hwyG0NreSni+Y7EOZtHmarEtNv89I/F3sOYQMh5DhEGrXPp+sx+zWGK1ct2trbLRVB33yO0mP8+w5hAyHkOEQWqtD2n02p+cIErU+qZ2ba2AT9UWIPYeQ4RAyHEKluZWtZ/wb5l+619p6fm/VPUt8L4bYcwgZDiHDIdSeW+nW0dp6BzDxhud3pc2bY6zKde05hAyHkOEQwjHH1rfU03s7J+9gEvXHto6vnFtZWzNhzyFkOIQMh9BobuXmO4nuuafEnMtEYg6l2/7J9xxqMxxChkNotFc2MU9Btuqjd9s83dxbS8d025+0Y88hZDiEDIfQaK/s1nfUKsen14FufUftqdrq1L77VhRhOIQMh9CoDunWd9cmcw1b8yOTfSXp9ivHV1ifQ2sMh5DhECp9b+WU/p7ZRPobb4n9tOm5FffKKsJwCBkOodK+lcm7hJvfKOkeMxkPba0DTdxb5VruldWI4RAyHELt9RwVW2svJudu7S9NvMtJzDFN2if2HEKGQ8hwCK2950jU3ujaWjtCbZ4S44zK8ZVjtua27DmEDIeQ4RAqrSHd+j89tVm51tbe1En7W+8nEnXMKue6hlRrDIeQ4RBq1wQ73awxStfttpOo51G5t631GelvvpzsOYQMh5DhEGrXBNvaz1JpP7FHZrL35Kn5o617c8yhNYZDyHAIjdaQbtXIouMTcyinxNzHG+qREOdWtMZwCBkOoXZNsMT6g0o7lWPS30bpXiuxt2Vyru85tMZwCBkOofa+lUR9qso9UDuTdy2JdwyTWu90b5PjJ+w5hAyHkOEQKtUhnayZ2FqfkajvOTk38f4msdZkcl17DiHDIWQ4hEbflT3d/P/6m/eMJOp/3Bxvnew5hAyHkOEQar/nIIkamhVv2zeb2MvatbUO155DyHAIGQ6htfccXelvryTqryf2sJCtsZprSBVhOIQMh1DkeyskUZ/71H3ubu0H3nKzxrzvOTRiOIQMh1C79nlXZQ9t9x629m6ka7pPxhBP7dE92XMIGQ4hwyHUrs+RrhW2NYfy1BqLyhhia3xTMVmjas8hZDiEDIdQe8yx5WaNjXQd0q0a7Vu1TUn3d27PIWQ4hAyH0GNjjpvfUrm5xzXx/mZrnEE/9z2H2gyHkOEQWqt9vuWpvaaJtR2V9rf269L9TPbO2HMIGQ4hwyFUGnMk9rBszS90be1h2Vov0m0/cV1izyFkOIQMh9Bj9Tn0fvYcQoZDyHAIGQ4hwyFkOIQMh9B/8PKYME33X5wAAAAASUVORK5CYII=",
+    "notes": ""
+  },
+  {
+    "order_id": "B2B-20261202-2708",
+    "garage_id": "GAR-PATAN-001",
+    "garage_name": "Siddheshwar Bullet Works",
+    "city": "Patan",
+    "tier": "Gold",
+    "discount_pct": 20.0,
+    "items": [
+      {
+        "part_number": "574050/C",
+        "name": "Royal Enfield Genuine Part",
+        "quantity": 5,
+        "mrp": 210.0,
+        "unit_rate": 168.0,
+        "total_rate": 840.0
+      }
+    ],
+    "mrp_total_inr": 1050.0,
+    "discount_amount_inr": 210.0,
+    "subtotal_inr": 840.0,
+    "gst_amount_inr": 151.2,
+    "net_payable_inr": 991.2,
+    "payment_mode": "Credit",
+    "order_status": "Dispatched to Warehouse Bay for Packing",
+    "delivery_route": "Route 1: North Highway Corridor",
+    "created_at": "2026-12-02 11:01 PM",
+    "tracking_code": "CHAM-B2B-TRK-4708",
+    "qr_code_b64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFHUlEQVR4nO3dS24QMRBFUYIYs1XWwlZZAGFID7hSlaqe3Uj3DEN/nPDktvz9+Pz8/CL9y9fbBdB7GQ4hwyFkOIQMh5DhEDIcQt/oH77/+L3+sl8//2bx+fytn9/yLA+ZlD/9+1L5rTmEDIeQ4RDCNsdT5ZtKut9IetfWd5eeT8+svLdyb+X3qjyzcm9F5fnWHEKGQ8hwCJXaHE9b38JKH0bX1jO7z+n2zZBJmRNtFGsOIcMhZDiE2m2OLZPvdKXvods+ICfHcSbtrYR3lUavYjiEDIfQtTZHd8yi++3vjpVUfr7VNtpqD6XdL4Fey3AIGQ6hdpsj8S2sfIMTYyX0roR0GyLxfGsOIcMhZDiESm2OxPd4a31Ket7G1pyMrZ/TuxKsOYQMh5DhEPq4tSdYYm7mZB7l5BvfbYtUOLaiVzMcQoZDCNsc3e/61refytC9t/KcivS7EmthJv93T9YcQoZDyHAI4djKpJ3R7SdIrD251RcyGQfp/n3SbSlrDiHDIWQ4hOL7kG59p7vXbK2nJZO2y9bfofLzyf+jNYeQ4RAyHEKlsRUy+a5XTOZvUhkmv9cbxo+2+mkq11tzCBkOIcMhFF8rm5ibudVu6D6z8nyyVebEfFVizSFkOIQMh1Bp3Uqib2Brn/LE2W+Jc0wmfSeJfeIrz7HmEDIcQoZDqL1WNr1fBd3bldgD49Y1t+bMWnMIGQ4hwyG0Np9j4m17V6T7KirvTYwBdVlzCBkOIcMh1N6fg655OjnOkuh3eUrMG62Up3tvpQzOIdUawyFkOITWxlYS55Ml9iF9Ss9RTbTJuibPseYQMhxChkNotD9H95rEnhknxxq21ox0y7y1ZrjLmkPIcAgZDqHIfI5b6zJOrn9Jjzed5NiK2gyHkOEQGp3xlt7Tgu6lMpzcN6xStkoZbrVF3PtcI4ZDyHAIlcZW0uMRt8Y7ttoZW2tVKj+f6PYnWXMIGQ4hwyHU3oeUTM5DqVxfuebk2Stb+2Ek9t7Y6hOy5hAyHEKGQ6h0ruzT5HtPz6H3JvonJirnqKXX/U76VOzn0BrDIWQ4hEr9HCf3Ek3PwUz0E3TbH5V3kcQeJMSaQ8hwCBkOodH+HE8nv4WJe7f24+q+t3I9vTexZ9qTNYeQ4RAyHEKj/Tm2vnmT/oCtsZiTc2a7tvZydR9SrTEcQoZDaLRWtmtrfCFxFlr3mkk5J9c8pctvzSFkOIQMh1B73cobzk9J77leKU+lHfC2+aT2c2iN4RAyHEKjOaQVt84WoTKcPLtka/5senyKWHMIGQ4hwyE0Ole2YmttS7rtcnLOxNbanHR/jzWHkOEQMhxCkXUrJ89M2dqf4w1zPyvPedpan+zYitoMh5DhECq1ORL7cCT6Bkh6je7WOtuTe525D6lGDIeQ4RA6um7l6dZajMozE22RSRvi1pxTaw4hwyFkOIRG+3N0/S/rSuj6k30Pb9hHxJpDyHAIGQ6h0rqVxFoSev7WmWfde7f2OyfpuRfdez1vRSOGQ8hwCI325yCJ88Yqz0/0o2yd5zLpL5n0r0zmwVhzCBkOIcMhtHaWfVflO7rV59EtQ3qvs8o1k/4bYj+H1hgOIcMhdK3NQRJrX9PzMCrjNd12Q2IdUPeZ1hxChkPIcAi12xxb4xcnxyC21rKSyZredD9N5V3EmkPIcAgZDqH23udbuusy0vuipsc+umV7Otln82TNIWQ4hAyH0LX9OfR+1hxChkPIcAgZDiHDIWQ4hAyH0B9TKcUokykjJwAAAABJRU5ErkJggg==",
+    "notes": ""
+  },
+  {
+    "order_id": "B2B-20261202-2707",
+    "garage_id": "GAR-PATAN-001",
+    "garage_name": "Siddheshwar Bullet Works",
+    "city": "Patan",
+    "tier": "Gold",
+    "discount_pct": 20.0,
+    "items": [
+      {
+        "part_number": "574050/C",
+        "name": "Genuine Oil Filter Element",
+        "quantity": 10,
+        "mrp": 210.0,
+        "unit_rate": 168.0,
+        "total_rate": 1680.0
+      },
+      {
+        "part_number": "147008/A",
+        "name": "OEM Pleated Air Filter",
+        "quantity": 5,
+        "mrp": 380.0,
+        "unit_rate": 304.0,
+        "total_rate": 1520.0
+      }
+    ],
+    "mrp_total_inr": 4000.0,
+    "discount_amount_inr": 800.0,
+    "subtotal_inr": 3200.0,
+    "gst_amount_inr": 576.0,
+    "net_payable_inr": 3776.0,
+    "payment_mode": "Credit (15 Days)",
+    "order_status": "Dispatched to Warehouse Bay for Packing",
+    "delivery_route": "Route 1: North Highway Corridor",
+    "created_at": "2026-12-02 11:01 PM",
+    "tracking_code": "CHAM-B2B-TRK-4707",
+    "qr_code_b64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFLklEQVR4nO3dQXLVMBBFUUIxZqusha1mAYQhGnCruqv72RrcMwz+sn7ySm5kWf74+vr6Jv3P97c7oHsZDiHDIWQ4hAyHkOEQMhxCP+gffv76s36yz9//sni23/351nm7x1TaJ5PvtfV7qLR/cuQQMhxChkMIa45T5ZpKKtdIuh5X+lC5llfa7x5DqJ3J9yLpv4sjh5DhEDIcQqWa47R1LazUBxXdOYxTus6otN/tT+WzpNumI4eQ4RAyHELtmmPL5Bo5mcOg9rvzE5N7HN3a6C139UZXMRxChkPotZqjMj9RqQMqnyXdNRbd+yPddSqTeY6E93ugaxkOIcMh1K45EtfCrRoi0f7W9+3WJVvtTzhyCBkOIcMhVKo5Es9KdNeNPvk8S2JNxtbP6VwJjhxChkPIcAh9vLUn2ORZksR8wNa6EJJ4/jbt/R7oWoZDyHAIYc0xWeuwtT60+1ny5D2Lrdpia/5jsk7FkUPIcAgZDqH2vZXJNazbfuV4Ou/WHlzdfm49czv5eUXl9+zIIWQ4hAyHUOneSuI6fcN6hfR5J+tCqD/puurkyCFkOIQMh9BoPUdiXWT3XHTMaWuv8cR1PbFGZGs9iiOHkOEQMhxCo31I33r+YqtumPShW38k1qmkay9HDiHDIWQ4hCJrSMkN9UpF4j0mW8/fUptdlT44cggZDiHDIYTzHJN3pnSPn+zPsdW3U+I9KVv105PPFTtyCBkOIcMhNFpDmniGJS09L7K1f/lWDTHpw11/OV3FcAgZDqF2zZG+/t3wXG563Sidq9uOa0j1GsMhZDiE1p5bIZN7DYnzTmw9s5p+xuc0aceRQ8hwCBkOIVzPUblepq+7FVvrLbbOVfHk+pIJRw4hwyFkOIRKz62c0vdHEmtH0nXP1rnSe6AR762ozXAIGQ6h9r2Vt95dkr5H8+TcDPWhcq7uMcR9SDViOIQMh1B7T7An9/TcqjMS1/XEvEv3GLK1XsSRQ8hwCBkOodGeYOm1BTfMiyT2Hen2J3EvxnkOjRgOIcMhFJnn6K4zPZ3HvPV8SuVc1M+36o+KSp9PjhxChkPIcAiV9iFNvA+Fjr/hPSmT+Yb0/iJP1liOHEKGQ8hwCLXvrVSOSexjQbZqjsQeIZXzVo6n8ybuDZ0cOYQMh5DhEBq9V5ZUrq/pvU277d+2h8dp8juczA85cggZDiHDIdSuOU5Pvgdu63j67KlyzZ6sz5jMtWzVNK4h1YjhEDIcQqOa4/Tkcy5P7qM1uR+U2M+D+kZ9oOOtOTRiOIQMh9DofStdW+s/Km1uSb+D7a09zSocOYQMh5DhECq9byW9VrFy/G39mZx3MjeTfifcyZFDyHAIGQ6htb3PE/tSvLUvWXpvDDrXk/ucVtpx5BAyHEKGQ6hUcyT2ySA3r/nYuu+TeH9Kl+s5NGI4hAyH0KPrOU6TZ2XT+4WQrbmKre9LfevWhc5zqM1wCBkOodJ6ji3pexaV51oTNcGk/9364Ml9RBw5hAyHkOEQKj0rO7m2be2bPqkDqJ2K9JqJrq06w/etaMRwCBkOofg+pJVj0u9VIem1qG+tCa181nkOjRgOIcMhtLYnWFfl3sEpcc+lcvzNa0Go/a19TRw5hAyHkOEQeq3mOE3+f1/ZX7zbZldij/Otd8hNvq8jh5DhEDIcQu2a44Z1CaQ7R5K4j7O1H/nW3mKTuseRQ8hwCBkOodK77Lc8+UzspM2KxP7l3XNNWHNoxHAIGQ6h1/bn0P0cOYQMh5DhEDIcQoZDyHAIGQ6hv1EApw5B1hCxAAAAAElFTkSuQmCC",
+    "notes": ""
+  },
+  {
     "order_id": "B2B-20260917-6743",
     "garage_id": "GAR-PATAN-001",
     "garage_name": "Siddheshwar Bullet Works",

@@ -9,8 +9,8 @@
     "tier": "Gold",
     "gstin": "24ABCPP1234F1Z8",
     "credit_limit_inr": 100000,
-    "outstanding_balance_inr": 72549.6,
-    "monthly_orders_count": 33,
+    "outstanding_balance_inr": 78308.0,
+    "monthly_orders_count": 36,
     "joined_date": "2025-11-10",
     "preferred_route": "Route 1: North Highway Corridor"
   },
@@ -39,8 +39,8 @@
     "tier": "Platinum",
     "gstin": "24ABCMR9012H1Z5",
     "credit_limit_inr": 250000,
-    "outstanding_balance_inr": 55634.0,
-    "monthly_orders_count": 22,
+    "outstanding_balance_inr": 56563.25,
+    "monthly_orders_count": 23,
     "joined_date": "2025-08-20",
     "preferred_route": "Route 2: East Industrial Loop"
   },
@@ -192,6 +192,21 @@
     "outstanding_balance_inr": 0.0,
     "monthly_orders_count": 0,
     "joined_date": "2026-09-17",
+    "preferred_route": "Route 2: East Industrial Loop"
+  },
+  {
+    "garage_id": "GAR-VADN-014",
+    "name": "Shree Ram Royal Clinic",
+    "owner_name": "Maheshbhai Prajapati",
+    "phone": "+91 98254 77112",
+    "city": "Vadnagar",
+    "address": "Near Toran Circle, Vadnagar",
+    "tier": "Gold",
+    "gstin": "24VADN9999Z",
+    "credit_limit_inr": 150000,
+    "outstanding_balance_inr": 0.0,
+    "monthly_orders_count": 0,
+    "joined_date": "2026-12-02",
     "preferred_route": "Route 2: East Industrial Loop"
   }
 ]

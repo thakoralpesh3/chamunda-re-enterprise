@@ -1,5 +1,125 @@
 [
   {
+    "receipt_no": "POS-20261202-2706",
+    "timestamp": "2026-12-02T23:01:46.831453",
+    "customer_name": "API Test Customer",
+    "phone": "9825000000",
+    "payment_mode": "UPI",
+    "items_count": 1,
+    "subtotal": 420.0,
+    "discount": 0.0,
+    "net_amount": 420.0,
+    "gst_included": 64.07,
+    "items": [
+      {
+        "part_id": "RE-SVC-001",
+        "name": "Genuine Engine Oil Filter Element with O-Ring",
+        "part_number": "574050/C",
+        "category": "Periodic Service & Maintenance",
+        "unit_price": 210.0,
+        "qty": 2,
+        "line_total": 420.0,
+        "remaining_stock": 0
+      }
+    ],
+    "notes": "",
+    "receipt_file": "/home/alpesh/chamunda_re_enterprise/data/pos_receipts/POS-20261202-2706.html",
+    "upi_uri": "upi://pay?pa=chamunda.re@okicici&pn=Chamunda+Automobile&am=420.00&cu=INR&tn=Payment+for+POS-20261202-2706",
+    "qr_code_base64": "data:image/png;base64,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",
+    "whatsapp_message_en": "Namaste API Test Customer! 🏍️\nThank you for shopping genuine Royal Enfield spares at Chamunda Automobile Parts & Service.\n\n🧾 POS Receipt: POS-20261202-2706\n📦 Items Purchased:\n• Genuine Engine Oil Filter Element with O-Ring (x2) - ₹420.00\n💰 Total Paid: ₹420.00 (UPI)\n\nKeep your ride pure and thumping! Safe riding! 🏍️💨",
+    "whatsapp_message_gu": "નમસ્તે શ્રી API Test Customer! 🏍️\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસમાંથી રોયલ એનફિલ્ડ જેન્યુઇન પાર્ટ્સ ખરીદવા બદલ આભાર.\n\n🧾 POS રસીદ નં: *POS-20261202-2706*\n📦 ખરીદેલ પાર્ટ્સ:\n• Genuine Engine Oil Filter Element with O-Ring (જથ્થો: 2) - ₹420.00\n💰 કુલ ચૂકવેલ રકમ: *₹420.00* (UPI)\n\nઆપની સવારી રોયલ એનફિલ્ડ સાથે સલામત અને આનંદદાયક રહે! 🏍️💨"
+  },
+  {
+    "receipt_no": "POS-20261202-2706",
+    "timestamp": "2026-12-02T23:01:46.268842",
+    "customer_name": "Counter Walk-in Customer",
+    "phone": "",
+    "payment_mode": "UPI",
+    "items_count": 1,
+    "subtotal": 210.0,
+    "discount": 0.0,
+    "net_amount": 210.0,
+    "gst_included": 32.03,
+    "items": [
+      {
+        "part_id": "RE-SVC-001",
+        "name": "Genuine Engine Oil Filter Element with O-Ring",
+        "part_number": "574050/C",
+        "category": "Periodic Service & Maintenance",
+        "unit_price": 210.0,
+        "qty": 1,
+        "line_total": 210.0,
+        "remaining_stock": 0
+      }
+    ],
+    "notes": "",
+    "receipt_file": "/home/alpesh/chamunda_re_enterprise/data/pos_receipts/POS-20261202-2706.html",
+    "upi_uri": "upi://pay?pa=chamunda.re@okicici&pn=Chamunda+Automobile&am=210.00&cu=INR&tn=Payment+for+POS-20261202-2706",
+    "qr_code_base64": "data:image/png;base64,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",
+    "whatsapp_message_en": "Namaste Counter Walk-in Customer! 🏍️\nThank you for shopping genuine Royal Enfield spares at Chamunda Automobile Parts & Service.\n\n🧾 POS Receipt: POS-20261202-2706\n📦 Items Purchased:\n• Genuine Engine Oil Filter Element with O-Ring (x1) - ₹210.00\n💰 Total Paid: ₹210.00 (UPI)\n\nKeep your ride pure and thumping! Safe riding! 🏍️💨",
+    "whatsapp_message_gu": "નમસ્તે શ્રી Counter Walk-in Customer! 🏍️\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસમાંથી રોયલ એનફિલ્ડ જેન્યુઇન પાર્ટ્સ ખરીદવા બદલ આભાર.\n\n🧾 POS રસીદ નં: *POS-20261202-2706*\n📦 ખરીદેલ પાર્ટ્સ:\n• Genuine Engine Oil Filter Element with O-Ring (જથ્થો: 1) - ₹210.00\n💰 કુલ ચૂકવેલ રકમ: *₹210.00* (UPI)\n\nઆપની સવારી રોયલ એનફિલ્ડ સાથે સલામત અને આનંદદાયક રહે! 🏍️💨"
+  },
+  {
+    "receipt_no": "POS-20261202-2705",
+    "timestamp": "2026-12-02T23:01:45.735024",
+    "customer_name": "Dineshbhai",
+    "phone": "",
+    "payment_mode": "UPI",
+    "items_count": 1,
+    "subtotal": 210.0,
+    "discount": 0.0,
+    "net_amount": 210.0,
+    "gst_included": 32.03,
+    "items": [
+      {
+        "part_id": "RE-SVC-001",
+        "name": "Genuine Engine Oil Filter Element with O-Ring",
+        "part_number": "574050/C",
+        "category": "Periodic Service & Maintenance",
+        "unit_price": 210.0,
+        "qty": 1,
+        "line_total": 210.0,
+        "remaining_stock": 0
+      }
+    ],
+    "notes": "",
+    "receipt_file": "/home/alpesh/chamunda_re_enterprise/data/pos_receipts/POS-20261202-2705.html",
+    "upi_uri": "upi://pay?pa=chamunda.re@okicici&pn=Chamunda+Automobile&am=210.00&cu=INR&tn=Payment+for+POS-20261202-2705",
+    "qr_code_base64": "data:image/png;base64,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",
+    "whatsapp_message_en": "Namaste Dineshbhai! 🏍️\nThank you for shopping genuine Royal Enfield spares at Chamunda Automobile Parts & Service.\n\n🧾 POS Receipt: POS-20261202-2705\n📦 Items Purchased:\n• Genuine Engine Oil Filter Element with O-Ring (x1) - ₹210.00\n💰 Total Paid: ₹210.00 (UPI)\n\nKeep your ride pure and thumping! Safe riding! 🏍️💨",
+    "whatsapp_message_gu": "નમસ્તે શ્રી Dineshbhai! 🏍️\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસમાંથી રોયલ એનફિલ્ડ જેન્યુઇન પાર્ટ્સ ખરીદવા બદલ આભાર.\n\n🧾 POS રસીદ નં: *POS-20261202-2705*\n📦 ખરીદેલ પાર્ટ્સ:\n• Genuine Engine Oil Filter Element with O-Ring (જથ્થો: 1) - ₹210.00\n💰 કુલ ચૂકવેલ રકમ: *₹210.00* (UPI)\n\nઆપની સવારી રોયલ એનફિલ્ડ સાથે સલામત અને આનંદદાયક રહે! 🏍️💨"
+  },
+  {
+    "receipt_no": "POS-20261202-2704",
+    "timestamp": "2026-12-02T23:01:44.996610",
+    "customer_name": "Sureshbhai Patel",
+    "phone": "9825011111",
+    "payment_mode": "UPI",
+    "items_count": 1,
+    "subtotal": 210.0,
+    "discount": 10.0,
+    "net_amount": 200.0,
+    "gst_included": 30.51,
+    "items": [
+      {
+        "part_id": "RE-SVC-001",
+        "name": "Genuine Engine Oil Filter Element with O-Ring",
+        "part_number": "574050/C",
+        "category": "Periodic Service & Maintenance",
+        "unit_price": 210.0,
+        "qty": 1,
+        "line_total": 210.0,
+        "remaining_stock": 0
+      }
+    ],
+    "notes": "",
+    "receipt_file": "/home/alpesh/chamunda_re_enterprise/data/pos_receipts/POS-20261202-2704.html",
+    "upi_uri": "upi://pay?pa=chamunda.re@okicici&pn=Chamunda+Automobile&am=200.00&cu=INR&tn=Payment+for+POS-20261202-2704",
+    "qr_code_base64": "data:image/png;base64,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",
+    "whatsapp_message_en": "Namaste Sureshbhai Patel! 🏍️\nThank you for shopping genuine Royal Enfield spares at Chamunda Automobile Parts & Service.\n\n🧾 POS Receipt: POS-20261202-2704\n📦 Items Purchased:\n• Genuine Engine Oil Filter Element with O-Ring (x1) - ₹210.00\n💰 Total Paid: ₹200.00 (UPI)\n\nKeep your ride pure and thumping! Safe riding! 🏍️💨",
+    "whatsapp_message_gu": "નમસ્તે શ્રી Sureshbhai Patel! 🏍️\nચામુંડા ઓટોમોબાઇલ પાર્ટ્સ એન્ડ સર્વિસમાંથી રોયલ એનફિલ્ડ જેન્યુઇન પાર્ટ્સ ખરીદવા બદલ આભાર.\n\n🧾 POS રસીદ નં: *POS-20261202-2704*\n📦 ખરીદેલ પાર્ટ્સ:\n• Genuine Engine Oil Filter Element with O-Ring (જથ્થો: 1) - ₹210.00\n💰 કુલ ચૂકવેલ રકમ: *₹200.00* (UPI)\n\nઆપની સવારી રોયલ એનફિલ્ડ સાથે સલામત અને આનંદદાયક રહે! 🏍️💨"
+  },
+  {
     "receipt_no": "POS-20260917-6742",
     "timestamp": "2026-09-17T23:09:02.119071",
     "customer_name": "API Test Customer",
