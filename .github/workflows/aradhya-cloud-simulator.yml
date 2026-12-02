@@ -28,6 +28,7 @@ permissions:
 jobs:
   run-cloud-simulator:
     name: Aradhya 24/7 Cloud Simulation (Alpesh Sir Only)
+    if: github.event_name == 'schedule' || github.actor == 'thakoralpesh3'
     runs-on: ubuntu-latest
 
     steps:
